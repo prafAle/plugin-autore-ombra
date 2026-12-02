@@ -1,6 +1,6 @@
 name: Release
 
-# Push a tag like v1.9.2 → builds the .plugin, publishes a GitHub Release
+# Push a tag like v1.9.2 (or run it by hand on an existing tag) → builds the .plugin, publishes a GitHub Release
 # with the CHANGELOG notes and two assets:
 #   ghost-writer-<version>.plugin  (versioned)
 #   ghost-writer.plugin            (stable name → releases/latest/download/ghost-writer.plugin)
@@ -8,6 +8,14 @@ name: Release
 on:
   push:
     tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Existing tag to (re)build, e.g. v1.9.1"
+        required: true
+
+env:
+  TAG: ${{ inputs.tag || github.ref_name }}
 
 permissions:
   contents: write
@@ -17,11 +25,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ env.TAG }}
 
       - name: Check version
         id: v
         run: |
-          VERSION="${GITHUB_REF_NAME#v}"
+          VERSION="${TAG#v}"
           PLUGIN=$(jq -r .version .claude-plugin/plugin.json)
           MARKET=$(jq -r '.plugins[] | select(.name=="ghost-writer") | .version' .claude-plugin/marketplace.json)
           if [ "$VERSION" != "$PLUGIN" ] || [ "$VERSION" != "$MARKET" ]; then
@@ -52,7 +62,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "$GITHUB_REF_NAME" dist/*.plugin \
-            --title "Ghost Writer ${{ steps.v.outputs.version }}" \
-            --notes-file notes.md \
-            --latest
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" dist/*.plugin --clobber
+          else
+            gh release create "$TAG" dist/*.plugin \
+              --title "Ghost Writer ${{ steps.v.outputs.version }}" \
+              --notes-file notes.md \
+              --latest
+          fi
