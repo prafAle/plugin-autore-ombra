@@ -79,3 +79,14 @@ Examples:
 Resolve conflicts manually: these files are plain text, conflicts are readable, and the right resolution is usually "keep both entries."
 
 `sessions/` files are per-author — no conflicts expected if each author uses their own session names.
+
+## Releasing
+
+1. Bump `version` in `.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json`, and add a `## [x.y.z]` section to `CHANGELOG.md`.
+2. Merge to `main`, then tag and push:
+
+   ```bash
+   git tag vx.y.z && git push origin vx.y.z
+   ```
+
+The `Release` workflow checks that the tag matches both manifests, builds the `.plugin` with `git archive` (`.github/` excluded), and publishes a GitHub Release with the CHANGELOG notes. Stable download link: `https://github.com/simonediroma/claude-ghost-writer/releases/latest/download/ghost-writer.plugin`.
