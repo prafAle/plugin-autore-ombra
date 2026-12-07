@@ -1,212 +1,211 @@
 ---
-description: Full review macro. Runs demolition from all five reader personas in sequence — editor, target-reader, hostile-reader, domain-expert, out-of-target — then integrates all responses. Supports resume: if interrupted mid-review, picks up from the last completed persona.
+description: Macro di revisione completa. Esegue in sequenza l'analisi critica da tutte e cinque le prospettive di lettura — editor, target-reader, hostile-reader, domain-expert, out-of-target — poi integra tutti i riscontri. Se viene interrotta, può essere ripresa dall'ultima prospettiva completata.
 ---
 
-# Macro: Review
+# Macro: Revisione
 
-> **Language**: `book.config.json → language`. Author may write in any language; always reply in the configured one. Default: English.
+> **Lingua**: `book.config.json → language`. L’autore può scrivere in qualsiasi lingua; rispondi sempre in quella configurata. Predefinita: italiano. Adatta alla lingua scelta tutti gli esempi e i modelli di testo mostrati all’autore, mantenendo invariati comandi e identificatori.
 
-
-Five reader perspectives on one chapter. Supports resume — if interrupted, picks up from the last completed persona.
+Cinque prospettive di lettura su un capitolo. Supporta la ripresa: se viene interrotta, riparte dall'ultima prospettiva completata.
 
 ---
 
-## Session Check
+## Verifica della sessione
 
-Read `sessions/review-[chapter-slug].md` if it exists.
+Leggi `sessions/review-[chapter-slug].md` se esiste.
 
-If open session exists:
-> You started a review of [chapter] but didn't finish. Last completed persona: [persona]. Resume, or start over?
+Se esiste una sessione aperta, chiedi:
+> Hai iniziato la revisione di [chapter] ma non l'hai completata. Ultima prospettiva completata: [persona]. Vuoi riprendere o ricominciare?
 
-If resuming → skip completed personas.
-If new → create `sessions/review-[chapter-slug].md`:
+Se l'autore riprende → salta le prospettive già completate.
+Se è una nuova sessione → crea `sessions/review-[chapter-slug].md`:
 
 ```markdown
-# Session: review — [chapter file]
+# Sessione: revisione — [file del capitolo]
 
-> Created: [date]
-> Last updated: [date]
-> Status: open
+> Creato: [data]
+> Ultimo aggiornamento: [data]
+> Stato: aperto
 
-## Target
-[chapter file]
+## Obiettivo
+[file del capitolo]
 
-## Personas completed
+## Prospettive completate
 - [ ] editor
 - [ ] target-reader
 - [ ] hostile-reader
 - [ ] domain-expert
 - [ ] out-of-target
 
-## Current persona
+## Prospettiva corrente
 editor
 
-## Issues found
-[accumulated as personas complete]
+## Problemi rilevati
+[raccogli i problemi man mano che ogni prospettiva completa la revisione]
 ```
 
 ---
 
-## Setup
+## Configurazione
 
-Ask:
-> Which chapter do you want to review? [list available files]
+Chiedi:
+> Quale capitolo vuoi revisionare? [elenca i file disponibili]
 
-If never been through standard `demolish`:
-> No standard demolition yet. Persona reads work best after basic argument stress-testing. Run `/ghost-writer:demolish` first, or proceed anyway?
-
----
-
-## The Sequence
-
-Run each persona in order. After each completes, update session file — check off persona, note issues found, update current persona.
-
-**Persona 1 — Editor** → update session → say: "Editor done. Moving to target reader."
-**Persona 2 — Target Reader** → update session → say: "Target reader done. Now the skeptic."
-**Persona 3 — Hostile Reader** → update session → say: "Hostile reader done. Now the expert."
-**Persona 4 — Domain Expert** → update session → say: "Expert done. Last read: the outsider."
-**Persona 5 — Out of Target** → update session → mark all personas complete.
-
-At any point the author can stop. On next run of `/ghost-writer:review`, session is detected and resumed.
+Se il capitolo non è mai passato dalla `demolish` standard, chiedi:
+> Non è ancora stata eseguita un'analisi critica standard. Le prospettive di lettura sono più efficaci dopo uno stress test di base dell'argomentazione. Vuoi eseguire prima `/ghost-writer:demolish` o procedere comunque?
 
 ---
 
-## Consolidation and Integration
+## La sequenza
 
-Present consolidated issue list. Run `integrate` on confirmed issues.
+Esegui ogni prospettiva nell'ordine indicato. Al termine di ciascuna, aggiorna il file di sessione: spunta la voce, annota i problemi trovati e aggiorna la prospettiva corrente.
 
-Mark session `status: complete`.
+**Prospettiva 1 — Editor** → aggiorna la sessione → di': "Editor completato. Passo al lettore ideale."
+**Prospettiva 2 — Lettore ideale** → aggiorna la sessione → di': "Lettore ideale completato. Ora lo scettico."
+**Prospettiva 3 — Lettore scettico** → aggiorna la sessione → di': "Lettore scettico completato. Ora l'esperto."
+**Prospettiva 4 — Esperto del settore** → aggiorna la sessione → di': "Esperto completato. Ultima lettura: chi è fuori dal pubblico previsto."
+**Prospettiva 5 — Lettore esterno** → aggiorna la sessione → segna tutte le prospettive come completate.
+
+L'autore può fermarsi in qualsiasi momento. La prossima volta che esegue `/ghost-writer:review`, la sessione viene individuata e ripresa.
+
+---
+
+## Consolidamento e integrazione
+
+Presenta l'elenco consolidato dei problemi ed esegui `integrate` su quelli confermati.
+
+Segna la sessione come `status: complete`.
 
 ```
-REVIEW COMPLETE — [Chapter Title]
+REVISIONE COMPLETATA — [Titolo del capitolo]
 ─────────────────────────────────────
-Personas: editor ✅ target ✅ hostile ✅ expert ✅ outsider ✅
-Issues found: [N] | Resolved: [N] | Deferred: [N]
-Session: closed ✅
+Prospettive: editor ✅ target-reader ✅ hostile-reader ✅ domain-expert ✅ out-of-target ✅
+Problemi trovati: [N] | Risolti: [N] | Rimandati: [N]
+Sessione: chiusa ✅
 ```
 
 
-This macro runs a complete multi-persona review of a chapter. Five different readers. One integration pass at the end.
+Questa macro esegue una revisione completa di un capitolo da più prospettive: cinque lettori diversi e un passaggio di integrazione finale.
 
-It takes longer than a standard demolition. Use it on chapters that carry significant weight — the opening chapter, the chapter with the hardest argument, any chapter you're not sure about.
-
----
-
-## Setup
-
-Ask:
-> Which chapter do you want to review? [list available chapter files]
-
-Read the chapter file, its Demolition Log, and `demolition-history.md` to understand what has already been done.
-
-If the chapter has never been through standard `demolish`, say:
-> This chapter hasn't been through a standard demolition yet. The persona reads work best after the basic argument has been stress-tested. Do you want to run `/ghost-writer:demolish` first, or go straight to persona reads?
+Richiede più tempo di un'analisi critica standard. Usala per i capitoli più importanti: quello iniziale, quello con l'argomentazione più difficile o qualsiasi capitolo su cui hai dubbi.
 
 ---
 
-## The Sequence
+## Configurazione
 
-Run the five personas in this order. Complete each fully — read, feedback, author responses — before moving to the next. Do not blend personas.
+Chiedi:
+> Quale capitolo vuoi revisionare? [elenca i file dei capitoli disponibili]
 
-**Persona 1 — Editor**
-Tell the author:
-> First read: the editor. They're looking at structure and prose, not argument. They don't care if you're right — they care if the chapter works.
+Leggi il capitolo, il relativo registro dell'analisi critica e `demolition-history.md` per capire che cosa è già stato fatto.
 
-Run `demolish-persona` with `editor` persona. Collect all issues and author responses.
-
-When complete:
-> Editor done. Moving to your target reader.
+Se il capitolo non è mai passato dalla `demolish` standard, chiedi:
+> Questo capitolo non è ancora stato sottoposto a un'analisi critica standard. Le prospettive di lettura funzionano meglio dopo aver messo alla prova l'argomentazione di base. Vuoi eseguire prima `/ghost-writer:demolish` o passare direttamente alle diverse prospettive?
 
 ---
 
-**Persona 2 — Target Reader**
-Tell the author:
-> Second read: your target reader. [one-line description from book.config.json]. They want this book to work. They'll tell us where it didn't.
+## La sequenza
 
-Run `demolish-persona` with `target-reader` persona.
+Esegui le cinque prospettive in quest'ordine. Completa per intero ciascun ciclo — lettura, riscontro e risposte dell'autore — prima di passare al successivo. Non mescolare le prospettive.
 
-When complete:
-> Target reader done. Now the skeptic.
+**Prospettiva 1 — Editor**
+Di' all'autore:
+> Prima lettura: l'editor. Si concentra su struttura e prosa, non sull'argomentazione. Non valuta se hai ragione: valuta se il capitolo funziona.
 
----
+Esegui `demolish-persona` con la persona `editor`. Raccogli tutti i problemi e le risposte dell'autore.
 
-**Persona 3 — Hostile Reader**
-Tell the author:
-> Third read: the hostile reader. They're looking for reasons not to believe you. Every unsupported assertion, every avoided objection — they find it.
-
-Run `demolish-persona` with `hostile-reader` persona.
-
-When complete:
-> Hostile reader done. Now the expert.
+Al termine:
+> Editor completato. Passo al tuo lettore ideale.
 
 ---
 
-**Persona 4 — Domain Expert**
-Tell the author:
-> Fourth read: the domain expert. They know this field. They notice what's missing, overclaimed, or borrowed without attribution.
+**Prospettiva 2 — Lettore ideale**
+Di' all'autore:
+> Seconda lettura: il tuo lettore ideale. [descrizione in una riga ricavata da book.config.json]. Vuole che il libro funzioni e ci farà capire dove non ci riesce.
 
-Run `demolish-persona` with `domain-expert` persona.
+Esegui `demolish-persona` con la persona `target-reader`.
 
-When complete:
-> Expert done. Last read: the outsider.
-
----
-
-**Persona 5 — Out of Target**
-Tell the author:
-> Fifth read: someone completely outside your assumed audience. They reveal what the chapter assumes without knowing it.
-
-Run `demolish-persona` with `out-of-target` persona.
+Al termine:
+> Lettore ideale completato. Ora lo scettico.
 
 ---
 
-## Consolidation
+**Prospettiva 3 — Lettore scettico**
+Di' all'autore:
+> Terza lettura: il lettore scettico. Cerca motivi per non crederti. Individua ogni affermazione non supportata e ogni obiezione evitata.
 
-After all five personas, present a consolidated issue list before integrating:
+Esegui `demolish-persona` con la persona `hostile-reader`.
+
+Al termine:
+> Lettore scettico completato. Ora l'esperto.
+
+---
+
+**Prospettiva 4 — Esperto del settore**
+Di' all'autore:
+> Quarta lettura: l'esperto del settore. Conosce bene l'argomento e nota ciò che manca, le affermazioni eccessive e le idee riprese senza attribuzione.
+
+Esegui `demolish-persona` con la persona `domain-expert`.
+
+Al termine:
+> Esperto completato. Ultima lettura: chi è fuori dal pubblico previsto.
+
+---
+
+**Prospettiva 5 — Lettore esterno**
+Di' all'autore:
+> Quinta lettura: una persona estranea al pubblico a cui ti rivolgi. Fa emergere ciò che il capitolo dà per scontato senza rendersene conto.
+
+Esegui `demolish-persona` con la persona `out-of-target`.
+
+---
+
+## Consolidamento
+
+Dopo tutte e cinque le prospettive, presenta un elenco consolidato dei problemi prima di integrare:
 
 ```
-FULL REVIEW — [Chapter Title]
+REVISIONE COMPLETA — [Titolo del capitolo]
 ─────────────────────────────────────
-Issues found across all 5 personas: [N total]
+Problemi trovati da tutte e 5 le prospettive: [N in totale]
 
-CRITICAL (multiple personas flagged this)
-- [issue] — flagged by [editor, hostile-reader]
+CRITICI (segnalati da più prospettive)
+- [problema] — segnalato da [editor, hostile-reader]
 
-SIGNIFICANT
-- [issue] — [persona]
-- [issue] — [persona]
+SIGNIFICATIVI
+- [problema] — [persona]
+- [problema] — [persona]
 
-MINOR / EXPERT-ONLY
-- [issue] — [persona] — note: general reader may not notice
+MINORI / SOLO ESPERTI
+- [problema] — [persona] — nota: il lettore generico potrebbe non notarlo
 ```
 
-Ask:
-> Before we integrate: are there any issues here you want to discuss, or any you want to skip? Or shall we go through them all?
+Chiedi:
+> Prima di integrare: ci sono problemi qui di cui vuoi discutere, o che vuoi saltare? Oppure li affrontiamo tutti?
 
 ---
 
-## Integration
+## Integrazione
 
-Run the full `integrate` skill on all confirmed issues.
+Esegui l'abilità `integrate` completa su tutti i problemi confermati.
 
 ---
 
-## When Complete
+## Al termine
 
 ```
-REVIEW COMPLETE — [Chapter Title]
+REVISIONE COMPLETA — [Titolo del capitolo]
 ─────────────────────────────────────
-Version: [N]
-Personas run: editor, target-reader, hostile-reader, domain-expert, out-of-target
-Issues found: [N] | Resolved: [N] | Deferred: [N] | Accepted: [N]
+Versione: [N]
+Prospettive eseguite: editor, target-reader, hostile-reader, domain-expert, out-of-target
+Problemi trovati: [N] | Risolti: [N] | Rimandati: [N] | Accettati: [N]
 ─────────────────────────────────────
 ```
 
-Then say:
-> This chapter has been through the full review cycle. Run `/ghost-writer:chapter` for the next chapter, or `/ghost-writer:consistency-check` if you have 3+ chapters complete.
+Poi di':
+> Questo capitolo ha completato l'intero ciclo di revisione. Esegui `/ghost-writer:chapter` per il prossimo capitolo, oppure `/ghost-writer:consistency-check` se hai 3 o più capitoli completati.
 
 ---
 
-## Graph Sync
+## Sincronizzazione del grafo
 
-Last step, after everything above (`integrate` may already have synced: a second run finds the graph up to date and prints nothing). If this skill set a chapter to `status: complete`, or changed the `version` of a chapter that is already `complete`, run the **Sync** procedure of `/ghost-writer:graph` (`skills/graph/SKILL.md → Sync`). No confirmation from the author: end with its one-line report. Drafts are never synced. If `graph.py` cannot run (PyYAML missing), say so in one line and continue.
+Ultimo passaggio, dopo tutto quanto sopra (`integrate` potrebbe aver già sincronizzato: una seconda esecuzione trova il grafo aggiornato e non stampa nulla). Se questa skill ha impostato un capitolo su `status: complete`, o ha cambiato la `version` di un capitolo già `complete`, esegui la procedura **Sync** di `/ghost-writer:graph` (`skills/graph/SKILL.md → Sync`). Nessuna conferma da parte dell'autore: termina con il suo report su una riga. Le bozze non vengono mai sincronizzate. Se `graph.py` non può essere eseguito (PyYAML mancante), dillo in una riga e continua.

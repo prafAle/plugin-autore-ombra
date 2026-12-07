@@ -1,11 +1,10 @@
 ---
-description: Write the book's conclusion. Run after all chapters and the introduction are complete. The conclusion closes the arc opened by the introduction — it does not summarize, it lands. Reads the entire book and the introduction before writing.
+description: Scrive la conclusione del libro. Eseguila dopo aver completato tutti i capitoli e l'introduzione. La conclusione chiude l'arco aperto dall'introduzione: non riassume, ma dà compimento. Prima della stesura legge l'intero libro e l'introduzione.
 ---
 
 # Skill: Write the Closing
 
-> **Language**: `book.config.json → language`. Author may write in any language; always reply in the configured one. Default: English.
-
+> **Lingua**: `book.config.json → language`. L’autore può scrivere in qualsiasi lingua; rispondi sempre in quella configurata. Predefinita: italiano. Adatta alla lingua scelta tutti gli esempi e i modelli di testo mostrati all’autore, mantenendo invariati comandi e identificatori.
 
 The conclusion is not a summary. A summary insults the reader — they just read the book.
 

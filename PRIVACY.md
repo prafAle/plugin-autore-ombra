@@ -1,38 +1,38 @@
-# Privacy Policy — Ghost Writer
+# Informativa sulla privacy — Ghost Writer
 
 _Last updated: December 3, 2026_
 
-Ghost Writer is an open-source plugin for Claude Code. This policy explains what data the plugin handles.
+Ghost Writer è un plugin open source per Claude Code. Questa informativa spiega quali dati vengono trattati dal plugin.
 
-## Data collection
+## Raccolta dei dati
 
-The plugin itself does **not** collect, store, transmit or sell any personal data. It has no analytics, telemetry, tracking or accounts. The only server involved is the optional, paid KDP Ready Pack service described below, used only when you ask for it.
+Il plugin **non** raccoglie, conserva, trasmette né vende dati personali. Non include strumenti di analisi, telemetria, tracciamento o account. L'unico server coinvolto appartiene al servizio facoltativo e a pagamento KDP Ready Pack descritto sotto, utilizzato solo su tua richiesta.
 
-## Where your data lives
+## Dove vengono conservati i dati
 
-Everything the plugin creates — author profile, book configuration, voice sample, chapters, memory files, session notes and exports — is saved as plain files **in your local project folder**. You own these files and can edit or delete them at any time.
+Tutto ciò che crea il plugin — profilo dell'autore, configurazione del libro, campione della voce, capitoli, file di memoria, note di sessione ed esportazioni — viene salvato come file di testo **nella cartella locale del progetto**. Questi file sono tuoi e puoi modificarli o eliminarli in qualsiasi momento.
 
-## Claude and Anthropic
+## Claude e Anthropic
 
-The plugin runs inside Claude Code. The text you write and the files the plugin reads are processed by Claude, under [Anthropic's Privacy Policy](https://www.anthropic.com/legal/privacy) and the terms of your Claude plan. The plugin does not send your data anywhere else, except to the optional KDP Ready Pack service when you choose to use it (see below).
+Il plugin viene eseguito in Claude Code. I testi che scrivi e i file letti dal plugin vengono elaborati da Claude, secondo l'[Informativa sulla privacy di Anthropic](https://www.anthropic.com/legal/privacy) e i termini del tuo piano Claude. Il plugin non invia i tuoi dati altrove, tranne al servizio facoltativo KDP Ready Pack se scegli di utilizzarlo (vedi sotto).
 
-## Optional downloads and publishing
+## Download e pubblicazione facoltativi
 
-- **Podcast** (`/ghost-writer:podcast`): text-to-speech runs offline (Piper). On first use, some optional music features download free sample libraries (e.g. VCSL, Growlybass) from GitHub. These downloads contain no data about you.
-- **Website and podcast feed** (`/ghost-writer:site`, `/ghost-writer:podcast`): content is published only if you choose to push it to a host you choose (e.g. GitHub Pages). That host's privacy policy then applies.
+- **Podcast** (`/ghost-writer:podcast`): la sintesi vocale viene eseguita offline (Piper). Al primo utilizzo, alcune funzioni musicali facoltative scaricano da GitHub librerie audio gratuite (per esempio VCSL e Growlybass). Questi download non contengono dati che ti riguardano.
+- **Sito web e feed del podcast** (`/ghost-writer:site`, `/ghost-writer:podcast`): i contenuti vengono pubblicati solo se scegli di inviarli a un servizio di hosting a tua scelta (per esempio GitHub Pages). In tal caso si applica l'informativa sulla privacy di quel servizio.
 
-## Optional paid service: KDP Ready Pack
+## Servizio facoltativo a pagamento: KDP Ready Pack
 
-`/ghost-writer:export-kdp` is the only feature that sends your files to a server run by the Ghost Writer author, and only after you see the price and say yes. It sends the files listed on screen (manuscript or interior PDF, EPUB, front cover art) and the options and listing texts you approved, to build a free preview and, if you pay, your KDP Ready Pack. Your files and the preview are deleted 7 days after the upload. If you don't buy, the job record (options and listing texts, no files) is deleted after 30 days. A paid pack is kept for 12 months so you can download it again. Payment is handled by Stripe (merchant of record), which receives your payment details under its own privacy policy and gives the service the email address you paid with: it is used only to send you the pack's download link, to remind you before the pack is deleted, and to send your links again when you ask (`/ghost-writer:export-kdp recover`). The job token that gives access to your pack is stored only in `kdp/.job.json` in your project, which is excluded from git.
+`/ghost-writer:export-kdp` è l'unica funzione che invia i tuoi file a un server gestito dall'autore di Ghost Writer, e solo dopo averti mostrato il prezzo e aver ricevuto il tuo consenso. Invia i file elencati sullo schermo (manoscritto o PDF dell'interno, EPUB, immagine della copertina) e le opzioni e i testi della scheda che hai approvato, per creare un'anteprima gratuita e, se paghi, il tuo KDP Ready Pack. I file e l'anteprima vengono eliminati 7 giorni dopo il caricamento. Se non acquisti il pacchetto, il record del lavoro (opzioni e testi della scheda, senza file) viene eliminato dopo 30 giorni. Un pacchetto acquistato viene conservato per 12 mesi, così puoi scaricarlo di nuovo. Il pagamento è gestito da Stripe (merchant of record), che riceve i tuoi dati di pagamento secondo la propria informativa sulla privacy e comunica al servizio l'indirizzo email usato per il pagamento. L'indirizzo serve solo per inviarti il link al pacchetto, ricordarti la data di eliminazione e rimandarti i link su richiesta (`/ghost-writer:export-kdp recover`). Il token che consente di accedere al pacchetto è conservato solo in `kdp/.job.json` nel progetto, file escluso da git.
 
-## Third-party services
+## Servizi di terze parti
 
-Apart from the optional KDP Ready Pack above, the plugin needs no API keys and no paid services. Any third-party tool you install yourself (e.g. ffmpeg, Pandoc, ACE-Step) is covered by its own license and policy.
+Oltre al servizio facoltativo KDP Ready Pack descritto sopra, il plugin non richiede chiavi API né servizi a pagamento. Gli strumenti di terze parti che installi autonomamente (per esempio ffmpeg, Pandoc, ACE-Step) sono regolati dalle rispettive licenze e informative.
 
-## Changes
+## Modifiche
 
-Changes to this policy are published in this file and tracked in the repository history.
+Le modifiche a questa informativa vengono pubblicate in questo file e registrate nella cronologia del repository.
 
-## Contact
+## Contatti
 
-Questions or requests: open an issue at https://github.com/simonediroma/claude-ghost-writer/issues
+Per domande o richieste, apri una issue su https://github.com/simonediroma/claude-ghost-writer/issues

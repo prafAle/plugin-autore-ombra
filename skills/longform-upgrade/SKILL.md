@@ -1,11 +1,10 @@
 ---
-description: Activates long-form mode for books with 10+ chapters. Restructures the project into parts, splits book-memory.md into per-part memory files, adds chapter summaries to existing files, and updates all skills to use lazy reading. Run automatically when the 10th chapter is completed, or manually at any time.
+description: Attiva la modalità long-form per libri con almeno 10 capitoli. Riorganizza il progetto in parti, suddivide book-memory.md in file di memoria dedicati, aggiunge sintesi ai capitoli esistenti e aggiorna tutte le skill per usare una lettura selettiva. Si avvia automaticamente al completamento del decimo capitolo oppure manualmente in qualsiasi momento.
 ---
 
 # Skill: Long-Form Upgrade
 
-> **Language**: `book.config.json → language`. Author may write in any language; always reply in the configured one. Default: English.
-
+> **Lingua**: `book.config.json → language`. L’autore può scrivere in qualsiasi lingua; rispondi sempre in quella configurata. Predefinita: italiano. Adatta alla lingua scelta tutti gli esempi e i modelli di testo mostrati all’autore, mantenendo invariati comandi e identificatori.
 
 This skill upgrades a standard project to long-form mode. It reorganizes how memory and context work — without changing the content of any chapter.
 

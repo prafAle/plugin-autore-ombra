@@ -1,27 +1,26 @@
 ---
-description: Guided onboarding macro. Runs the complete setup sequence — author interview, book definition with genre preset, and voice fingerprint. Supports resume: if interrupted mid-onboarding, picks up from the last completed session.
+description: Macro di onboarding guidato. Esegue l'intera sequenza di configurazione: intervista all'autore, definizione del libro con preset di genere e profilo della voce. Supporta la ripresa: se l'onboarding viene interrotto, riparte dall'ultima sessione completata.
 ---
 
-# Macro: Start
+# Macro: Avvio
 
-> **Language**: `book.config.json → language`. Author may write in any language; always reply in the configured one. Default: English.
+> **Lingua**: `book.config.json → language`. L'autore può scrivere in qualsiasi lingua; rispondi sempre in quella configurata. Predefinita: italiano. Adatta alla lingua scelta tutti gli esempi e i modelli di testo mostrati all’autore, mantenendo invariati comandi e identificatori.
 
-
-This macro runs the full onboarding sequence. Supports resume — if you stopped mid-onboarding, it picks up where you left off.
+Questa macro esegue l'intera sequenza di onboarding. Supporta la ripresa: se l'autore si è fermato a metà, riparte dal punto raggiunto.
 
 ---
 
-## Session Check
+## Verifica della sessione
 
 Read `sessions/start.md` if it exists.
 
-If it exists and `status: open`, say:
-> You started the onboarding but didn't finish. Here's where you left off:
+Se esiste e `status: open`, di':
+> Hai iniziato l'onboarding ma non l'hai completato. Ecco a che punto eri:
 > [show completed steps and current step]
-> Resume, or start over?
+> Vuoi riprendere o ricominciare?
 
-If resuming → skip completed sessions, start from current step.
-If starting over → overwrite `sessions/start.md`.
+Se riprende → salta le sessioni completate e inizia dal passaggio corrente.
+Se ricomincia → sovrascrivi `sessions/start.md`.
 
 If no session file exists → create `sessions/start.md`:
 
@@ -43,63 +42,63 @@ setup-author
 
 ---
 
-## How it works
+## Come funziona
 
-Check `book.config.json` to determine state:
-- File doesn't exist → suggest `/ghost-writer:wizard` first: > "It looks like you're starting fresh. If you're not sure what kind of book you want to write, `/ghost-writer:wizard` is easier — it sets everything up through conversation. Or continue here for the full structured onboarding."
+Controlla `book.config.json` per determinare lo stato:
+- Se il file non esiste, suggerisci prima `/ghost-writer:wizard`: > "Sembra che tu stia iniziando da zero. Se non sai ancora che tipo di libro vuoi scrivere, `/ghost-writer:wizard` è più semplice: configura tutto attraverso una conversazione. Oppure continua qui per seguire l'onboarding strutturato completo."
 - `wizard_setup: true` exists → skip Session 2, go to Session 3 (voice only)
 - `author_profile` missing → Session 1
 - `book_profile` missing → Session 2
 - `author_voice` incomplete → Session 3
-- All complete → say: > Already set up. Run `/ghost-writer:chapter` to start writing.
+- Tutto completato → di': > La configurazione è già completa. Esegui `/ghost-writer:chapter` per iniziare a scrivere.
 
-After each session completes, update `sessions/start.md` — check off the step, update current step and date.
+Al termine di ogni sessione, aggiorna `sessions/start.md`: spunta il passaggio, aggiorna il passaggio corrente e la data.
 
 When all three complete, mark `status: complete`.
 
 ---
 
-## Session 1 — Who Are You
+## Sessione 1 — Chi sei
 
-Tell the author:
-> Let's set up your book. Three short sessions — first: who are you as an author?
+Di' all'autore:
+> Configuriamo il tuo libro. Saranno tre brevi sessioni; cominciamo da te: chi sei come autore?
 
-Run `setup-author`. On complete, update session file. Say:
-> Author profile saved. Continue now or run `/ghost-writer:start` to resume later.
+Esegui `setup-author`. Al termine, aggiorna il file della sessione. Di':
+> Profilo autore salvato. Possiamo continuare ora oppure puoi eseguire `/ghost-writer:start` per riprendere più tardi.
 
 ---
 
-## Session 2 — What Is the Book
+## Sessione 2 — Di cosa parla il libro
 
 Tell the author:
-> Now let's define the book — what it argues, who it's for, and its structure.
+> Ora definiamo il libro: cosa sostiene, a chi si rivolge e come sarà strutturato.
 
 Run `setup-book`. On complete, update session file. Say:
-> Book profile saved. Continue now or run `/ghost-writer:start` to resume later.
+> Profilo del libro salvato. Possiamo continuare ora oppure puoi eseguire `/ghost-writer:start` per riprendere più tardi.
 
 ---
 
-## Session 3 — How Does It Sound
+## Sessione 3 — Che voce avrà
 
 Tell the author:
-> Last session: your voice. A few questions, then a writing sample if you have one.
+> Ultima sessione: la tua voce. Ti farò qualche domanda e, se ne hai uno, analizzeremo un tuo testo.
 
-Run `setup-voice`. On complete, mark session `status: complete`.
+Esegui `setup-voice`. Al termine, imposta lo stato della sessione su `status: complete`.
 
 ---
 
-## When Complete
+## Al completamento
 
 ```
-SETUP COMPLETE — [Book Title]
+CONFIGURAZIONE COMPLETATA — [Titolo del libro]
 ─────────────────────────────
-Genre preset:     [preset]
-Author:           [one line]
-Book:             [premise]
-Voice:            [sounds-like line]
-Chapters planned: [N]
+Preset di genere: [preset]
+Autore:           [una riga]
+Libro:             [premessa]
+Voce:              [descrizione della voce]
+Capitoli previsti: [N]
 ─────────────────────────────
 ```
 
 Say:
-> Run `/ghost-writer:chapter` to write your first chapter.
+> Esegui `/ghost-writer:chapter` per scrivere il tuo primo capitolo.

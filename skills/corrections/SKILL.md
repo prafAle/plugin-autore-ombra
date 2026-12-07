@@ -1,11 +1,10 @@
 ---
-description: Collect and apply the corrections the author makes while re-reading the book away from the computer. Generates a review PDF with paragraph IDs in the margin (3.12 = chapter 3, paragraph 12), imports highlights and comments from the annotated PDF, or parses free-form notes (phone notes, voice dictation, photos of marked-up printed pages). Everything goes into corrections.md, then gets applied one by one with confirmation.
+description: Raccoglie e applica le correzioni annotate dall'autore mentre rilegge il libro lontano dal computer. Genera un PDF di revisione con gli identificativi dei paragrafi a margine (3.12 = capitolo 3, paragrafo 12), importa evidenziazioni e commenti dal PDF annotato oppure elabora note libere, dettature vocali e foto di pagine stampate. Raccoglie tutto in corrections.md e applica le modifiche una alla volta, previa conferma.
 ---
 
 # Skill: Corrections
 
-> **Language**: `book.config.json → language`. Author may write in any language; always reply in the configured one. Default: English.
-
+> **Lingua**: `book.config.json → language`. L’autore può scrivere in qualsiasi lingua; rispondi sempre in quella configurata. Predefinita: italiano. Adatta alla lingua scelta tutti gli esempi e i modelli di testo mostrati all’autore, mantenendo invariati comandi e identificatori.
 Usage:
 - `/ghost-writer:corrections print [chapters]` — create the review PDF to read on the couch
 - `/ghost-writer:corrections import [annotated.pdf]` — import annotations from the PDF

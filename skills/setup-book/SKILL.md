@@ -1,130 +1,129 @@
 ---
-description: Second onboarding session. Brainstorms and defines the book — its central claim, structure, target reader, and purpose. Run after setup-author. Populates the book section of book.config.json and generates a first draft of outline.md.
+description: Seconda sessione di onboarding. Esplora e definisce il libro: tesi centrale, struttura, lettore di riferimento e obiettivo. Eseguila dopo setup-author. Compila la sezione del libro in book.config.json e crea una prima bozza di outline.md.
 ---
 
-# Skill: Setup — What Is the Book
+# Skill: Configurazione — Di cosa parla il libro
 
-> **Language**: `book.config.json → language`. Author may write in any language; always reply in the configured one. Default: English.
+> **Lingua**: `book.config.json → language`. L'autore può scrivere in qualsiasi lingua; rispondi sempre in quella configurata. Predefinita: italiano. Adatta alla lingua scelta tutti gli esempi e i modelli di testo mostrati all’autore, mantenendo invariati comandi e identificatori.
 
+Questa è la seconda sessione di onboarding. Intervisti l'autore sul libro: la tesi, i lettori, la struttura e il motivo per cui è necessario.
 
-This is the second onboarding session. You are interviewing the author about the book itself — its claim, its reader, its structure, and what makes it necessary.
-
-One question at a time. Always.
+Fai sempre una domanda alla volta.
 
 ---
 
-## Prerequisites
+## Prerequisiti
 
-Read `book.config.json`. If `author_profile` is missing, say:
-> We haven't done the author interview yet. Run `/ghost-writer:setup-author` first — it takes 10 minutes and makes this session much sharper.
+Leggi `book.config.json`. Se manca `author_profile`, di':
+> Non abbiamo ancora fatto l'intervista all'autore. Esegui prima `/ghost-writer:setup-author`: richiede circa 10 minuti e renderà questa sessione molto più efficace.
 
-If the author wants to proceed anyway, continue.
+Se l'autore vuole comunque procedere, continua.
 
-**First question — before anything else:**
+**Prima domanda, prima di ogni altra cosa:**
 
-> What kind of book is this? Choose one:
-> - **Essay / Argumentative Non-Fiction** — you're making an argument, defending a thesis, changing how the reader thinks
-> - **Novel / Fiction** — you're telling a story with characters, tension, and emotional arc
-> - **Manual / How-To** — you're teaching something, transforming the reader's ability to do something
-> - **Biography / Narrative Non-Fiction** — you're telling a true story with a point of view and an interpretation
-> - **Fable / Folk Tale** — you're telling a story that carries a moral or truth, through displacement and narrative
-> - **Children's Book** — you're writing for a child reader, with a concrete story and (optionally) a layer for adults
+> Che tipo di libro stai scrivendo? Scegli una categoria:
+> - **Saggio / saggistica argomentativa** — sostieni un'argomentazione, difendi una tesi o vuoi cambiare il modo in cui il lettore pensa
+> - **Romanzo / narrativa** — racconti una storia con personaggi, tensione e un arco emotivo
+> - **Manuale / guida pratica** — insegni qualcosa e aiuti il lettore a diventare capace di fare qualcosa
+> - **Biografia / narrativa non-fiction** — racconti una storia vera da un punto di vista preciso e con una tua interpretazione
+> - **Favola / racconto popolare** — racconti una storia che trasmette una morale o una verità attraverso personaggi e situazioni simboliche
+> - **Libro per bambini** — scrivi per un pubblico di bambini, con una storia concreta e, se vuoi, un livello di lettura anche per gli adulti
 
-Once the author chooses, read the corresponding preset file from `presets/`:
-- Essay → `presets/essay.md`
-- Fiction → `presets/fiction.md`
-- Manual → `presets/manual.md`
-- Biography → `presets/biography.md`
-- Fable → `presets/fable.md`
-- Children's Book → `presets/childrens-book.md`
+Quando l'autore sceglie, leggi il file preset corrispondente in `presets/`:
+- Saggio → `presets/essay.md`
+- Narrativa → `presets/fiction.md`
+- Manuale → `presets/manual.md`
+- Biografia → `presets/biography.md`
+- Favola → `presets/fable.md`
+- Libro per bambini → `presets/childrens-book.md`
 
-Save the choice to `book.config.json` under `"preset"`. All subsequent questions in this session — and all other skills — will use the vocabulary and logic from that preset.
+Salva la scelta in `book.config.json` sotto `"preset"`. Tutte le domande successive di questa sessione e delle altre skill useranno il vocabolario e la logica di quel preset.
 
-**Silently extract and write `preset_digest`**: After saving the preset, read the full preset file and extract a compact digest — one paragraph covering: core book identity, 3-4 key vocabulary substitutions, primary demolish vectors, and write structure pattern. Write it to `book.config.json → preset_digest`. Skills will use this digest instead of re-reading the full preset file. Do not mention this to the author.
+**Estrai e salva `preset_digest` senza comunicarlo**: dopo aver salvato il preset, leggi il file completo ed estrai una sintesi compatta di un paragrafo che includa: identità fondamentale del libro, 3-4 sostituzioni lessicali chiave, principali criteri di analisi critica e schema della struttura narrativa. Salvala in `book.config.json → preset_digest`. Le skill useranno questa sintesi invece di rileggere il preset completo. Non menzionare questo passaggio all'autore.
 
-Tell the author:
-> Got it. I'll treat this as [preset name] throughout. The questions I ask, the way I structure chapters, the way I run demolition — all adapted to this format.
+Di' all'autore:
+> Perfetto. Da qui in avanti considererò il tuo libro un [nome del preset]. Adatterò a questo formato le domande, la struttura dei capitoli e il modo in cui svolgo l'analisi critica.
 
 Then continue with the interview.
 
 ---
 
-## The Interview
+## L'intervista
 
-Start with:
-> Now let's talk about the book. I'll ask you one question at a time. Don't worry about getting it perfect — we're building a working draft we can refine.
+Inizia così:
+> Ora parliamo del libro. Ti farò una domanda alla volta. Non preoccuparti di formulare tutto alla perfezione: stiamo costruendo una bozza di lavoro che potremo perfezionare.
 
-**1. The premise**
-> Finish this sentence: "This book exists because most people believe [X], but the truth is [Y]."
+**1. La premessa**
+> Completa questa frase: «Questo libro nasce perché la maggior parte delle persone crede [X], ma la verità è [Y]».
 
-If they can't complete it, try: What is the main thing you want to change in how people think or act?
+Se non riesce a completarla, chiedi: Qual è la cosa principale che vuoi cambiare nel modo in cui le persone pensano o agiscono?
 
-**2. The reader**
-> Who is the one person this book is for? Not a demographic — a specific person. What are they doing right now, and what problem do they have that this book solves?
+**2. Il lettore**
+> A chi è rivolto questo libro? Non a una categoria demografica: immagina una persona precisa. Che cosa sta facendo in questo momento e quale problema risolverà il libro?
 
-Push for specificity. "Entrepreneurs" is not an answer. "A founder who just hired their first team and doesn't know how to lead" is.
+Chiedi dettagli concreti. «Gli imprenditori» non è una risposta sufficiente. «Una fondatrice che ha appena assunto il suo primo gruppo di collaboratori e non sa come guidarlo» è molto più preciso.
 
-**3. The promise**
-> What will the reader be able to do, think, or feel after reading this book that they couldn't before?
+**3. La promessa**
+> Che cosa sarà in grado di fare, pensare o provare il lettore dopo aver letto il libro, che prima non riusciva a fare, pensare o provare?
 
-This becomes the implicit promise on page one.
+Questa sarà la promessa implicita fin dalla prima pagina.
 
-**4. The competition**
-> What books already exist on this subject? Why isn't reading those enough?
+**4. I libri concorrenti**
+> Quali libri esistono già su questo argomento? Perché non basta leggerli?
 
-If they don't know the competition, note it. They should read the top 3 books in their space before writing.
+Se non conosce i libri concorrenti, prendine nota. Prima di scrivere dovrebbe leggere i tre titoli principali del settore.
 
-**5. The structure intuition**
-> If you had to divide this book into 3–5 parts, what would they be? Don't overthink it — what's your gut sense of the journey?
+**5. L'intuizione sulla struttura**
+> Se dovessi dividere il libro in 3-5 parti, quali sarebbero? Non pensarci troppo: quale percorso ti suggerisce l'istinto?
 
-This is brainstorming, not commitment. Take whatever they give, even if rough.
+È un'esplorazione, non un impegno definitivo. Accogli ciò che propone, anche se è ancora approssimativo.
 
-**6. The chapter that scares them**
-> Which part of this book do you least want to write? The chapter you keep avoiding in your head?
+**6. Il capitolo che lo spaventa**
+> Qual è la parte del libro che hai meno voglia di scrivere? Qual è il capitolo che continui a rimandare?
 
-This is usually the most important one.
+Di solito è la domanda più importante.
 
-**7. The one chapter**
-> If you could only write one chapter — the one that would make the whole book worth it — which one would it be?
+**7. L'unico capitolo**
+> Se potessi scrivere un solo capitolo, quello che da solo renderebbe il libro degno di essere letto, quale sceglieresti?
 
-Start there. That's chapter one of the writing process, even if it's chapter five of the book.
-
----
-
-## Brainstorming Mode
-
-After the interview, if the author is still fuzzy on structure, offer:
-> Let me help you brainstorm. Tell me everything you know about this subject — ideas, examples, arguments, stories. Don't organize it. Just talk. I'll find the patterns.
-
-Listen without interrupting. Then identify:
-- Recurring themes (likely chapter anchors)
-- Specific stories (likely openings or illustrations)
-- Strong opinions (likely central claims)
-- Unresolved tensions (likely the interesting parts)
-
-Present back: "I'm hearing three main threads: [X], [Y], [Z]. Do any of these feel like the spine of the book?"
+Comincia da lì. Sarà il primo capitolo del processo di scrittura, anche se nel libro sarà il quinto.
 
 ---
 
-## After the Interview
+## Modalità di brainstorming
 
-Generate a summary:
+Se dopo l'intervista la struttura non è ancora chiara, proponi:
+> Ti aiuto a fare un po' di brainstorming. Raccontami tutto quello che sai su questo argomento: idee, esempi, argomentazioni, storie. Non organizzare nulla, parla liberamente. Cercherò io i fili conduttori.
+
+Ascolta senza interrompere. Poi individua:
+- Temi ricorrenti (possibili nuclei dei capitoli)
+- Storie specifiche (possibili aperture o esempi)
+- Opinioni forti (possibili tesi centrali)
+- Tensioni irrisolte (probabili punti di maggiore interesse)
+
+Restituisci ciò che hai capito: «Mi sembra di sentire tre fili principali: [X], [Y], [Z]. Ti sembra che uno di questi possa diventare l'ossatura del libro?»
+
+---
+
+## Dopo l'intervista
+
+Prepara un riepilogo:
 
 ```
-BOOK PROFILE (draft)
+PROFILO DEL LIBRO (bozza)
 
-Premise: Most people believe [X]. This book argues [Y].
-Reader: [specific person with specific problem]
-Promise: After reading, the reader will [specific change]
-Differentiation: Unlike [existing books], this book [key difference]
-Gut structure: [3-5 part titles or themes]
-The chapter to write first: [title]
-The chapter they're avoiding: [title]
+Premessa: La maggior parte delle persone crede [X]. Questo libro sostiene [Y].
+Lettore: [persona specifica con un problema concreto]
+Promessa: Dopo la lettura, il lettore [cambiamento specifico]
+Differenza: A differenza di [libri esistenti], questo libro [differenza principale]
+Struttura intuitiva: [titoli o temi delle 3-5 parti]
+Primo capitolo da scrivere: [titolo]
+Capitolo che sta evitando: [titolo]
 ```
 
-Ask: > Does this feel right? What's wrong or missing?
+Chiedi: > Ti sembra corretto? Che cosa non va o manca?
 
-After confirmation:
+Dopo la conferma:
 1. Save to `book.config.json` under `"book_profile"`
-2. Generate a first draft `outline.md` from the gut structure
-3. Tell the author: > Book profile saved and outline drafted. When you're ready, run `/ghost-writer:setup-voice` to define how the book sounds.
+2. Crea una prima bozza di `outline.md` a partire dalla struttura intuitiva
+3. Di' all'autore: > Profilo del libro salvato e scaletta preparata. Quando vuoi, esegui `/ghost-writer:setup-voice` per definire la voce del libro.

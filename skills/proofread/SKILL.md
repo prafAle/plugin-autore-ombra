@@ -1,11 +1,10 @@
 ---
-description: Grammar and style check for a chapter or section. Finds grammatical errors, style inconsistencies, repeated words, rhythm problems, and forbidden phrases from the author's voice profile. Run before integrating feedback or before final draft.
+description: Controlla grammatica e stile di un capitolo o di una sezione. Individua errori grammaticali, incoerenze stilistiche, ripetizioni, problemi di ritmo e formulazioni vietate dal profilo della voce dell'autore. Eseguila prima di integrare i riscontri o prima della bozza finale.
 ---
 
 # Skill: Proofread
 
-> **Language**: `book.config.json → language`. Author may write in any language; always reply in the configured one. Default: English.
-
+> **Lingua**: `book.config.json → language`. L’autore può scrivere in qualsiasi lingua; rispondi sempre in quella configurata. Predefinita: italiano. Adatta alla lingua scelta tutti gli esempi e i modelli di testo mostrati all’autore, mantenendo invariati comandi e identificatori.
 Reads a chapter and identifies grammar errors, style violations, and prose problems. Reports findings by category, severity first. Does not rewrite — reports and waits for the author to decide what to fix.
 
 ---

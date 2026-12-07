@@ -1,11 +1,10 @@
 ---
-description: Guided closing macro. Runs the complete book-closing sequence — introduction, conclusion, arc audit, manuscript assembly. Supports resume: if interrupted, picks up from the last completed step.
+description: Macro guidata per concludere il libro. Esegue l'intera sequenza di chiusura: introduzione, conclusione, verifica dell'arco narrativo e assemblaggio del manoscritto. Se viene interrotta, può essere ripresa dall'ultimo passaggio completato.
 ---
 
 # Macro: Finish
 
-> **Language**: `book.config.json → language`. Author may write in any language; always reply in the configured one. Default: English.
-
+> **Lingua**: `book.config.json → language`. L’autore può scrivere in qualsiasi lingua; rispondi sempre in quella configurata. Predefinita: italiano. Adatta alla lingua scelta tutti gli esempi e i modelli di testo mostrati all’autore, mantenendo invariati comandi e identificatori.
 
 Closes the book. Supports resume — if interrupted, picks up where it left off.
 

@@ -1,14 +1,14 @@
 # Demolition History
 
-> Global log of all demolition cycles across the entire book.
-> Updated automatically after every demolish + integrate cycle.
-> Used by consistency-check and demolish to identify recurring patterns.
+> Registro generale di tutti i cicli di analisi critica del libro.
+> Aggiornato automaticamente dopo ogni ciclo demolish + integrate.
+> Usato da consistency-check e demolish per individuare schemi ricorrenti.
 
 ---
 
 ## Summary
 
-| Metric | Count |
+| Metrica | Conteggio |
 |---|---|
 | Total demolition cycles | 0 |
 | Total issues raised | 0 |
@@ -21,57 +21,57 @@
 
 ## Recurring Patterns
 
-Issues that have appeared in more than one chapter. These are structural tendencies of the author or the book — not isolated problems.
+Problemi comparsi in più di un capitolo. Sono tendenze strutturali dell'autore o del libro, non casi isolati.
 
-| Pattern | Category | Appeared in | Status |
+| Schema | Categoria | Presente in | Stato |
 |---|---|---|---|
-| [description of recurring issue] | [category] | Ch. 1, Ch. 3 | [watch / addressed / accepted] |
+| [descrizione del problema ricorrente] | [category] | Cap. 1, Cap. 3 | [watch / addressed / accepted] |
 
 ---
 
 ## Open Deferred Issues
 
-Issues deferred in chapter-level cycles that have not yet been resolved anywhere in the book.
+Problemi rinviati nei cicli dei singoli capitoli e non ancora risolti nel libro.
 
-| Issue | Chapter | Deferred in cycle | Notes |
+| Problema | Capitolo | Rinviato nel ciclo | Note |
 |---|---|---|---|
-| [issue description] | Ch. X | Cycle N | [why it was deferred] |
+| [descrizione del problema] | Cap. X | Ciclo N | [motivo del rinvio] |
 
 ---
 
 ## Accepted Limitations
 
-Issues declared out of scope at the chapter level. Listed here for visibility — if the same limitation is accepted in multiple chapters, it may need explicit acknowledgment at the book level.
+Problemi dichiarati fuori ambito a livello di capitolo. Sono elencati qui per visibilità: se la stessa limitazione viene accettata in più capitoli, potrebbe essere necessario riconoscerla esplicitamente a livello di libro.
 
-| Limitation | Chapters | Book-level acknowledgment |
+| Limitazione | Capitoli | Riconoscimento a livello di libro |
 |---|---|---|
-| [limitation] | Ch. X, Ch. Y | [none / planned for conclusion / addressed in intro] |
+| [limitazione] | Cap. X, Cap. Y | [nessuno / previsto nella conclusione / affrontato nell'introduzione] |
 
 ---
 
 ## Full Log
 
-### Chapter 1 — [Title]
+### Chapter 1 — [Titolo]
 
-**Cycle 1** — [date]
+**Cycle 1** — [data]
 
 | Issue | Category | Status |
 |---|---|---|
-| [issue] | [category] | integrated (v1.1) |
-| [issue] | [category] | deferred |
+| [problema] | [category] | integrated (v1.1) |
+| [problema] | [category] | deferred |
 
 ---
 
-### Chapter 2 — [Title]
+### Chapter 2 — [Titolo]
 
-*(no cycles yet)*
+*(nessun ciclo per ora)*
 
 ---
 
 ## Archived Cycles
 
-Chapters whose demolition is fully resolved (all issues integrated or accepted as limitations). Moved here automatically when a chapter reaches `status: complete` in `outline.md` with no open deferred issues. Demolish and consistency-check skip this section.
+Capitoli la cui analisi critica è stata completata (tutti i problemi sono stati integrati o accettati come limitazioni). Vengono spostati qui automaticamente quando un capitolo raggiunge `status: complete` in `outline.md` e non ha problemi rinviati aperti. Demolish e consistency-check ignorano questa sezione.
 
 ---
 
-*(empty — no chapters archived yet)*
+*(vuoto: nessun capitolo archiviato)*

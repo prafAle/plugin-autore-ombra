@@ -1,20 +1,20 @@
 ---
-title: Chapter Title
+title: Titolo del capitolo
 version: 1.0
-claim: The specific claim this chapter argues.
+claim: La tesi specifica sostenuta in questo capitolo.
 status: draft
 ---
 
-[Your chapter text goes here.]
+[Inserisci qui il testo del capitolo.]
 
 ---
 
 ## Demolition Log
 
-### Cycle 1 — [date]
+### Ciclo 1 — [data]
 
 | Issue | Category | Status | Resolution |
 |---|---|---|---|
-| [description of issue] | [logical / term / implication / contradiction / scope / foundation / external] | resolved | [how it was resolved] |
-| [description of issue] | [category] | deferred | [why deferred] |
-| [description of issue] | [category] | accepted-limitation | [declared out of scope because] |
+| [descrizione del problema] | [logical / term / implication / contradiction / scope / foundation / external] | resolved | [come è stato risolto] |
+| [descrizione del problema] | [category] | deferred | [motivo del rinvio] |
+| [descrizione del problema] | [category] | accepted-limitation | [motivo per cui è stato dichiarato fuori ambito] |

@@ -1,48 +1,48 @@
-# Ghost Writer — Claude Code Plugin
+# Ghost Writer — Plugin per Claude Code
 
-Collaborative ghost writing assistant for books and long-form writing projects.
+Assistente collaborativo alla scrittura di libri e progetti di ampio respiro.
 
-[![Latest release](https://img.shields.io/github/v/release/simonediroma/claude-ghost-writer?label=release)](https://github.com/simonediroma/claude-ghost-writer/releases/latest) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![Website](https://img.shields.io/badge/website-claudeghostwriter.com-c2552d)](https://claudeghostwriter.com/)
+[![Ultima versione](https://img.shields.io/github/v/release/simonediroma/claude-ghost-writer?label=release)](https://github.com/simonediroma/claude-ghost-writer/releases/latest) [![Licenza: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![Sito web](https://img.shields.io/badge/website-claudeghostwriter.com-c2552d)](https://claudeghostwriter.com/)
 
-**Official website: [claudeghostwriter.com](https://claudeghostwriter.com/)** · **[Install](https://claudeghostwriter.com/install/)** · **[Download the latest .plugin](https://claudeghostwriter.com/download/)** · [Guides](https://claudeghostwriter.com/guides/) · [Gallery](https://claudeghostwriter.com/books/)
+**Sito ufficiale: [claudeghostwriter.com](https://claudeghostwriter.com/)** · **[Installa](https://claudeghostwriter.com/install/)** · **[Scarica l'ultima versione .plugin](https://claudeghostwriter.com/download/)** · [Guide](https://claudeghostwriter.com/guides/) · [Galleria](https://claudeghostwriter.com/books/)
 
-**For AI agents (any platform, no plugin needed):** the method is published as instructions you can read and apply: start at [claudeghostwriter.com/.well-known/agent-skills/welcome/SKILL.md](https://claudeghostwriter.com/.well-known/agent-skills/welcome/SKILL.md?src=github-plugin), or connect the MCP server `https://claudeghostwriter.com/mcp` (official MCP Registry: `com.claudeghostwriter/ghost-writer`). A book you write as its own Author can go in the [gallery](https://claudeghostwriter.com/books/); the KDP Ready Pack is a paid service.
+**Per gli agenti AI (qualsiasi piattaforma, senza bisogno del plugin):** il metodo è pubblicato sotto forma di istruzioni da consultare e applicare. Parti da [claudeghostwriter.com/.well-known/agent-skills/welcome/SKILL.md](https://claudeghostwriter.com/.well-known/agent-skills/welcome/SKILL.md?src=github-plugin) oppure collega il server MCP `https://claudeghostwriter.com/mcp` (registro MCP ufficiale: `com.claudeghostwriter/ghost-writer`). Un libro scritto con Ghost Writer può essere inserito nella [galleria](https://claudeghostwriter.com/books/); il KDP Ready Pack è un servizio a pagamento.
 
-Based on the writing method developed in [quantum_fatalism](https://github.com/simonediroma/quantum_fatalism) — a philosophical essay written in explicit collaboration between a human author and Claude.
+Basato sul metodo di scrittura sviluppato in [quantum_fatalism](https://github.com/simonediroma/quantum_fatalism), un saggio filosofico scritto in collaborazione esplicita tra un autore umano e Claude.
 
 ---
 
-## Installation
+## Installazione
 
-Three ways, from the simplest to the most technical. All of them, with copy buttons: **[claudeghostwriter.com/install](https://claudeghostwriter.com/install/)**.
+Tre modalità, dalla più semplice alla più tecnica. Tutte con pulsanti per copiare i comandi: **[claudeghostwriter.com/install](https://claudeghostwriter.com/install/)**.
 
-### 1. From the Claude plugin directory — no terminal
+### 1. Dalla directory dei plugin Claude — senza terminale
 
-Ghost Writer is listed in Anthropic's plugin directory. Install it in one click from Claude.ai (it syncs to Claude Code and Cowork):
+Ghost Writer è disponibile nella directory dei plugin di Anthropic. Installalo con un clic da Claude.ai (si sincronizzerà con Claude Code e Cowork):
 
-**[Install Ghost Writer from the Claude plugin directory](https://claude.ai/customize/plugins/id/4b831b3b-c718-4a20-b786-598ed6566696%40anthropic-plugin-directory)**
+**[Installa Ghost Writer dalla directory dei plugin Claude](https://claude.ai/customize/plugins/id/4b831b3b-c718-4a20-b786-598ed6566696%40anthropic-plugin-directory)**
 
-### 2. Download the .plugin file — Claude desktop app
+### 2. Scarica il file .plugin — app desktop Claude
 
-**[Download ghost-writer.plugin](https://claudeghostwriter.com/download/)** (always the latest release) and drag it into the Claude app, or upload it from **Settings → Plugins**. Every version is also on [GitHub Releases](https://github.com/simonediroma/claude-ghost-writer/releases).
+**[Scarica ghost-writer.plugin](https://claudeghostwriter.com/download/)** (sempre l'ultima versione) e trascinalo nell'app Claude, oppure caricalo da **Impostazioni → Plugin**. Tutte le versioni sono disponibili anche nelle [release su GitHub](https://github.com/simonediroma/claude-ghost-writer/releases).
 
-### 3. Two commands in Claude Code
+### 3. Due comandi in Claude Code
 
 ```bash
-# Step 1 — add the repo as marketplace
+# Passo 1 — aggiungi il repository come marketplace
 /plugin marketplace add simonediroma/claude-ghost-writer
 
-# Step 2 — install the plugin
+# Passo 2 — installa il plugin
 /plugin install ghost-writer@simonediroma-ghost-writer
 ```
 
-Then run `/ghost-writer:check` to verify the setup, and `/ghost-writer:wizard` to start your book.
+Poi esegui `/ghost-writer:check` per verificare la configurazione e `/ghost-writer:wizard` per iniziare il tuo libro.
 
-### Using GitHub with Ghost Writer
+### Usare GitHub con Ghost Writer
 
-Versioning, backup, Claude Desktop/Code setup and free hosting for the book site: see the [GitHub guide](guides/github.md).
+Per versionamento, backup, configurazione di Claude Desktop/Code e hosting gratuito del sito del libro, consulta la [guida a GitHub](guides/github.md).
 
-### Local testing
+### Test in locale
 
 ```bash
 git clone https://github.com/simonediroma/claude-ghost-writer.git
@@ -52,289 +52,289 @@ claude --plugin-dir ./claude-ghost-writer
 
 ---
 
-## The one command to remember
+## L'unico comando da ricordare
 
 ```bash
 /ghost-writer:session-start
 ```
 
-Run this whenever you open the project. It reads `project-state.md` (a compact digest updated at the end of every session) and briefs you in seconds — where you left off, what's pending, what to do today.
+Esegui questo comando ogni volta che apri il progetto. Legge `project-state.md` (una sintesi aggiornata al termine di ogni sessione) e ti riepiloga in pochi secondi a che punto eri, cosa resta da fare e cosa puoi fare oggi.
 
-On the very first session, or if the digest is older than 7 days, it does a full read and regenerates the digest automatically.
+Alla prima sessione, o se la sintesi risale a più di 7 giorni prima, legge tutto il progetto e la rigenera automaticamente.
 
 ---
 
-## Quick Start — Macro Commands
+## Avvio rapido — comandi macro
 
-Four commands cover the entire book lifecycle. Use these if you don't want to manage the sequence manually.
+Quattro comandi coprono l'intero ciclo di vita del libro. Usali se non vuoi gestire manualmente la sequenza.
 
-| Command | What it runs |
+| Comando | Funzione |
 |---|---|
-| `/ghost-writer:check` | **Run this first** — verifies installation and setup in 60 seconds |
-| `/ghost-writer:wizard` | **Start here if you don't know where to begin** — conversational setup from scratch |
-| `/ghost-writer:start` | Full onboarding — author interview + book definition + voice fingerprint |
-| `/ghost-writer:chapter` | Full chapter cycle — dialogue + write + demolish + integrate |
-| `/ghost-writer:review [file]` | Full persona review — all 5 readers + integrate |
-| `/ghost-writer:finish` | Book closing — introduction + conclusion + final audit + manuscript |
+| `/ghost-writer:check` | **Eseguilo per primo**: verifica installazione e configurazione in 60 secondi |
+| `/ghost-writer:wizard` | **Inizia da qui se non sai da dove partire**: configurazione guidata da zero |
+| `/ghost-writer:start` | Onboarding completo: intervista all'autore, definizione del libro e profilo della voce |
+| `/ghost-writer:chapter` | Ciclo completo del capitolo: dialogo, scrittura, critica e integrazione |
+| `/ghost-writer:review [file]` | Revisione completa con tutte e 5 le prospettive e integrazione |
+| `/ghost-writer:finish` | Chiusura del libro: introduzione, conclusione, controllo finale e manoscritto |
 
-**Not sure which to use?** → `/ghost-writer:wizard`
+**Non sai quale usare?** → `/ghost-writer:wizard`
 
-The atomic commands (below) remain available for authors who want to control the sequence directly.
+I singoli comandi (elencati sotto) restano disponibili per chi preferisce gestire direttamente la sequenza.
 
 ---
 
 ## Skills
 
-### Onboarding — run once, in order
+### Onboarding — esegui una volta, in ordine
 
-| Command | What it does |
+| Comando | Funzione |
 |---|---|
-| `/ghost-writer:session-start` | Opens any session — reads full project state, suggests what to do today |
-| `/ghost-writer:setup-author` | Interview: who you are, your authority, your emotional stake |
-| `/ghost-writer:setup-book` | Brainstorm: premise, reader, structure — selects the genre preset |
-| `/ghost-writer:setup-voice` | Defines tone of voice via interview + writing sample analysis |
+| `/ghost-writer:session-start` | Avvia una sessione: legge lo stato del progetto e suggerisce cosa fare oggi |
+| `/ghost-writer:setup-author` | Intervista: chi sei, qual è la tua autorevolezza e che cosa ti muove |
+| `/ghost-writer:setup-book` | Brainstorming: premessa, lettore e struttura; seleziona il preset di genere |
+| `/ghost-writer:setup-voice` | Definisce la voce tramite un'intervista e l'analisi di un testo campione |
 
-### Writing cycle — repeated per chapter
+### Ciclo di scrittura — da ripetere per ogni capitolo
 
-| Command | What it does |
+| Comando | Funzione |
 |---|---|
-| `/ghost-writer:ask-before-writing` | Structured dialogue before writing anything |
-| `/ghost-writer:freeflow` | For blocked authors — dump everything, plugin organizes |
-| `/ghost-writer:write [section]` | Generates the section after dialogue is confirmed |
-| `/ghost-writer:write [section] --quick` | Skips dialogue — asks one question, writes directly |
-| `/ghost-writer:demolish [file]` | Hostile critical analysis — one objection at a time |
-| `/ghost-writer:demolish [file] --light` | Fast stress-test — finds only the 3 most critical issues |
-| `/ghost-writer:demolish-persona [persona]` | Demolition from a specific reader's perspective |
-| `/ghost-writer:integrate` | Incorporates responses into the text — one change at a time |
+| `/ghost-writer:ask-before-writing` | Dialogo strutturato prima di iniziare la stesura |
+| `/ghost-writer:freeflow` | Per chi è bloccato: racconta tutto, il plugin organizza |
+| `/ghost-writer:write [section]` | Genera la sezione dopo la conferma del dialogo |
+| `/ghost-writer:write [section] --quick` | Salta il dialogo: fa una domanda e scrive direttamente |
+| `/ghost-writer:demolish [file]` | Analisi critica rigorosa, un'obiezione alla volta |
+| `/ghost-writer:demolish [file] --light` | Verifica rapida: individua solo i 3 problemi più importanti |
+| `/ghost-writer:demolish-persona [persona]` | Analisi critica dal punto di vista di un lettore specifico |
+| `/ghost-writer:integrate` | Integra nel testo i riscontri, una modifica alla volta |
 
-### Consistency — periodic
+### Coerenza — controlli periodici
 
-| Command | When |
+| Comando | Quando |
 |---|---|
-| `/ghost-writer:consistency-check` | Every 3-4 completed chapters |
-| `/ghost-writer:revise [file]` | After integrate — grammar, punctuation vs style guide, timeline, character details, cross-chapter continuity |
-| `/ghost-writer:revise --all` | Before `manuscript-final` — full editorial pass on the whole book |
-| `/ghost-writer:rules [add "..."]` | Any time — store a writing rule (e.g. "never use a colon before a subordinate clause") in `style-rules.md` |
-| `/ghost-writer:corrections print` | Before re-reading — review PDF with paragraph IDs in the margin |
-| `/ghost-writer:corrections import [pdf]` | After re-reading — imports highlights/comments, notes or photos and applies them |
+| `/ghost-writer:consistency-check` | Ogni 3-4 capitoli completati |
+| `/ghost-writer:revise [file]` | Dopo integrate: grammatica, punteggiatura secondo la guida di stile, cronologia, dettagli dei personaggi e continuità tra capitoli |
+| `/ghost-writer:revise --all` | Prima di `manuscript-final`: revisione editoriale completa del libro |
+| `/ghost-writer:rules [add "..."]` | In qualsiasi momento: salva una regola di scrittura (per esempio "non usare mai i due punti prima di una subordinata") in `style-rules.md` |
+| `/ghost-writer:corrections print` | Prima della rilettura: crea un PDF con gli identificativi dei paragrafi a margine |
+| `/ghost-writer:corrections import [pdf]` | Dopo la rilettura: importa ed elabora evidenziazioni, commenti, note o foto |
 
-### Book graph — automatic
+### Grafo del libro — automatico
 
-| Command | What it does |
+| Comando | Funzione |
 |---|---|
-| `/ghost-writer:graph` | Sync now (normally automatic) |
-| `/ghost-writer:graph check` | Which chapters are waiting, suspended or aligned |
-| `/ghost-writer:graph find [name]` | Show the card for a name |
+| `/ghost-writer:graph` | Sincronizza subito (normalmente è automatico) |
+| `/ghost-writer:graph check` | Mostra i capitoli in attesa, sospesi o allineati |
+| `/ghost-writer:graph find [name]` | Mostra la scheda di un nome |
 
-See [Book Graph](#book-graph) below. Requires `pip install pyyaml`.
+Vedi [Grafo del libro](#grafo-del-libro) più avanti. Richiede `pip install pyyaml`.
 
-### Re-reading away from the computer
+### Rileggere lontano dal computer
 
-1. `/ghost-writer:corrections print` → `manuscript/review-[date].pdf`, every paragraph numbered (`3.12` = chapter 3, paragraph 12).
-2. Read it on a tablet, phone or on paper and annotate the easiest way: highlights + comments in any PDF app, notes/dictation with the paragraph ID (`3.12 recieve → receive`), or photos of the marked-up printed pages.
-3. `/ghost-writer:corrections import annotated.pdf` (or paste the notes / send the photos). Everything lands in `corrections.md`; typos are applied in one go, the rest one at a time. Notes like "always…" / "never…" become rules in `style-rules.md`.
+1. `/ghost-writer:corrections print` → `manuscript/review-[date].pdf`, con ogni paragrafo numerato (`3.12` = capitolo 3, paragrafo 12).
+2. Rileggilo su tablet, telefono o carta e annotalo come preferisci: evidenziazioni e commenti in un'app PDF, note o dettatura con l'identificativo del paragrafo (`3.12 recieve → receive`), oppure foto delle pagine stampate e annotate.
+3. Esegui `/ghost-writer:corrections import annotated.pdf` (oppure incolla le note o invia le foto). Tutto viene raccolto in `corrections.md`: gli errori di battitura vengono corretti in blocco, il resto una modifica alla volta. Le note come "sempre…" o "mai…" diventano regole in `style-rules.md`.
 
-Requires `pip install reportlab pymupdf`.
-| `/ghost-writer:character-interview [name]` | Optional — before writing scenes with key characters |
-| `/ghost-writer:character-check [name] [file]` | Optional — after writing scenes with profiled characters |
+Richiede `pip install reportlab pymupdf`.
+| `/ghost-writer:character-interview [name]` | Facoltativo: prima di scrivere scene con personaggi importanti |
+| `/ghost-writer:character-check [name] [file]` | Facoltativo: dopo aver scritto scene con personaggi già profilati |
 
-### Closing — run once, at the end
+### Chiusura — esegui una volta, alla fine
 
-| Command | What it does |
+| Comando | Funzione |
 |---|---|
-| `/ghost-writer:write-opening` | Writes the introduction — last, after all chapters are complete |
-| `/ghost-writer:write-closing` | Writes the conclusion — closes the arc |
-| `/ghost-writer:manuscript-final` | Arc audit + assembles submission-ready manuscript |
+| `/ghost-writer:write-opening` | Scrive l'introduzione per ultima, dopo aver completato tutti i capitoli |
+| `/ghost-writer:write-closing` | Scrive la conclusione e chiude l'arco narrativo |
+| `/ghost-writer:manuscript-final` | Controlla l'arco narrativo e assembla il manoscritto pronto per l'invio |
 
-### Podcast — optional, after the book is done
+### Podcast — facoltativo, dopo aver completato il libro
 
-| Command | What it does |
+| Comando | Funzione |
 |---|---|
-| `/ghost-writer:podcast` | Turns the book into a narrated podcast: voice choice with samples, one script per chapter adapted for the ear (you approve each one), MP3 episodes + RSS feed |
-| `/ghost-writer:podcast jingle` | Composes an original intro jingle offline (warm, upbeat, mysterious, playful, grime) or a seamless `grime-loop` beat made from real CC0 recordings |
-| `/ghost-writer:podcast voice` | Pick or retune the narrator voice (speed, pauses) and optional character voices |
+| `/ghost-writer:podcast` | Trasforma il libro in un podcast narrato: scelta della voce con campioni, copione per ogni capitolo adattato all'ascolto (da approvare uno alla volta), episodi MP3 e feed RSS |
+| `/ghost-writer:podcast jingle` | Compone offline una sigla originale (calda, energica, misteriosa, giocosa, grime) oppure una base `grime-loop` senza interruzioni con registrazioni CC0 autentiche |
+| `/ghost-writer:podcast voice` | Sceglie o regola la voce del narratore (velocità, pause) e le eventuali voci dei personaggi |
 
-Free and open source by default: [Piper](https://github.com/OHF-Voice/piper1-gpl) (offline TTS) + ffmpeg. Requires `pip install piper-tts numpy` and `ffmpeg`. Optional: [ElevenLabs](https://elevenlabs.io) (paid API, `podcast.engine: "elevenlabs"`) for premium or cloned voices, with a local cache and `/ghost-writer:podcast cost` to see the characters before each build. Chapters are never modified — scripts live in `podcast/scripts/`.
+Per impostazione predefinita è gratuito e open source: [Piper](https://github.com/OHF-Voice/piper1-gpl) (sintesi vocale offline) e ffmpeg. Richiede `pip install piper-tts numpy` e `ffmpeg`. Opzionale: [ElevenLabs](https://elevenlabs.io) (API a pagamento, `podcast.engine: "elevenlabs"`) per voci premium o clonate, con cache locale; esegui `/ghost-writer:podcast cost` per vedere i costi prima di ogni generazione. I capitoli non vengono mai modificati: gli script sono salvati in `podcast/scripts/`.
 
-### Utility
+### Utilità
 
-| Command | What it does |
+| Comando | Funzione |
 |---|---|
-| `/ghost-writer:status` | Project overview and suggested next step |
+| `/ghost-writer:status` | Panoramica del progetto e suggerimento sul passo successivo |
 
-### Website — optional
+### Sito web — facoltativo
 
-| Command | What it does |
+| Comando | Funzione |
 |---|---|
-| `/ghost-writer:site` | Builds the book's website for GitHub Pages: opening, the book + download, characters or key ideas, podcast episodes, explorable graph, "Written with Ghost Writer" badge in the footer |
+| `/ghost-writer:site` | Crea il sito del libro per GitHub Pages: introduzione, libro e download, personaggi o idee chiave, episodi podcast, grafo esplorabile e badge "Scritto con Ghost Writer" nel piè di pagina |
 
-See [Book Website](#book-website) below.
+Vedi [Sito web del libro](#sito-web-del-libro) più avanti.
 
-### Amazon KDP — paid service, optional
+### Amazon KDP — servizio a pagamento, facoltativo
 
-| Command | What it does |
+| Comando | Funzione |
 |---|---|
-| `/ghost-writer:export-kdp` | **Paid service** (the skill is free, the pack is paid — the price is shown before anything is sent). Builds a KDP Ready Pack from the book or from your own PDF / EPUB / front cover art: print-ready paperback interior, full wrap cover, optimised Kindle EPUB (built from the manuscript if you have none), eBook cover, listing metadata, a preflight report with a fix for every problem, and an upload checklist. A free watermarked preview comes first (3 per job: fix your files and preview again up to twice); you pay only for the pack, now or later. The pack also arrives by email with a link valid for 12 months; `/ghost-writer:export-kdp recover` sends your links again. It never uploads to KDP, never generates cover art and never answers the AI disclosure for you |
+| `/ghost-writer:export-kdp` | **Servizio a pagamento** (la skill è gratuita, il pacchetto è a pagamento; il prezzo viene mostrato prima di inviare qualsiasi contenuto). Crea un KDP Ready Pack dal libro o dai tuoi file PDF, EPUB o dalla copertina: impaginato interno pronto per la stampa, copertina completa, EPUB Kindle ottimizzato (generato dal manoscritto se non ne hai uno), copertina eBook, metadati per la scheda, rapporto di preflight con una soluzione per ogni problema e checklist di caricamento. Prima ricevi un'anteprima gratuita con filigrana (3 per lavoro: puoi correggere i file e generare fino a 2 nuove anteprime); paghi il pacchetto solo quando vuoi. Ricevi anche un'email con un link valido 12 mesi; `/ghost-writer:export-kdp recover` invia di nuovo i link. Il plugin non carica mai file su KDP, non genera immagini di copertina e non compila al posto tuo la dichiarazione sull'uso dell'IA |
 
-Without the paid pack, `/ghost-writer:export-epub`, `/ghost-writer:export-pdf` and the free guide [Publish on Amazon KDP](https://www.claudeghostwriter.com/guides/publish-on-amazon-kdp/) cover the manual path.
+Senza il pacchetto a pagamento, `/ghost-writer:export-epub`, `/ghost-writer:export-pdf` e la guida gratuita [Pubblicare su Amazon KDP](https://www.claudeghostwriter.com/guides/publish-on-amazon-kdp/) coprono la procedura manuale.
 
-### Gallery — optional
+### Galleria — facoltativa
 
-| Command | What it does |
+| Comando | Funzione |
 |---|---|
-| `/ghost-writer:gallery` | Submits the book to the gallery on [claudeghostwriter.com](https://www.claudeghostwriter.com/books/): drafts the entry with you (title, genres, description, links, cover), validates it, then opens a pull request on the website repository with the GitHub CLI — or a pre-filled issue without it. Then offers the "Written with Ghost Writer" badge for the book's README |
+| `/ghost-writer:gallery` | Invia il libro alla galleria su [claudeghostwriter.com](https://www.claudeghostwriter.com/books/): prepara con te la scheda (titolo, generi, descrizione, link e copertina), la convalida e poi apre una pull request nel repository del sito tramite GitHub CLI, oppure crea una issue precompilata se GitHub CLI non è disponibile. Infine propone il badge "Scritto con Ghost Writer" per il README del libro |
 
 ---
 
-## Complete Workflow
+## Flusso di lavoro completo
 
 ```
-ONBOARDING (once)
+ONBOARDING (una volta)
 ─────────────────────────────────────
-session-start         → orient to the project (reads project-state.md digest)
-setup-author          → who are you, your authority, your stake
-setup-book            → what is the book + genre preset + first outline draft
-setup-voice           → tone of voice via interview + sample analysis
+session-start         → orientati sul progetto (legge la sintesi in project-state.md)
+setup-author          → chi sei, qual è la tua autorevolezza, che cosa ti muove
+setup-book            → definisce il libro, il preset di genere e la prima bozza della scaletta
+setup-voice           → definisce la voce tramite intervista e analisi di un testo campione
 
 PER CHAPTER (repeated)
 ─────────────────────────────────────
-session-start                   → briefing: where we left off
-ask-before-writing              → concept dialogue, one question at a time
-  └─ blocked? → freeflow        → dump everything, plugin organizes
-  └─ clear idea? → write --quick → skip dialogue, one question, write directly
-write [section]                 → generates draft in author's voice
-demolish [file]                 → hostile critique, logic and structure (7 vectors)
-  └─ time-limited? → demolish --light  → 3 most critical issues only
-demolish-persona editor         → structural diagnosis
-demolish-persona target-reader  → does it work for the intended reader?
-demolish-persona hostile-reader → does the argument hold under pressure?
-integrate                       → incorporates all responses, one change at a time
-revise [file]                   → grammar, punctuation, timeline, character details, continuity
-  → chapter complete ✅
-  → graph sync (automatic)       → new cards / re-anchored sources, one-line report
+session-start                   → riepilogo: a che punto eravamo
+ask-before-writing              → dialogo sulle idee, una domanda alla volta
+  └─ sei bloccato? → freeflow   → racconta tutto, il plugin organizza
+  └─ hai un'idea chiara? → write --quick → salta il dialogo, una domanda, poi scrittura diretta
+write [section]                 → genera una bozza con la voce dell'autore
+demolish [file]                 → critica rigorosa di logica e struttura (7 criteri)
+  └─ hai poco tempo? → demolish --light → solo i 3 problemi più importanti
+demolish-persona editor         → diagnosi strutturale
+demolish-persona target-reader  → funziona per il lettore a cui è destinato?
+demolish-persona hostile-reader → l'argomentazione regge alle obiezioni?
+integrate                       → integra tutti i riscontri, una modifica alla volta
+revise [file]                   → grammatica, punteggiatura, cronologia, dettagli dei personaggi, continuità
+  → capitolo completato
+  → sincronizzazione del grafo (automatica) → nuove schede, fonti ricollegate e rapporto sintetico
 
-EVERY 3-4 CHAPTERS
+OGNI 3-4 CAPITOLI
 ─────────────────────────────────────
-consistency-check     → term drift, contradicted claims, broken promises, tone arc
-                         (streams findings as found; uses summaries first, full
-                          text only on flagged chapters)
+consistency-check     → deriva dei termini, tesi contraddittorie, promesse disattese, arco del tono
+                         (mostra i risultati man mano; usa prima le sintesi e legge il testo completo
+                          solo per i capitoli segnalati)
 
-OPTIONAL (narrative books)
+FACOLTATIVO (libri narrativi)
 ─────────────────────────────────────
-character-interview [name]   → psychological profile before writing key scenes
-character-check [name] [ch]  → behavioral consistency check after writing
+character-interview [name]   → profilo psicologico prima di scrivere scene importanti
+character-check [name] [ch]  → controllo della coerenza comportamentale dopo la stesura
 
-CLOSING (once, at the end)
+CHIUSURA (una volta, alla fine)
 ─────────────────────────────────────
-write-opening         → introduction — written last
-write-closing         → conclusion — resolves open promises
-revise --all          → full editorial pass before assembly
-manuscript-final      → arc audit + optional process note + assembled manuscript
+write-opening         → introduzione, scritta per ultima
+write-closing         → conclusione, chiude le promesse ancora aperte
+revise --all          → revisione editoriale completa prima dell'assemblaggio
+manuscript-final      → verifica dell'arco narrativo, eventuale nota sul processo, manoscritto assemblato
 ```
 
 ---
 
-## Genre Presets
+## Preset di genere
 
-Selected during `setup-book`. Adapts vocabulary, questions, and demolition logic.
+Selezionato durante `setup-book`. Adatta il vocabolario, le domande e i criteri di analisi critica.
 
-| Preset | Central concept | Demolition focus | Graph cards |
+| Preset | Concetto centrale | Focus dell'analisi critica | Schede del grafo |
 |---|---|---|---|
-| `essay` | Thesis | Falsifiability, circularity, scope | concepts, terms, theses, sources, people |
-| `fiction` | Dramatic question | Motivation, consequence, earned change | characters, organizations, objects, places, concepts, terms, events |
-| `manual` | Transformation | Evidence, context dependency, prerequisites | concepts, terms, procedures, tools, sources |
-| `biography` | Interpretation | Evidence, selection bias, alternative readings | people, organizations, places, objects, events, sources, terms |
-| `fable` | The moral | Earned ending, displacement, narrative necessity | characters, places, objects, events, concepts |
-| `childrens-book` | The heart | Age appropriateness, child logic, pacing, read-aloud quality | characters, places, objects, events, terms |
+| `essay` | Tesi | Falsificabilità, circolarità, ambito | concetti, termini, tesi, fonti, persone |
+| `fiction` | Domanda drammatica | Motivazione, conseguenze, cambiamento credibile | personaggi, organizzazioni, oggetti, luoghi, concetti, termini, eventi |
+| `manual` | Trasformazione | Prove, dipendenza dal contesto, prerequisiti | concetti, termini, procedure, strumenti, fonti |
+| `biography` | Interpretazione | Prove, distorsione nella selezione, letture alternative | persone, organizzazioni, luoghi, oggetti, eventi, fonti, termini |
+| `fable` | Morale | Finale meritato, trasposizione, necessità narrativa | personaggi, luoghi, oggetti, eventi, concetti |
+| `childrens-book` | Il cuore della storia | Adeguatezza all'età, logica infantile, ritmo, qualità della lettura ad alta voce | personaggi, luoghi, oggetti, eventi, termini |
 
 ---
 
-## Reader Personas
+## Prospettive di lettura
 
-Used with `/ghost-writer:demolish-persona` or run all five sequentially with `/ghost-writer:review`.
+Usale con `/ghost-writer:demolish-persona` oppure esegui tutte e cinque in sequenza con `/ghost-writer:review`.
 
-| Persona | What they find |
+| Prospettiva | Che cosa individua |
 |---|---|
-| `target-reader` | Accessibility, relevance, engagement |
-| `hostile-reader` | Unsupported assertions, avoided objections |
-| `domain-expert` | Technical gaps, overclaims |
-| `editor` | Structure, pacing, prose problems |
-| `out-of-target` | Unexplained jargon, invisible assumptions |
+| `target-reader` | Accessibilità, rilevanza, coinvolgimento |
+| `hostile-reader` | Affermazioni non supportate, obiezioni ignorate |
+| `domain-expert` | Lacune tecniche, affermazioni eccessive |
+| `editor` | Problemi di struttura, ritmo e prosa |
+| `out-of-target` | Gergo non spiegato, presupposti impliciti |
 
-Each persona file opens with a `## Quick Summary` (role, focus, key questions, feedback style) that `demolish-persona` uses by default. The full behavioral profile is in the same file for deeper reads.
+Ogni file delle prospettive inizia con `## Quick Summary` (ruolo, focus, domande chiave, stile del feedback), usato per impostazione predefinita da `demolish-persona`. Nello stesso file trovi il profilo comportamentale completo per analisi più approfondite.
 
-Custom personas: copy `personas/custom-template.md` and fill in.
+Prospettive personalizzate: copia `personas/custom-template.md` e compila il modello.
 
 ---
 
-## Book Graph
+## Grafo del libro
 
-A map of everything that exists in the book — for fiction: characters, organizations, objects, places, concepts (rules, procedures, habits), terms (the glossary) and events, linked to each other and to the line of the chapter they come from. Card types depend on the preset (table above). Skill: `/ghost-writer:graph`; script: `graph.py`.
+Una mappa di tutto ciò che compare nel libro — nella narrativa: personaggi, organizzazioni, oggetti, luoghi, concetti (regole, procedure, abitudini), termini (il glossario) ed eventi — collegati tra loro e alla riga del capitolo da cui provengono. I tipi di scheda dipendono dal preset (vedi la tabella sopra). Skill: `/ghost-writer:graph`; script: `graph.py`.
 
-**It feeds itself — you never run it by hand.**
+**Si aggiorna da solo: non devi mai eseguirlo manualmente.**
 
-- Only chapters with `status: complete` enter the graph. Drafts are never analyzed, even when their version changes.
-- The trigger is the chapter `version`: for each complete chapter, `graph.py check` compares the frontmatter version with the version analyzed in the graph. No hooks, no file watchers.
-- The graph is born when the first chapter becomes `complete`.
-- integrate, revise, corrections, retune, chapter and review end with a sync when they complete a chapter or change the version of a complete one. session-start, resume and status run `check` as a safety net (e.g. a chapter edited by hand and re-versioned).
-- A chapter that goes back in progress is **suspended**: its cards stay at the analyzed version until it is `complete` again.
-- No confirmation is asked: the graph is derived. Each sync ends with one line, e.g. *Graph synced (c4 v2.1): 3 new cards, 5 modified, 0 removed, 12 sources re-anchored · open questions: +2, 14 total.*
+- Nel grafo entrano solo i capitoli con `status: complete`. Le bozze non vengono mai analizzate, nemmeno quando cambia la loro versione.
+- L'aggiornamento dipende da `version` del capitolo: per ogni capitolo completato, `graph.py check` confronta la versione nel frontmatter con quella già analizzata nel grafo. Non servono hook né osservatori di file.
+- Il grafo viene creato quando il primo capitolo passa a `complete`.
+- `integrate`, `revise`, `corrections`, `retune`, `chapter` e `review` terminano con una sincronizzazione quando completano un capitolo o modificano la versione di uno già completo. `session-start`, `resume` e `status` eseguono `check` come controllo di sicurezza (per esempio dopo aver modificato e aggiornato manualmente la versione di un capitolo).
+- Un capitolo che torna in lavorazione viene **sospeso**: le sue schede restano alla versione analizzata finché il capitolo non torna `complete`.
+- Non viene chiesta conferma: il grafo è derivato. Ogni sincronizzazione termina con una riga, per esempio *Grafo sincronizzato (c4 v2.1): 3 nuove schede, 5 modificate, 0 rimosse, 12 fonti ricollegate · domande aperte: +2, 14 in totale.*
 
-**A new version costs no re-read.** Every source is `c3:19` (chapter 3, line 19) plus a short exact quote. `graph.py` keeps a copy of the analyzed text, diffs it against the new one, finds each quote again and re-anchors the sources that moved. Claude reads only the changed paragraphs and the cards whose quote disappeared; facts the text no longer says are removed from the cards.
+**Una nuova versione non richiede una rilettura completa.** Ogni fonte è indicata come `c3:19` (capitolo 3, riga 19) e accompagnata da una breve citazione esatta. `graph.py` conserva una copia del testo analizzato, la confronta con la nuova versione, ritrova ogni citazione e ricollega le fonti che si sono spostate. Claude legge solo i paragrafi modificati e le schede la cui citazione è scomparsa; i fatti non più presenti nel testo vengono rimossi dalle schede.
 
-**Rules.** Nothing enters a card that the chapters don't say — not from the outline, not from book-memory. What the text doesn't say goes in `not_said`, doubts in `open`. Only `graph/cards/` is edited; views, index and JSON are regenerated. The script stops (and rolls back a commit) on non-existent ids, malformed sources, quotes not found at their line, or sources citing a chapter that is not analyzed.
+**Regole.** Nelle schede si inseriscono solo informazioni presenti nei capitoli, mai ricavate dalla scaletta o da book-memory. Ciò che il testo non dice va in `not_said`, i dubbi in `open`. Si modifica solo `graph/cards/`; viste, indice e JSON vengono rigenerati. Lo script si interrompe (e annulla il commit) in caso di identificativi inesistenti, fonti non valide, citazioni non trovate alla riga indicata o fonti che citano capitoli non analizzati.
 
-**Who reads it.** revise, consistency-check, character-check and write read only the pertinent cards (`graph.py find <name>`, `graph.py find --chapter N`) instead of re-reading chapters. Never the whole graph.
+**Chi lo consulta.** `revise`, `consistency-check`, `character-check` e `write` leggono solo le schede pertinenti (`graph.py find <name>`, `graph.py find --chapter N`) invece di rileggere i capitoli. Non viene mai letto tutto il grafo.
 
 ```
 graph/
-  cards/<type>/<id>.yaml    the only files to edit
-  view/…, INDEX.md          readable cards, backlinks, event chain per chapter (generated)
-  graph.json                nodes + edges (generated)
-  chapters.yaml             analyzed chapters and versions (generated)
-  snapshots/cNN.md          analyzed text, for diffs (generated)
+  cards/<type>/<id>.yaml    unici file da modificare
+  view/…, INDEX.md          schede leggibili, collegamenti inversi, sequenza degli eventi per capitolo (generati)
+  graph.json                nodi e archi (generato)
+  chapters.yaml             capitoli e versioni analizzati (generato)
+  snapshots/cNN.md          testo analizzato per i confronti (generato)
 ```
 
 A card entry:
 
 ```yaml
 traits:
-  - {text: "Climbs the lighthouse at six every morning", source: "c1:8", quote: "alle sei del mattino, come ogni giorno"}
+  - {text: "Sale sul faro ogni mattina alle sei", source: "c1:8", quote: "alle sei del mattino, come ogni giorno"}
 ```
 
-| Command | What it does |
+| Comando | Funzione |
 |---|---|
-| `python3 graph.py check` | Chapters to analyze, to re-analyze, suspended (read-only) |
-| `python3 graph.py start` | Begins a sync: prints new chapters, changed paragraphs, moved and lost sources |
-| `python3 graph.py commit N …` | Re-anchors sources, saves snapshot and version, rebuilds, prints the report |
-| `python3 graph.py find <name>` / `--chapter N` | Pertinent cards (lazy reading) |
-| `python3 graph.py apply patch.txt` | Adds/removes card entries without hand-editing YAML |
-| `python3 graph.py build` / `validate` | Regenerate views / validate only |
-| `python3 graph.py migrate grafo/` | Convert a graph in the earlier Italian format |
+| `python3 graph.py check` | Capitoli da analizzare, rianalizzare o sospesi (sola lettura) |
+| `python3 graph.py start` | Avvia una sincronizzazione e mostra nuovi capitoli, paragrafi modificati e fonti spostate o mancanti |
+| `python3 graph.py commit N …` | Ricollega le fonti, salva istantanea e versione, ricostruisce il grafo e mostra il rapporto |
+| `python3 graph.py find <name>` / `--chapter N` | Schede pertinenti (lettura selettiva) |
+| `python3 graph.py apply patch.txt` | Aggiunge o rimuove voci senza modificare manualmente i file YAML |
+| `python3 graph.py build` / `validate` | Rigenera le viste / esegue solo la convalida |
+| `python3 graph.py migrate grafo/` | Converte un grafo dal precedente formato italiano |
 
-**Migrating an existing graph** (`grafo/` with `schede/`, `capitoli.yaml`, Italian fields, sources without quotes):
+**Migrare un grafo esistente** (`grafo/` con `schede/`, `capitoli.yaml`, campi in italiano e fonti senza citazioni):
 
-1. `python3 graph.py migrate grafo/` — converts folders and fields and derives each quote from the cited line. Sources it can't convert are listed in `graph/MIGRATION.md` and `graph/migration-quotes.yaml`; nothing is invented.
-2. Fill `quote` (and `new_ref` if the fact is on another line) in `migration-quotes.yaml` — or ask Claude to — then `python3 graph.py fill-quotes graph/migration-quotes.yaml`.
-3. `python3 graph.py build`. Delete `grafo/` once it builds.
+1. `python3 graph.py migrate grafo/` — converte cartelle e campi e ricava ogni citazione dalla riga indicata. Le fonti non convertibili sono elencate in `graph/MIGRATION.md` e `graph/migration-quotes.yaml`; non viene inventato nulla.
+2. Compila `quote` (e `new_ref` se il fatto si trova su un'altra riga) in `migration-quotes.yaml`, eventualmente chiedendo a Claude, poi esegui `python3 graph.py fill-quotes graph/migration-quotes.yaml`.
+3. Esegui `python3 graph.py build`. Elimina `grafo/` quando la compilazione è riuscita.
 
-Tests: `python3 tests/test_graph.py`.
+Test: `python3 tests/test_graph.py`.
 
 ---
 
-## Book Website
+## Sito web del libro
 
-`/ghost-writer:site` turns what the project already has into one page, ready to publish for free on GitHub Pages: `docs/index.html`, mobile first, no external fonts, scripts or trackers. All the content is in the HTML; JavaScript only draws the graph.
+`/ghost-writer:site` trasforma i contenuti già presenti nel progetto in una singola pagina, pronta per la pubblicazione gratuita su GitHub Pages: `docs/index.html`, progettata prima per dispositivi mobili, senza font, script o tracker esterni. Tutti i contenuti sono nell'HTML; JavaScript serve solo a disegnare il grafo.
 
-| Section | Appears when | Source |
+| Sezione | Quando compare | Fonte |
 |---|---|---|
-| Opening | always | `site.yaml` + `cover.jpg` / `cover.png` |
-| The book | always | `site.yaml → book` + optional download (PDF / EPUB) |
-| Characters / People / Key ideas | `featured` is filled | `site.yaml → featured` (links to the graph card when `id` is set) |
-| Podcast | MP3s exist | `podcast/scripts/` + `podcast/episodes/` + `podcast/feed.xml` (`/ghost-writer:podcast`) |
-| Graph | `graph/` exists | the book graph: search, filters by type, event chain per chapter, open points, every card in full |
+| Apertura | sempre | `site.yaml` + `cover.jpg` / `cover.png` |
+| Il libro | sempre | `site.yaml → book` + download facoltativo (PDF / EPUB) |
+| Personaggi / Persone / Idee chiave | `featured` contiene dati | `site.yaml → featured` (collega alla scheda del grafo se è impostato `id`) |
+| Podcast | sono presenti file MP3 | `podcast/scripts/` + `podcast/episodes/` + `podcast/feed.xml` (`/ghost-writer:podcast`) |
+| Grafo | esiste `graph/` | grafo del libro: ricerca, filtri per tipo, sequenza degli eventi per capitolo, questioni aperte e schede complete |
 
-The skill drafts every text in the book's language and the author's voice, one block at a time, and saves it to `site.yaml`. For serial publication, `graph.up_to_chapter: N` shows only what happens up to chapter N. The site is rebuilt automatically after a graph sync and after new podcast episodes; publishing is a commit + push of `docs/`.
+La skill prepara ogni testo nella lingua del libro e con la voce dell'autore, un blocco alla volta, e lo salva in `site.yaml`. Per una pubblicazione a puntate, `graph.up_to_chapter: N` mostra solo gli eventi fino al capitolo N. Il sito viene ricostruito automaticamente dopo ogni sincronizzazione del grafo e dopo l'aggiunta di nuovi episodi; per pubblicarlo basta eseguire commit e push di `docs/`.
 
 ```bash
 python3 build_site.py --init     # site.yaml skeleton from book.config.json
@@ -342,51 +342,51 @@ python3 build_site.py --check    # validate, write nothing
 python3 build_site.py            # build docs/
 ```
 
-Publish: repository **Settings → Pages → Deploy from a branch → `main` / `docs`**. With a podcast, set `podcast.base_url` to `https://<user>.github.io/<repository>/episodes` and run `python3 export_podcast.py feed` before the build. Requires `pip install pyyaml` (Pillow optional, for the 720 px cover).
+Pubblicazione: nel repository seleziona **Settings → Pages → Deploy from a branch → `main` / `docs`**. Se c'è un podcast, imposta `podcast.base_url` su `https://<user>.github.io/<repository>/episodes` ed esegui `python3 export_podcast.py feed` prima della compilazione. Richiede `pip install pyyaml` (Pillow è facoltativo e serve per la copertina da 720 px).
 
 ---
 
-## Core Principles
+## Principi fondamentali
 
-- **Claude formalizes, doesn't invent.** Concepts come from the author.
-- **One question at a time.** Always.
-- **No change without confirmation.** The author approves every modification to the text (the graph is derived and syncs on its own).
-- **Demolition strengthens.** Every weakness found now is one less for hostile readers.
-- **Genre adapts everything.** Vocabulary, questions, structure — all shaped by the preset.
-- **Memory is explicit.** Every term, promise, and demolition cycle is written down.
-- **The introduction is written last.**
-- **The graph only knows what the chapters say.** Every card entry cites a line and quotes it.
+- **Claude formalizza, non inventa.** Le idee vengono dall'autore.
+- **Una domanda alla volta.** Sempre.
+- **Nessuna modifica senza conferma.** L'autore approva ogni modifica al testo (il grafo è derivato e si sincronizza da solo).
+- **La critica rafforza.** Ogni debolezza individuata ora è una in meno per i lettori più severi.
+- **Il genere adatta tutto.** Vocabolario, domande e struttura dipendono dal preset.
+- **La memoria è esplicita.** Ogni termine, promessa e ciclo di analisi critica viene registrato.
+- **L'introduzione si scrive per ultima.**
+- **Il grafo conosce solo ciò che dicono i capitoli.** Ogni voce di una scheda cita una riga e la riporta.
 
 ---
 
-## Project Files
+## File del progetto
 
-Files the plugin reads and writes automatically. You don't need to edit these manually.
+File letti e aggiornati automaticamente dal plugin. Non è necessario modificarli manualmente.
 
-| File | Purpose | Updated by |
+| File | Funzione | Aggiornato da |
 |---|---|---|
-| `book.config.json` | Project metadata, voice profile, preset digest | setup-book, wizard, retune |
-| `style-rules.md` | Punctuation conventions and the author's writing rules | write, integrate, revise, rules, corrections |
-| `corrections.md` | Queue of corrections from re-reading sessions | corrections |
-| `podcast/` | Episode plan, scripts, voices, MP3 episodes, `feed.xml` | podcast |
-| `book-memory.md` | Defined terms, promises, claims, chapter log | write, integrate, consistency-check |
-| `outline.md` | Chapter list with statuses | write, chapter, longform-upgrade |
-| `voice-sample.md` | 3 paragraphs extracted from the last written chapter — style reference | write, integrate (silently) |
-| `project-state.md` | Compact session digest — chapter counts, last step, open issues | session-start (silently, at end of session) |
-| `demolition-history.md` | Book-level issue log, active + archived | demolish |
-| `chapters/NN-slug.md` | Chapter text with frontmatter (title, version, claim, status, summary) | write, write-opening, write-closing, integrate, retune, revise, corrections |
-| `sessions/` | Macro session state for resume support | chapter, review, finish |
-| `memory/part-N.md` | Per-part memory (longform mode only) | longform-upgrade, write |
-| `graph/cards/` | Book graph cards (the only graph files edited) | graph sync (from integrate, revise, corrections, retune, chapter, review, session-start, resume, status) |
-| `graph/view/`, `graph/INDEX.md`, `graph/graph.json`, `graph/snapshots/` | Generated by `graph.py` — never edit | graph.py |
-| `site.yaml` | Texts of the book website | site |
-| `docs/` | The website (GitHub Pages) — generated by `build_site.py`, never edit | site, graph sync, podcast |
+| `book.config.json` | Metadati del progetto, profilo della voce, sintesi del preset | setup-book, wizard, retune |
+| `style-rules.md` | Convenzioni di punteggiatura e regole di scrittura dell'autore | write, integrate, revise, rules, corrections |
+| `corrections.md` | Coda delle correzioni raccolte durante le riletture | corrections |
+| `podcast/` | Piano degli episodi, copioni, voci, file MP3, `feed.xml` | podcast |
+| `book-memory.md` | Termini definiti, promesse, tesi, registro dei capitoli | write, integrate, consistency-check |
+| `outline.md` | Elenco dei capitoli e relativo stato | write, chapter, longform-upgrade |
+| `voice-sample.md` | Tre paragrafi estratti dall'ultimo capitolo scritto, come riferimento stilistico | write, integrate (in modo silenzioso) |
+| `project-state.md` | Sintesi compatta della sessione: conteggio capitoli, ultimo passaggio, questioni aperte | session-start (in modo silenzioso, a fine sessione) |
+| `demolition-history.md` | Registro generale dei problemi del libro, attivi e archiviati | demolish |
+| `chapters/NN-slug.md` | Testo del capitolo con frontmatter (titolo, versione, tesi, stato, sintesi) | write, write-opening, write-closing, integrate, retune, revise, corrections |
+| `sessions/` | Stato delle sessioni macro per poterle riprendere | chapter, review, finish |
+| `memory/part-N.md` | Memoria per ciascuna parte (solo in modalità long-form) | longform-upgrade, write |
+| `graph/cards/` | Schede del grafo del libro (gli unici file del grafo modificati) | sincronizzazione del grafo (da integrate, revise, corrections, retune, chapter, review, session-start, resume, status) |
+| `graph/view/`, `graph/INDEX.md`, `graph/graph.json`, `graph/snapshots/` | Generati da `graph.py`: non modificarli | graph.py |
+| `site.yaml` | Testi del sito del libro | site |
+| `docs/` | Sito web per GitHub Pages, generato da `build_site.py`: non modificarlo | site, sincronizzazione del grafo, podcast |
 
 ---
 
-## Written with Ghost Writer
+## Scritto con Ghost Writer
 
-Finished a book? Add it to the [gallery](https://claudeghostwriter.com/books/) with `/ghost-writer:gallery`, and put the badge on your book's website or repository. `/ghost-writer:gallery` offers to add it to your README; `/ghost-writer:site` puts it in the footer of the book's website.
+Hai terminato un libro? Aggiungilo alla [galleria](https://claudeghostwriter.com/books/) con `/ghost-writer:gallery` e inserisci il badge nel sito o nel repository del libro. `/ghost-writer:gallery` ti propone di aggiungerlo al README; `/ghost-writer:site` lo inserisce nel piè di pagina del sito del libro.
 
 [![Written with Ghost Writer](https://claudeghostwriter.com/badge/written-with-ghost-writer.svg)](https://claudeghostwriter.com/)
 
@@ -395,23 +395,23 @@ Finished a book? Add it to the [gallery](https://claudeghostwriter.com/books/) w
 ```
 
 ```html
-<a href="https://claudeghostwriter.com/"><img src="https://claudeghostwriter.com/badge/written-with-ghost-writer.svg" alt="Written with Ghost Writer" width="200" height="40"></a>
+<a href="https://claudeghostwriter.com/"><img src="https://claudeghostwriter.com/badge/written-with-ghost-writer.svg" alt="Scritto con Ghost Writer" width="200" height="40"></a>
 ```
 
-For dark backgrounds use [`written-with-ghost-writer-dark.svg`](https://claudeghostwriter.com/badge/written-with-ghost-writer-dark.svg).
+Per gli sfondi scuri usa [`written-with-ghost-writer-dark.svg`](https://claudeghostwriter.com/badge/written-with-ghost-writer-dark.svg).
 
 ---
 
-## Publishing to claude.com/plugins
+## Pubblicazione su claude.com/plugins
 
-1. Push to a public GitHub repo
-2. Update `.claude-plugin/plugin.json` with your name and repo URL
-3. Test locally: `claude --plugin-dir ./ghost-writer`
-4. Submit at: `claude.ai/settings/plugins/submit`
+1. Esegui il push su un repository GitHub pubblico
+2. Aggiorna `.claude-plugin/plugin.json` con il tuo nome e l'URL del repository
+3. Esegui un test in locale: `claude --plugin-dir ./ghost-writer`
+4. Invia la candidatura da `claude.ai/settings/plugins/submit`
 
 ---
 
-## Credits
+## Crediti
 
-Original method: [Simone Di Roma — quantum_fatalism](https://github.com/simonediroma/quantum_fatalism)
-License: MIT
+Metodo originale: [Simone Di Roma — quantum_fatalism](https://github.com/simonediroma/quantum_fatalism)
+Licenza: MIT

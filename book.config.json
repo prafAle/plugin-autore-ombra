@@ -1,23 +1,23 @@
 {
-  "title": "Your Book Title",
+  "title": "Titolo del tuo libro",
   "subtitle": "",
   "genre": "essay | narrative | manual | other",
   "preset": "essay | fiction | manual | biography | fable | childrens-book",
-  "language": "en",
-  "language_note": "Output language for all skill responses. Supported: en, it, es, fr, de, pt.",
-  "target_reader": "Describe your ideal reader in one sentence",
+  "language": "it",
+  "language_note": "Lingua di output per tutte le risposte delle skill. Lingue supportate: en, it, es, fr, de, pt.",
+  "target_reader": "Descrivi il tuo lettore ideale in una frase",
   "version": "0.1",
   "author_voice": {
-    "tone": "e.g. direct, ironic, warm, analytical",
-    "register": "e.g. conversational, academic, journalistic",
-    "pov": "e.g. first person singular, third person",
-    "rhythm": "e.g. short sentences, long periods, alternating",
+    "tone": "per es. diretto, ironico, caloroso, analitico",
+    "register": "per es. colloquiale, accademico, giornalistico",
+    "pov": "per es. prima persona singolare, terza persona",
+    "rhythm": "per es. frasi brevi, periodi lunghi, ritmo alternato",
     "vocabulary": "",
     "signature_phrases": [],
     "avoid": [
-      "unexplained technical jargon",
-      "passive voice",
-      "preachy or moralizing tone"
+      "gergo tecnico non spiegato",
+      "forma passiva",
+      "tono predicatorio o moralista"
     ],
     "reference_authors": []
   },

@@ -1,11 +1,10 @@
 ---
-description: Final manuscript audit and preparation. Run after introduction, all chapters, and conclusion are complete and integrated. Performs a full arc check, verifies all promises are kept, checks opening-closing correspondence, and produces a clean manuscript ready for submission or publication. This is the last skill to run.
+description: Controllo e preparazione finale del manoscritto. Eseguila dopo aver completato e integrato introduzione, capitoli e conclusione. Verifica l'arco narrativo, controlla che tutte le promesse siano mantenute, confronta apertura e chiusura e prepara un manoscritto pulito, pronto per l'invio o la pubblicazione. È l'ultima skill da eseguire.
 ---
 
 # Skill: Final Manuscript
 
-> **Language**: `book.config.json → language`. Author may write in any language; always reply in the configured one. Default: English.
-
+> **Lingua**: `book.config.json → language`. L’autore può scrivere in qualsiasi lingua; rispondi sempre in quella configurata. Predefinita: italiano. Adatta alla lingua scelta tutti gli esempi e i modelli di testo mostrati all’autore, mantenendo invariati comandi e identificatori.
 
 This is the last skill. Run it when every chapter, introduction, and conclusion is at final version.
 

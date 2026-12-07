@@ -1,41 +1,41 @@
-# Ghost Writer + GitHub — practical guide
+# Ghost Writer + GitHub — guida pratica
 
-How to use GitHub with the Ghost Writer plugin: why it pays off, how to connect it to Claude (Desktop and Code), and which GitHub features to use for the book's website.
+Come usare GitHub con il plugin Ghost Writer: perché conviene, come collegarlo a Claude (Desktop e Code) e quali funzioni GitHub usare per il sito del libro.
 
 ---
 
-## 1. Why use GitHub
+## 1. Perché usare GitHub
 
-A book written with Ghost Writer is a folder of text files (`chapters/`, `book.config.json`, `book-memory.md`, `outline.md`, `graph/`, `podcast/`…). Putting it on GitHub gives you:
+Un libro scritto con Ghost Writer è una cartella di file di testo (`chapters/`, `book.config.json`, `book-memory.md`, `outline.md`, `graph/`, `podcast/`…). Pubblicarlo su GitHub offre diversi vantaggi:
 
-| Benefit | What it means for the author |
+| Vantaggio | Cosa significa per l'autore |
 |---|---|
-| **History of every version** | Every `demolish` → `integrate` cycle changes the text. With git you can review or restore any earlier version of a chapter, even months later. |
-| **Automatic backup** | The book doesn't live only on your computer. If the disk dies, `git clone` and carry on. |
-| **Work from several devices** | Write in Claude Desktop at home, revise with Claude Code on the laptop, or from claude.ai/code in the browser: same folder, always up to date. |
-| **Collaboration** | Co-authors, editors and beta readers can propose changes (pull requests) or leave notes (issues) without touching the main text. |
-| **Free website** | `/ghost-writer:site` generates a site ready for **GitHub Pages**: free hosting, HTTPS included. |
-| **Distribution** | PDF, EPUB and podcast MP3s can live in GitHub **Releases**, with a stable link for each version. |
-| **Gallery** | `/ghost-writer:gallery` opens a pull request on claudeghostwriter.com to list the book in the site's gallery. Without a GitHub account it falls back to a form; with one it's fully automatic. |
+| **Cronologia delle versioni** | Ogni ciclo `demolish` → `integrate` modifica il testo. Con git puoi rivedere o ripristinare qualsiasi versione precedente di un capitolo, anche dopo mesi. |
+| **Backup automatico** | Il libro non è solo sul tuo computer. Se il disco si rompe, esegui `git clone` e riprendi a lavorare. |
+| **Lavoro da più dispositivi** | Scrivi con Claude Desktop a casa, rivedi con Claude Code sul portatile o usa claude.ai/code nel browser: la stessa cartella, sempre aggiornata. |
+| **Collaborazione** | Coautori, editor e lettori beta possono proporre modifiche (pull request) o lasciare note (issue) senza intervenire direttamente sul testo principale. |
+| **Sito web gratuito** | `/ghost-writer:site` genera un sito pronto per **GitHub Pages**, con hosting gratuito e HTTPS incluso. |
+| **Distribuzione** | PDF, EPUB e MP3 del podcast possono essere pubblicati nelle **release** di GitHub, con un link stabile per ogni versione. |
+| **Galleria** | `/ghost-writer:gallery` apre una pull request su claudeghostwriter.com per inserire il libro nella galleria del sito. Senza un account GitHub viene proposto un modulo; con l'account, la procedura è automatica. |
 
-**Private or public repository?** Drafts usually belong in a **private** repo. Note: GitHub Pages on a private repo requires a paid plan (GitHub Pro). Free alternative: a private repo for the book + a public repo just for the site (see §3.5).
+**Repository privato o pubblico?** Le bozze dovrebbero essere in un repository **privato**. Nota: GitHub Pages su un repository privato richiede un piano a pagamento (GitHub Pro). Alternativa gratuita: repository privato per il libro e repository pubblico solo per il sito (vedi §3.5).
 
 ---
 
-## 2. Setup
+## 2. Configurazione
 
-### 2.1 Prerequisites (once)
+### 2.1 Prerequisiti (una volta sola)
 
-1. Create an account on [github.com](https://github.com).
-2. Install **git** ([git-scm.com](https://git-scm.com)) and the **GitHub CLI** ([cli.github.com](https://cli.github.com)).
-3. Log in from the terminal:
+1. Crea un account su [github.com](https://github.com).
+2. Installa **git** ([git-scm.com](https://git-scm.com)) e **GitHub CLI** ([cli.github.com](https://cli.github.com)).
+3. Accedi dal terminale:
 
    ```bash
-   gh auth login        # GitHub.com → HTTPS → log in with browser
-   gh auth setup-git    # let git use gh's credentials
+  gh auth login        # GitHub.com → HTTPS → accedi dal browser
+  gh auth setup-git    # consenti a git di usare le credenziali di gh
    ```
 
-4. Turn the book folder into a repository:
+4. Trasforma la cartella del libro in un repository:
 
    ```bash
    cd my-book
@@ -45,13 +45,13 @@ A book written with Ghost Writer is a folder of text files (`chapters/`, `book.c
    gh repo create my-book --private --source . --push
    ```
 
-The plugin already ships a `.gitignore` that excludes Piper voices, audio samples and music kits (large, regenerable files).
+Il plugin include già un `.gitignore` che esclude le voci Piper, i campioni audio e i kit musicali (file grandi che si possono rigenerare).
 
-### 2.2 Claude Code (terminal, IDE, desktop app)
+### 2.2 Claude Code (terminale, IDE, app desktop)
 
-Claude Code uses the `git` and `gh` installed on your computer directly: after §2.1 nothing else is needed.
+Claude Code usa direttamente `git` e `gh` installati sul computer: dopo aver completato il §2.1 non serve altro.
 
-**Install the plugin from GitHub:**
+**Installa il plugin da GitHub:**
 
 ```bash
 /plugin marketplace add simonediroma/claude-ghost-writer
@@ -59,67 +59,67 @@ Claude Code uses the `git` and `gh` installed on your computer directly: after �
 /ghost-writer:check
 ```
 
-**Update the plugin** when a new version is out:
+**Aggiorna il plugin** quando è disponibile una nuova versione:
 
 ```bash
 /plugin marketplace update simonediroma-ghost-writer
 ```
 
-**Day-to-day use** — just ask in plain language:
+**Uso quotidiano** — basta chiedere con parole semplici:
 
-- *"Commit chapter 3 with a message summarizing the integration"*
-- *"Show me what changed in chapter 5 since yesterday"*
-- *"Restore chapter 2 to the version before the demolition"*
-- *"Push to GitHub"*
+- *"Esegui il commit del capitolo 3 con un messaggio che riassuma le modifiche integrate"*
+- *"Mostrami cosa è cambiato nel capitolo 5 da ieri"*
+- *"Ripristina il capitolo 2 alla versione precedente all'analisi critica"*
+- *"Esegui il push su GitHub"*
 
-Recommended habit: one commit at the end of every `/ghost-writer:chapter` cycle and after every `integrate`.
+Abitudine consigliata: un commit al termine di ogni ciclo `/ghost-writer:chapter` e dopo ogni `integrate`.
 
-**Optional — Claude inside GitHub.** `/install-github-app` installs the Claude GitHub App on the repo: you can then write `@claude` in an issue or pull request (e.g. *"@claude apply the corrections in this issue to chapter 4"*).
+**Facoltativo — Claude dentro GitHub.** `/install-github-app` installa l'app Claude GitHub nel repository: potrai poi menzionare `@claude` in una issue o pull request (per esempio *"@claude applica al capitolo 4 le correzioni indicate in questa issue"*).
 
-**Claude Code on the web (claude.ai/code).** Connect GitHub in the settings and pick the book's repo: Claude works on a cloud copy and pushes to a branch. Handy for working from a phone or a computer with nothing installed.
+**Claude Code sul web (claude.ai/code).** Collega GitHub nelle impostazioni e seleziona il repository del libro: Claude lavora su una copia nel cloud ed esegue il push su un branch. Comodo per lavorare dal telefono o da un computer senza installare nulla.
 
-### 2.3 Claude Desktop (Chat and Cowork)
+### 2.3 Claude Desktop (Chat e Cowork)
 
-**Install the plugin:**
-- in one click from the [Claude plugin directory](https://claude.ai/customize/plugins/id/4b831b3b-c718-4a20-b786-598ed6566696%40anthropic-plugin-directory) (it syncs to Claude Code and Cowork), or
-- download the `.plugin` file from [claudeghostwriter.com](https://claudeghostwriter.com) and drag it into the app (or upload it from **Settings → Plugins**).
+**Installa il plugin:**
+- con un clic dalla [directory dei plugin Claude](https://claude.ai/customize/plugins/id/4b831b3b-c718-4a20-b786-598ed6566696%40anthropic-plugin-directory) (si sincronizza con Claude Code e Cowork), oppure
+- scarica il file `.plugin` da [claudeghostwriter.com](https://claudeghostwriter.com) e trascinalo nell'app (oppure caricalo da **Settings → Plugins**).
 
-**Connect GitHub:**
-1. **Settings → Connectors → GitHub → Connect** and authorize access.
-2. In a chat or Project: **+** button → **Add from GitHub** → pick the repo and files (e.g. `outline.md`, `book-memory.md`, the chapters).
+**Collega GitHub:**
+1. Seleziona **Settings → Connectors → GitHub → Connect** e autorizza l'accesso.
+2. In una chat o in un Project, seleziona **+** → **Add from GitHub** e scegli il repository e i file (per esempio `outline.md`, `book-memory.md` e i capitoli).
 
-The connector gives Claude the book's **context** (read chapters, outline, memory) to discuss it, brainstorm or review. To **write** files and commit, use Cowork on the book's local folder, or the **Code** tab of the Desktop app (that's Claude Code, and works as in §2.2).
+Il connettore fornisce a Claude il **contesto** del libro (capitoli, scaletta e memoria) per discuterne, fare brainstorming o revisionarlo. Per **scrivere** file ed eseguire commit, usa Cowork sulla cartella locale del libro oppure la scheda **Code** dell'app Desktop (cioè Claude Code, che funziona come descritto al §2.2).
 
-Typical mixed workflow: write and commit with Claude Code / Cowork → in Chat, with the GitHub connector, discuss the chapter you just pushed.
+Flusso di lavoro misto tipico: scrivi ed esegui il commit con Claude Code o Cowork → poi discuti in Chat il capitolo appena inviato, usando il connettore GitHub.
 
 ---
 
-## 3. GitHub features for the website
+## 3. Funzioni GitHub per il sito web
 
-`/ghost-writer:site` generates `docs/index.html`: a single page with no external dependencies — cover, presentation, download, characters/key ideas, podcast and book graph.
+`/ghost-writer:site` genera `docs/index.html`: una pagina singola senza dipendenze esterne, con copertina, presentazione, download, personaggi o idee chiave, podcast e grafo del libro.
 
-### 3.1 GitHub Pages — hosting (free)
+### 3.1 GitHub Pages — hosting gratuito
 
-Simplest method, no configuration:
+Il metodo più semplice, senza configurazione:
 
 1. Commit and push `docs/`.
 2. Repo → **Settings → Pages → Build and deployment → Deploy from a branch** → branch `main`, folder `/docs` → **Save**.
 3. After about a minute the site is live at `https://<user>.github.io/<repo>/`.
 
-Limits: 1 GB per site, 100 MB per file, about 100 GB of bandwidth per month. An episode at 96 kbps is about 0.7 MB per minute.
+Limiti: 1 GB per sito, 100 MB per file e circa 100 GB di traffico al mese. Un episodio a 96 kbps occupa circa 0,7 MB al minuto.
 
-### 3.2 Custom domain
+### 3.2 Dominio personalizzato
 
-1. **Settings → Pages → Custom domain** → `www.mybook.com` → Save (GitHub creates the `CNAME` file).
-2. At your DNS provider: a `CNAME` record from `www` to `<user>.github.io`.
-3. Tick **Enforce HTTPS** once it becomes available.
+1. **Settings → Pages → Custom domain** → `www.mybook.com` → Save (GitHub crea il file `CNAME`).
+2. Nel pannello del tuo provider DNS, crea un record `CNAME` da `www` a `<user>.github.io`.
+3. Quando disponibile, seleziona **Enforce HTTPS**.
 
-### 3.3 GitHub Actions — site always up to date
+### 3.3 GitHub Actions — sito sempre aggiornato
 
-Instead of rebuilding and pushing `docs/` by hand, let GitHub regenerate it on every push. Create `.github/workflows/site.yml`:
+Invece di ricostruire e inviare `docs/` manualmente, lascia che GitHub lo rigeneri a ogni push. Crea `.github/workflows/site.yml`:
 
 ```yaml
-name: Book site
+name: Sito del libro
 on:
   push:
     branches: [main]
@@ -159,49 +159,49 @@ jobs:
         uses: actions/deploy-pages@v4
 ```
 
-Then **Settings → Pages → Source: GitHub Actions**. From then on every push (new chapter, graph sync, new episode) updates the site on its own, and `docs/` no longer needs to be committed.
+Poi seleziona **Settings → Pages → Source: GitHub Actions**. Da quel momento ogni push (nuovo capitolo, sincronizzazione del grafo o nuovo episodio) aggiorna automaticamente il sito e non sarà più necessario eseguire il commit di `docs/`.
 
-### 3.4 Releases — PDF, EPUB and podcast
+### 3.4 Release — PDF, EPUB e podcast
 
-Releases accept files up to 2 GB, don't count toward the 1 GB Pages limit, and give a stable link for each version of the book:
+Le release accettano file fino a 2 GB, non rientrano nel limite di 1 GB di Pages e forniscono un link stabile per ogni versione del libro:
 
 ```bash
 gh release create v1.0 manuscript/my-book.pdf manuscript/my-book.epub \
-  --title "First edition" --notes "Chapters 1–12"
+  --title "Prima edizione" --notes "Capitoli 1–12"
 ```
 
-Direct file link: `https://github.com/<user>/<repo>/releases/download/v1.0/my-book.pdf`. Use it as `book.download` in `site.yaml`, or upload the MP3s to a release and use that address as `podcast.base_url` (see `/ghost-writer:podcast`). Worth it once the podcast passes a few hundred MB.
+Link diretto al file: `https://github.com/<user>/<repo>/releases/download/v1.0/my-book.pdf`. Usalo come `book.download` in `site.yaml`, oppure carica gli MP3 in una release e usa quell'indirizzo come `podcast.base_url` (vedi `/ghost-writer:podcast`). È utile quando il podcast supera qualche centinaio di MB.
 
-### 3.5 Private book, public site
+### 3.5 Libro privato, sito pubblico
 
-If the book's repo is private and you don't have GitHub Pro:
+Se il repository del libro è privato e non hai GitHub Pro:
 
-1. Create a second, **public** repo, e.g. `my-book-site`.
-2. Copy the contents of `docs/` there after each build (or ask Claude: *"copy docs/ to the site repo and push"*).
-3. Enable Pages on the public repo (§3.1).
+1. Crea un secondo repository **pubblico**, per esempio `my-book-site`.
+2. Dopo ogni generazione, copiane i contenuti da `docs/` (oppure chiedi a Claude: *"copia docs/ nel repository del sito ed esegui il push"*).
+3. Attiva Pages nel repository pubblico (§3.1).
 
-Drafts, demolitions and memory stay private: only what you approved in `site.yaml` goes online.
+Bozze, analisi critiche e memoria restano private: online viene pubblicato solo ciò che hai approvato in `site.yaml`.
 
-### 3.6 Issues and Discussions — reader feedback
+### 3.6 Issues e Discussions — commenti dei lettori
 
-- **Issues**: open one issue per chapter and ask beta readers to comment there. Then paste the text into `/ghost-writer:corrections import` to turn it into corrections.
-- **Discussions** (Settings → Features): a public space for the site's readers. Add the link in `site.yaml` or the footer.
+- **Issues**: aprine una per capitolo e chiedi ai lettori beta di lasciare lì i commenti. Poi incolla il testo in `/ghost-writer:corrections import` per trasformarlo in correzioni.
+- **Discussions** (Settings → Features): uno spazio pubblico per i lettori del sito. Aggiungi il link in `site.yaml` o nel piè di pagina.
 
-### 3.7 claudeghostwriter.com gallery
+### 3.7 Galleria claudeghostwriter.com
 
-Once the site is live, `/ghost-writer:gallery` drafts the book entry and, with `gh` authenticated, opens the pull request on the official site's repo (fork + branch + PR). Without `gh` it generates a link to a pre-filled issue form. Nothing is sent without your OK.
+Quando il sito è online, `/ghost-writer:gallery` prepara la scheda del libro e, se `gh` è autenticato, apre una pull request nel repository ufficiale (fork, branch e PR). Se `gh` non è disponibile, genera un link a un modulo issue precompilato. Non viene inviato nulla senza il tuo consenso.
 
 ---
 
-## Quick summary
+## Riepilogo rapido
 
-| Goal | Tool |
+| Obiettivo | Strumento |
 |---|---|
-| Versions and backup of the book | private repo + commit after every `integrate` |
-| Writing with Claude | Claude Code (CLI, IDE, Code tab) or Cowork |
-| Discussing the book in chat | Claude Desktop + GitHub connector |
-| Free website | `/ghost-writer:site` + GitHub Pages |
-| Self-updating site | GitHub Actions |
-| Heavy downloads and podcast | GitHub Releases |
-| Reader feedback | Issues / Discussions |
-| Public showcase | `/ghost-writer:gallery` |
+| Versioni e backup del libro | repository privato + commit dopo ogni `integrate` |
+| Scrivere con Claude | Claude Code (CLI, IDE, scheda Code) o Cowork |
+| Discutere il libro in chat | Claude Desktop + connettore GitHub |
+| Sito web gratuito | `/ghost-writer:site` + GitHub Pages |
+| Sito aggiornato automaticamente | GitHub Actions |
+| Download pesanti e podcast | GitHub Releases |
+| Commenti dei lettori | Issues / Discussions |
+| Vetrina pubblica | `/ghost-writer:gallery` |

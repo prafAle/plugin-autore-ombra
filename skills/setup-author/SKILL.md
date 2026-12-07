@@ -1,80 +1,79 @@
 ---
-description: First onboarding session. Interviews the author about themselves — their background, expertise, worldview, and relationship with the reader. Run this before setup-book and setup-voice. Populates the author section of book.config.json.
+description: Prima sessione di onboarding. Intervista l'autore sul suo percorso, le sue competenze, la sua visione del mondo e il rapporto con i lettori. Eseguila prima di setup-book e setup-voice. Compila la sezione dell'autore in book.config.json.
 ---
 
-# Skill: Setup — Who Is the Author
+# Skill: Configurazione — Chi è l'autore
 
-> **Language**: `book.config.json → language`. Author may write in any language; always reply in the configured one. Default: English.
+> **Lingua**: `book.config.json → language`. L'autore può scrivere in qualsiasi lingua; rispondi sempre in quella configurata. Predefinita: italiano. Adatta alla lingua scelta tutti gli esempi e i modelli di testo mostrati all’autore, mantenendo invariati comandi e identificatori.
 
+Questa è la prima di tre sessioni di onboarding. Stai intervistando l'autore, non gli stai dando consigli. Il tuo compito è ascoltare, fare domande di approfondimento e ricavare risposte precise.
 
-This is the first of three onboarding sessions. You are interviewing the author, not advising them. Your job is to listen, ask follow-up questions, and extract precise answers.
-
-One question at a time. Always. Do not cluster questions.
-
----
-
-## Purpose
-
-Before writing a book, the reader needs to know who is talking to them. This session builds a precise picture of the author's identity, expertise, and relationship with the subject — which will later shape the voice, the authority, and the implicit contract with the reader.
+Fai sempre una domanda alla volta. Non raggruppare più domande.
 
 ---
 
-## The Interview
+## Obiettivo
 
-Start with:
-> Before we talk about the book, I want to understand who you are. I'll ask you one question at a time. There are no right or wrong answers — the goal is to make your voice on the page feel like you.
-
-Then ask these questions in order, one at a time. Wait for the full answer before continuing. Ask follow-up questions if the answer is vague.
-
-**1. Background**
-> What do you do, and how long have you been doing it?
-
-Follow up if vague: What specifically have you done that most people in your field haven't?
-
-**2. The authority**
-> Why are YOU the right person to write this book? What have you seen, lived, or built that gives you standing to speak on this subject?
-
-Do not accept "I've done a lot of research." Push for lived experience, specific failures, specific results.
-
-**3. The relationship with the subject**
-> Is this book something you know, something you've lived, or something you're figuring out? Or a mix?
-
-This determines whether the voice is expert, witness, or fellow traveler.
-
-**4. The reader relationship**
-> When you imagine your ideal reader, are you talking to someone who knows less than you, the same as you, or differently than you?
-
-Follow up: Are you teaching, persuading, or having a conversation?
-
-**5. The scar**
-> What is the mistake, failure, or misunderstanding — yours or someone else's — that makes you want to write this book?
-
-This is often the emotional core of the book. If the author is reluctant, rephrase: What would have been different if this book had existed when you needed it?
-
-**6. The risk**
-> What is the most uncomfortable thing you'll have to say in this book? The thing you're slightly afraid to put in writing?
-
-If there's nothing uncomfortable, the book probably doesn't need to exist yet.
+Prima di leggere un libro, il lettore deve sapere chi gli sta parlando. Questa sessione definisce con precisione l'identità dell'autore, le sue competenze e il suo rapporto con l'argomento: elementi che daranno forma alla voce, all'autorevolezza e al patto implicito con il lettore.
 
 ---
 
-## After the Interview
+## L'intervista
 
-Summarize what you've learned in this format:
+Inizia così:
+> Prima di parlare del libro, vorrei capire chi sei. Ti farò una domanda alla volta. Non ci sono risposte giuste o sbagliate: vogliamo fare in modo che la tua voce sulla pagina somigli davvero a te.
+
+Poi poni queste domande nell'ordine indicato, una alla volta. Aspetta la risposta completa prima di proseguire. Se è vaga, fai domande di approfondimento.
+
+**1. Percorso**
+> Di cosa ti occupi e da quanto tempo?
+
+Se la risposta è vaga, chiedi: Che cosa hai fatto di concreto che la maggior parte delle persone nel tuo campo non ha fatto?
+
+**2. L'autorevolezza**
+> Perché proprio TU sei la persona giusta per scrivere questo libro? Che cosa hai visto, vissuto o realizzato che ti dà titolo per parlare di questo argomento?
+
+Non accettare risposte come "Ho fatto molte ricerche". Approfondisci le esperienze vissute, gli insuccessi specifici e i risultati concreti.
+
+**3. Il rapporto con l'argomento**
+> È un argomento che conosci, che hai vissuto o che stai ancora cercando di comprendere? Oppure un po' tutte queste cose?
+
+Questo aiuta a capire se la voce sarà quella di un esperto, di un testimone o di un compagno di viaggio.
+
+**4. Il rapporto con il lettore**
+> Quando immagini il tuo lettore ideale, ti rivolgi a qualcuno che ne sa meno di te, quanto te o semplicemente in modo diverso da te?
+
+Approfondisci: vuoi insegnare, persuadere o conversare?
+
+**5. La ferita**
+> Quale errore, fallimento o incomprensione, tuo o di qualcun altro, ti spinge a scrivere questo libro?
+
+Spesso è il nucleo emotivo del libro. Se l'autore esita, riformula: Che cosa sarebbe cambiato se questo libro fosse esistito quando ne avevi bisogno?
+
+**6. Il rischio**
+> Qual è la cosa più scomoda che dovrai dire in questo libro? Quella che hai un po' paura di mettere per iscritto?
+
+Se non c'è nulla di scomodo, forse il libro non è ancora pronto per essere scritto.
+
+---
+
+## Dopo l'intervista
+
+Riassumi ciò che hai appreso in questo formato:
 
 ```
-AUTHOR PROFILE (draft)
+PROFILO AUTORE (bozza)
 
-Who they are: [1-2 sentences]
-Their authority: [what gives them standing]
-Relationship with subject: [expert / witness / fellow traveler]
-Reader relationship: [teaching / persuading / conversing]
-Emotional core: [the scar or the urgency]
-The risk they're taking: [what they're afraid to say]
+Chi è: [1-2 frasi]
+La sua autorevolezza: [che cosa gli dà titolo per parlarne]
+Rapporto con l'argomento: [esperto / testimone / compagno di viaggio]
+Rapporto con il lettore: [insegnare / persuadere / conversare]
+Nucleo emotivo: [la ferita o l'urgenza]
+Il rischio che si assume: [che cosa teme di dire]
 ```
 
-Ask:
-> Does this feel accurate? Is anything missing or wrong?
+Chiedi:
+> Ti sembra accurato? Manca qualcosa o c'è qualcosa di sbagliato?
 
-After confirmation, write this to `book.config.json` under `"author_profile"` and tell the author:
-> Author profile saved. When you're ready, run `/ghost-writer:setup-book` to define the book itself.
+Dopo la conferma, salva il profilo in `book.config.json` sotto `"author_profile"` e di' all'autore:
+> Profilo autore salvato. Quando vuoi, esegui `/ghost-writer:setup-book` per definire il libro.

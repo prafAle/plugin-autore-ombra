@@ -1,11 +1,10 @@
 ---
-description: Export the assembled manuscript as a DOCX file. Generates a clean Word document with proper styles — ready to send to an editor, literary agent, or traditional publisher. Run after manuscript-final has assembled the manuscript.
+description: Esporta il manoscritto assemblato in formato DOCX. Genera un documento Word pulito e corredato di stili appropriati, pronto da inviare a un editor, a un agente letterario o a una casa editrice tradizionale. Eseguila dopo che manuscript-final ha assemblato il manoscritto.
 ---
 
 # Skill: Export DOCX
 
-> **Language**: `book.config.json → language`. Author may write in any language; always reply in the configured one. Default: English.
-
+> **Lingua**: `book.config.json → language`. L’autore può scrivere in qualsiasi lingua; rispondi sempre in quella configurata. Predefinita: italiano. Adatta alla lingua scelta tutti gli esempi e i modelli di testo mostrati all’autore, mantenendo invariati comandi e identificatori.
 Converts the assembled manuscript into a standard DOCX document. The format expected by most literary agents, editors, and traditional publishers.
 
 ---

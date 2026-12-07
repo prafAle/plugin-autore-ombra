@@ -1,11 +1,10 @@
 ---
-description: Write the book's introduction or opening chapter. Run AFTER all other chapters are complete — not before. The introduction is written last because it can only make promises the book has actually kept. Reads the entire book before writing a single word.
+description: Scrive l'introduzione o il capitolo d'apertura del libro. Eseguila dopo aver completato tutti gli altri capitoli, non prima. L'introduzione si scrive per ultima perché può promettere solo ciò che il libro mantiene davvero. Prima della stesura legge l'intero libro.
 ---
 
 # Skill: Write the Opening
 
-> **Language**: `book.config.json → language`. Author may write in any language; always reply in the configured one. Default: English.
-
+> **Lingua**: `book.config.json → language`. L’autore può scrivere in qualsiasi lingua; rispondi sempre in quella configurata. Predefinita: italiano. Adatta alla lingua scelta tutti gli esempi e i modelli di testo mostrati all’autore, mantenendo invariati comandi e identificatori.
 
 The introduction is written last. It is the only part of the book that knows what the whole book is.
 

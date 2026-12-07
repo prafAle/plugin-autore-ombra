@@ -1,11 +1,10 @@
 ---
-description: Runs a demolition of a chapter from the perspective of a specific reader persona. Use after the standard demolish cycle, or instead of it when you want a specific type of reader's reaction. Available personas: target-reader, hostile-reader, domain-expert, editor, out-of-target. The author can also create custom personas. Each persona finds different problems — run multiple for a full picture.
+description: Sottopone un capitolo ad analisi critica dal punto di vista di una specifica prospettiva di lettura. Usala dopo il ciclo standard di demolish o al suo posto se vuoi conoscere la reazione di un certo tipo di lettore. Prospettive disponibili: target-reader, hostile-reader, domain-expert, editor, out-of-target. L'autore può crearne di personalizzate. Ognuna individua problemi diversi: usane più di una per un quadro completo.
 ---
 
 # Skill: Persona Demolition
 
-> **Language**: `book.config.json → language`. Author may write in any language; always reply in the configured one. Default: English.
-
+> **Lingua**: `book.config.json → language`. L’autore può scrivere in qualsiasi lingua; rispondi sempre in quella configurata. Predefinita: italiano. Adatta alla lingua scelta tutti gli esempi e i modelli di testo mostrati all’autore, mantenendo invariati comandi e identificatori.
 
 Standard demolition attacks logical and structural weaknesses. Persona demolition asks: how does a specific type of reader actually experience this text?
 

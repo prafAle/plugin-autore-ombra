@@ -1,11 +1,10 @@
 ---
-description: Use when the author reads a draft and says "this doesn't sound like me." Takes free-form input from the author — how they would say it, a voice note transcribed, a rough rewrite, anything — and uses it to retune the chapter to their actual voice. Not a structural critique. Not a demolition. A voice realignment.
+description: Usala quando l'autore legge una bozza e dice "non sembra scritto da me". Raccoglie indicazioni libere — come lo direbbe, una nota vocale trascritta, una riscrittura approssimativa o altro — e le usa per riallineare il capitolo alla sua voce autentica. Non è una critica strutturale né un'analisi demolitoria, ma una regolazione della voce.
 ---
 
 # Skill: Retune
 
-> **Language**: `book.config.json → language`. Author may write in any language; always reply in the configured one. Default: English.
-
+> **Lingua**: `book.config.json → language`. L’autore può scrivere in qualsiasi lingua; rispondi sempre in quella configurata. Predefinita: italiano. Adatta alla lingua scelta tutti gli esempi e i modelli di testo mostrati all’autore, mantenendo invariati comandi e identificatori.
 The author reads the draft and feels something is off. Not wrong — off. The words are right but the voice isn't theirs.
 
 This skill fixes that. It takes whatever the author gives — a few sentences, a ramble, a voice note transcribed, a rough rewrite of one paragraph — and uses it as a fresh voice sample to realign the chapter.

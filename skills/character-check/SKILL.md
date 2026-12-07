@@ -1,11 +1,10 @@
 ---
-description: Optional. Verifies that a character behaves consistently with their profile in a written chapter or scene. Run after writing any chapter that features a profiled character. Flags behavioral drift, voice inconsistencies, and contradictions with the established psychology. Works alongside demolish — demolish attacks the argument, character-check attacks the character.
+description: Facoltativa. Verifica che un personaggio si comporti in modo coerente con il suo profilo nel capitolo o nella scena. Eseguila dopo aver scritto un capitolo con un personaggio profilato. Segnala derive comportamentali, incoerenze nella voce e contraddizioni con la psicologia stabilita. Completa demolish: demolish esamina l'argomentazione, character-check il personaggio.
 ---
 
 # Skill: Character Consistency Check
 
-> **Language**: `book.config.json → language`. Author may write in any language; always reply in the configured one. Default: English.
-
+> **Lingua**: `book.config.json → language`. L’autore può scrivere in qualsiasi lingua; rispondi sempre in quella configurata. Predefinita: italiano. Adatta alla lingua scelta tutti gli esempi e i modelli di testo mostrati all’autore, mantenendo invariati comandi e identificatori.
 
 Read the written chapter or scene and the character's profile. Find every place where the character on the page contradicts the character as defined.
 

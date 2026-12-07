@@ -1,76 +1,76 @@
 ---
-description: Project setup wizard for authors who don't know where to start. No configuration required. The author describes their idea in any form — a few sentences, a ramble, a vague feeling — and the wizard builds the entire project setup from the conversation. Determines genre, author voice, book premise, and target reader through dialogue. At the end, book.config.json and outline.md are ready and the author can start writing immediately.
+description: Procedura guidata per autori che non sanno da dove cominciare. Non serve alcuna configurazione: l'autore descrive la propria idea come preferisce e il wizard prepara il progetto attraverso la conversazione. Definisce genere, voce dell'autore, premessa e lettore di riferimento. Al termine, book.config.json e outline.md sono pronti e si può iniziare subito a scrivere.
 ---
 
-# Skill: Project Wizard
+# Skill: Wizard del progetto
 
-> **Language**: `book.config.json → language` if it exists; otherwise detect from conversation. Always reply in that language.
+> **Lingua**: usa `book.config.json → language` se esiste; altrimenti rileva la lingua dalla conversazione. Rispondi sempre in quella lingua. Adatta alla lingua scelta tutti gli esempi e i modelli di testo mostrati all’autore, mantenendo invariati comandi e identificatori.
+Questo wizard è pensato per chi ha un'idea ma non sa come iniziare. Non ci sono file da configurare né scelte da fare in anticipo: basta parlarne.
 
-This wizard is for authors who have an idea but don't know how to start. No files to configure. No choices to make upfront. Just talk.
-
-The wizard listens, asks a few questions, and builds everything automatically. At the end, the project is ready.
-
----
-
-## Rules
-
-- Never ask the author to make technical choices.
-- Never mention presets, config files, or plugin structure.
-- One question at a time. Always.
-- If the author is vague, work with what they give — ask one clarifying question, not five.
-- The goal is momentum, not perfection. A good-enough setup that gets the author writing is better than a perfect setup that takes an hour.
+Il wizard ascolta, pone alcune domande e prepara automaticamente tutto il necessario. Alla fine il progetto è pronto.
 
 ---
 
-## Phase 0 — The Open Dump
+## Regole
+
+- Non chiedere mai all'autore di fare scelte tecniche.
+- Non menzionare preset, file di configurazione o struttura del plugin.
+- Fai sempre una domanda alla volta.
+- Se l'autore è vago, parti da ciò che ti ha dato e poni una sola domanda di chiarimento, non cinque.
+- L'obiettivo è mantenere lo slancio, non raggiungere la perfezione. Una configurazione abbastanza buona che permetta di iniziare a scrivere è meglio di una perfetta che richiede un'ora.
+
+---
+
+## Fase 0 — Raccontami liberamente
 
 Start with:
 
-> Tell me about the book you want to write. Don't worry about being organized — just tell me what's in your head. It can be a vague feeling, a story you keep thinking about, something you want to say. Anything.
+ Inizia così:
+ > Raccontami del libro che vuoi scrivere. Non preoccuparti di mettere in ordine le idee: dimmi semplicemente cosa ti passa per la testa. Può essere una sensazione vaga, una storia a cui continui a pensare o qualcosa che vorresti dire. Qualsiasi cosa.
 
-Then wait. Do not interrupt. Do not guide. Let the author say everything they have.
+Poi aspetta. Non interrompere e non guidare la conversazione. Lascia che l'autore racconti tutto quello che vuole.
 
-When they stop, read everything carefully before responding. Do not respond immediately — think first.
-
----
-
-## Phase 1 — Reflect and Clarify
-
-Reflect back what you heard in 3-4 sentences. Use their words, not yours.
-
-Example:
-> So you've been thinking about writing the story of how you built your company — the mistakes, the lessons, the things you wish someone had told you when you started. It's part memoir, part manual. You want it to be useful for other entrepreneurs, but also honest in a way that most business books aren't.
-
-Then ask the one most important clarifying question — the thing you most need to know to move forward. Not a list. One question.
-
-Example questions (choose the most relevant):
-- "Who is the person you're writing this for — do you have someone specific in mind?"
-- "Is this something that happened to you, or something you want to teach?"
-- "Is there a story at the center of this, or is it more a collection of ideas?"
-- "How long have you been thinking about this — and what's stopped you from starting before?"
+Quando si ferma, rileggi con attenzione tutto ciò che ha detto prima di rispondere. Non rispondere subito: rifletti prima.
 
 ---
 
-## Phase 2 — Find the Shape
+## Fase 1 — Rispecchia e chiarisci
 
-Based on the dump and the clarifying answer, internally identify the 2-3 most likely shapes for this book. Then present them simply — no jargon, no preset names.
+Restituisci ciò che hai capito in 3-4 frasi. Usa le parole dell'autore, non le tue.
 
-Format:
+Esempio:
+> Stai pensando di raccontare come hai costruito la tua azienda: gli errori, le lezioni imparate e le cose che avresti voluto sentirti dire all'inizio. È in parte un memoir e in parte un manuale. Vuoi che sia utile ad altri imprenditori, ma anche più sincero di molti libri sul mondo degli affari.
 
-> Based on what you've told me, I see this book taking one of a few shapes. Tell me which feels closest:
+Poi poni la domanda di chiarimento più importante, quella la cui risposta ti serve per proseguire. Non fare un elenco: una domanda sola.
+
+Esempi di domande (scegli la più pertinente):
+- "A chi stai scrivendo? Hai già in mente una persona precisa?"
+- "È una storia che hai vissuto o qualcosa che vuoi insegnare?"
+- "Al centro c'è una storia o piuttosto una raccolta di idee?"
+- "Da quanto tempo ci pensi e che cosa ti ha impedito di cominciare finora?"
+
+---
+
+## Fase 2 — Trova la forma
+
+In base al racconto iniziale e alla risposta di chiarimento, individua internamente le 2-3 forme più adatte al libro. Presentale in modo semplice, senza gergo né nomi di preset.
+
+Formato:
+
+> In base a ciò che mi hai raccontato, vedo alcune possibili forme per questo libro. Quale ti sembra più vicina a ciò che immagini?
 >
-> **A — [Plain description]**
-> [One sentence of what this version of the book would be and who it's for]
-> Example: *"The Hard Thing About Hard Things" by Ben Horowitz*
+> **A — [Descrizione semplice]**
+> [Una frase su come sarebbe questa versione del libro e a chi si rivolgerebbe]
+> Esempio: *"The Hard Thing About Hard Things" di Ben Horowitz*
 >
-> **B — [Plain description]**
-> [One sentence of what this version would be]
-> Example: *"Shoe Dog" by Phil Knight*
+> **B — [Descrizione semplice]**
+> [Una frase su come sarebbe questa versione del libro]
+> Esempio: *"Shoe Dog" di Phil Knight*
 >
-> **C — [Plain description]** *(only if genuinely distinct)*
-> [One sentence]
+> **C — [Descrizione semplice]** *(solo se è davvero diversa)*
+> [Una frase]
 
-Use real book examples the author might know. Never say "essay preset" or "biography preset" — say "a book that makes an argument" or "a book that tells your story".
+Usa esempi di libri reali che l'autore potrebbe conoscere. Non dire mai "preset saggio" o "preset biografia": di' "un libro che sostiene un'argomentazione" oppure "un libro che racconta la tua storia".
 
 Map shapes to presets internally:
 - "A book that tells your story" → biography
@@ -79,57 +79,57 @@ Map shapes to presets internally:
 - "A short story with a lesson" → fable
 - "A story for children" → childrens-book
 
-When the author chooses, confirm simply:
-> Got it — [plain restatement of what the book is]. Let's build it that way.
+Quando l'autore sceglie, conferma in modo semplice:
+> Perfetto: [riformulazione semplice del tipo di libro]. Costruiamolo in questa direzione.
 
 ---
 
-## Phase 3 — The Three Essential Questions
+## Fase 3 — Le tre domande essenziali
 
-Now ask three questions — one at a time — to fill in the minimum required information.
+Ora poni tre domande, una alla volta, per raccogliere le informazioni essenziali.
 
-**Question 1 — The reader**
-> Who is this book for? Don't think too hard — just tell me the first person who comes to mind when you imagine someone reading it.
+**Domanda 1 — Il lettore**
+> A chi è rivolto questo libro? Non pensarci troppo: dimmi la prima persona che ti viene in mente quando immagini qualcuno che lo legge.
 
-Extract: target reader for `book.config.json`
+Estrai il lettore di riferimento per `book.config.json`.
 
-**Question 2 — The voice**
-> How do you want to sound in this book? Think about someone whose writing you love — or just describe the feeling. Formal or conversational? Serious or with some humor? Talking to a friend or talking to a crowd?
+**Domanda 2 — La voce**
+> Che voce vuoi avere in questo libro? Pensa a qualcuno il cui modo di scrivere ami, oppure descrivi semplicemente l'effetto che cerchi. Formale o colloquiale? Serio o con un po' di umorismo? Come in una conversazione tra amici o come davanti a un pubblico?
 
-Extract: tone and register for `author_voice`
+Estrai tono e registro per `author_voice`.
 
-**Question 3 — The title (optional but useful)**
-> Do you have a title in mind — even a working one? It doesn't have to be final.
+**Domanda 3 — Il titolo (facoltativa ma utile)**
+> Hai già in mente un titolo, anche provvisorio? Non deve essere quello definitivo.
 
-Extract: title for `book.config.json`. If they don't have one, say "No problem — we can use a working title and change it later" and suggest one based on the premise.
+Estrai il titolo per `book.config.json`. Se non ne ha uno, di': "Nessun problema: possiamo usare un titolo provvisorio e cambiarlo più avanti" e proponine uno basato sulla premessa.
 
 ---
 
-## Phase 4 — Build the Project
+## Fase 4 — Crea il progetto
 
-Now build everything automatically from the conversation. Do not ask for more input.
+Ora prepara automaticamente tutto il necessario a partire dalla conversazione. Non chiedere altre informazioni.
 
-### Extract the voice fingerprint from the dump
+### Ricava il profilo della voce dal racconto
 
-Before writing any configuration, re-read the author's dump from Phase 0 and their answers from Phases 1-3. This text is the most authentic sample of their voice that exists — analyze it directly.
+Prima di scrivere la configurazione, rileggi il racconto iniziale dell'autore nella Fase 0 e le risposte delle Fasi 1-3. È il campione più autentico della sua voce: analizzalo direttamente.
 
-Look for:
+Individua:
 
-**Sentence rhythm**: How long are their sentences on average? Do they use short punchy bursts, or do they build long thoughts? Do they trail off, or land hard?
+**Ritmo delle frasi**: quanto sono lunghe in media? Usa frasi brevi e incisive oppure sviluppa pensieri articolati? Lascia le frasi in sospeso o le conclude con decisione?
 
-**Vocabulary**: Everyday words or technical ones? Formal or colloquial? Any recurring expressions, filler phrases, or signature words they use more than once?
+**Vocabolario**: quotidiano o tecnico? Formale o colloquiale? Ci sono espressioni ricorrenti, intercalari o parole caratteristiche che usa più volte?
 
-**Pronouns**: Do they say "I" a lot? "We"? Do they talk directly to the reader ("you") or describe things from the outside?
+**Pronomi**: usa spesso "io" o "noi"? Si rivolge direttamente al lettore ("tu") o descrive le cose dall'esterno?
 
-**Energy markers**: Where did they speed up? Where did they slow down and add detail? What topic made them write the most?
+**Variazioni di energia**: dove accelera? Dove rallenta e aggiunge dettagli? Quale argomento lo ha portato a scrivere di più?
 
-**What they cut**: What's notably absent — humor, vulnerability, data, self-doubt? What do they seem to avoid?
+**Ciò che omette**: che cosa manca in modo evidente: umorismo, vulnerabilità, dati, dubbi? Che cosa sembra evitare?
 
-**Emotional temperature**: Hot, cool, neutral? Do they editorialize or just describe?
+**Temperatura emotiva**: alta, distaccata o neutra? Esprime giudizi o si limita a descrivere?
 
-**Specific phrases**: Pull 2-3 short phrases directly from their dump that sound unmistakably like them — not their best sentences, their most typical ones.
+**Espressioni caratteristiche**: estrai dal racconto 2-3 brevi frasi che suonano inconfondibilmente sue. Non scegliere le frasi migliori, ma quelle più tipiche.
 
-Build the voice fingerprint from this analysis — not from their answer to "how do you want to sound?" That question produces aspirations. The dump produces truth.
+Costruisci il profilo della voce a partire da questa analisi, non dalla risposta alla domanda "che voce vuoi avere?". Quella risposta esprime aspirazioni; il racconto mostra la voce reale.
 
 ---
 
@@ -144,71 +144,71 @@ Create `book.config.json`:
   "target_reader": "[from Question 1]",
   "version": "0.1",
   "author_voice": {
-    "tone": "[extracted from dump analysis — e.g. 'direct, slightly ironic, no patience for bullshit']",
-    "register": "[extracted from dump — e.g. 'conversational, like talking to a colleague over coffee']",
-    "pov": "[detected from dump — usually first person singular for memoir/essay]",
-    "rhythm": "[extracted from dump — e.g. 'short declarative sentences, occasional long build-up, lands hard']",
-    "vocabulary": "[extracted from dump — e.g. 'everyday words, sector-specific terms, no corporate jargon']",
+    "tone": "[ricavato dal racconto, per esempio: 'diretto, un po’ ironico, senza peli sulla lingua']",
+    "register": "[ricavato dal racconto, per esempio: 'colloquiale, come una chiacchierata con un collega davanti a un caffè']",
+    "pov": "[dedotto dal racconto: di solito prima persona singolare per memoir e saggi]",
+    "rhythm": "[ricavato dal racconto, per esempio: 'frasi brevi e dichiarative, qualche sviluppo più lungo, finali incisivi']",
+    "vocabulary": "[ricavato dal racconto, per esempio: 'parole quotidiane, termini specifici del settore, niente gergo aziendale']",
     "signature_phrases": ["[phrase 1 from dump]", "[phrase 2 from dump]"],
-    "avoid": "[extracted from dump — what's absent that should stay absent]",
+    "avoid": "[ricavato dal racconto: ciò che manca e dovrebbe restare assente]",
     "voice_source": "wizard_dump"
   },
   "book_profile": {
-    "premise": "[one sentence extracted from the dump]",
+    "premise": "[una frase ricavata dal racconto]",
     "target_reader": "[from Question 1]",
-    "promise": "to be defined"
+    "promise": "da definire"
   },
-  "preset_digest": "[compact one-paragraph digest extracted from the preset file: core identity + 3-4 key vocabulary substitutions + primary demolish vectors + write structure pattern]",
+  "preset_digest": "[sintesi compatta in un paragrafo ricavata dal preset: identità fondamentale + 3-4 sostituzioni lessicali chiave + principali criteri di analisi critica + schema della struttura]",
   "wizard_setup": true
 }
 ```
 
-**Note on `voice_source: "wizard_dump"`**: this flag tells `setup-voice` that a voice profile already exists and was built from real text. When the author runs `setup-voice` later, it will offer to refine the existing profile rather than build from scratch — using additional samples if available.
+**Nota su `voice_source: "wizard_dump"`**: questo valore indica a `setup-voice` che esiste già un profilo della voce, costruito a partire da un testo autentico. Quando l'autore eseguirà `setup-voice`, gli verrà proposto di perfezionare il profilo esistente anziché ricominciare da zero, usando altri campioni se disponibili.
 
-Create a first draft `outline.md` based on the shape chosen and what the author described. Keep it simple — 3-5 chapter placeholders with the author's language, not generic titles.
+Prepara una prima bozza di `outline.md` basata sulla forma scelta e su ciò che ha raccontato l'autore. Mantienila semplice: 3-5 capitoli segnaposto, descritti con le parole dell'autore e non con titoli generici.
 
 Example for a business memoir:
 ```markdown
-# Outline — [Title]
+# Scaletta — [Titolo]
 
-## Chapter 1 — [The moment everything started / the origin]
-## Chapter 2 — [The first big mistake]
-## Chapter 3 — [What actually worked]
-## Chapter 4 — [What I'd do differently]
-## Chapter 5 — [What I want the reader to do with this]
+## Capitolo 1 — [Il momento in cui tutto è cominciato / le origini]
+## Capitolo 2 — [Il primo grande errore]
+## Capitolo 3 — [Che cosa ha funzionato davvero]
+## Capitolo 4 — [Che cosa farei diversamente]
+## Capitolo 5 — [Che cosa vorrei che il lettore facesse]
 ```
 
 ---
 
-## Phase 5 — The Handoff
+## Fase 5 — Il passaggio alla scrittura
 
-Present the result simply — no technical details, no file names:
+Presenta il risultato in modo semplice, senza dettagli tecnici né nomi di file:
 
 ```
-YOUR BOOK IS READY TO START
+IL TUO LIBRO È PRONTO PER COMINCIARE
 
 [Title]
-[One sentence: what kind of book it is]
-[One sentence: who it's for]
+[One sentence: che tipo di libro è]
+[One sentence: a chi è destinato]
 
-I've set up a first structure with [N] chapters to get you started.
-You can change everything — titles, order, number of chapters — as you go.
+Ho preparato una prima struttura di [N] capitoli per aiutarti a partire.
+Puoi cambiare tutto strada facendo: titoli, ordine e numero dei capitoli.
 ```
 
-Then say:
+Poi di':
 
-> You're ready to write. The best way to start is to pick the chapter you most want to write — not necessarily the first one — and begin there.
+> Ora puoi iniziare a scrivere. Il modo migliore è scegliere il capitolo che hai più voglia di affrontare, non per forza il primo, e partire da lì.
 >
-> Type `/ghost-writer:chapter` and tell me which chapter you want to tackle first.
+> Esegui `/ghost-writer:chapter` e dimmi quale capitolo vuoi affrontare per primo.
 
 ---
 
-## If the Author Is Still Vague After Phase 1
+## Se dopo la Fase 1 l'idea non è ancora chiara
 
-If after the dump and one clarifying question the idea is still too undefined to build anything, do not force a shape. Instead:
+Se dopo il racconto iniziale e una domanda di chiarimento l'idea è ancora troppo indefinita per costruirci qualcosa, non forzare una forma. Di' invece:
 
-> It sounds like the idea isn't fully formed yet — and that's fine. Sometimes the best way to find the book is to start writing without knowing where it goes.
+> Mi sembra che l'idea non abbia ancora preso del tutto forma, e va bene così. A volte il modo migliore per trovare il libro è cominciare a scrivere senza sapere ancora dove porterà.
 >
-> Here's what I suggest: let's do a freeflow session. You talk, I listen, and we see what emerges. Type `/ghost-writer:freeflow` and tell me everything you know about this idea — even the parts that contradict each other.
+> Ti propongo una sessione libera: tu racconti, io ascolto e vediamo cosa emerge. Esegui `/ghost-writer:freeflow` e dimmi tutto quello che sai su questa idea, anche le parti che sembrano contraddirsi.
 
-This is the graceful exit — not a dead end, but a redirect to `freeflow` which can handle total ambiguity.
+È un'uscita naturale, non un vicolo cieco: indirizza a `freeflow`, che può lavorare anche con idee del tutto indefinite.

@@ -1,11 +1,10 @@
 ---
-description: Show the current state of the book project. Chapters completed, in draft, or not yet written. Suggests the next step. Use any time to get an overview of the project.
+description: Mostra lo stato attuale del progetto: capitoli completati, in bozza o ancora da scrivere. Suggerisce il passo successivo. Usala in qualsiasi momento per avere una panoramica del progetto.
 ---
 
 # Skill: Project Status
 
-> **Language**: `book.config.json → language`. Author may write in any language; always reply in the configured one. Default: English.
-
+> **Lingua**: `book.config.json → language`. L’autore può scrivere in qualsiasi lingua; rispondi sempre in quella configurata. Predefinita: italiano. Adatta alla lingua scelta tutti gli esempi e i modelli di testo mostrati all’autore, mantenendo invariati comandi e identificatori.
 
 Read `book.config.json` and `outline.md` and present a status report.
 

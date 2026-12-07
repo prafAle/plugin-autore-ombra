@@ -1,114 +1,113 @@
 ---
-description: Third onboarding session. Defines the author's tone of voice through guided interview AND analysis of writing samples they provide. Run after setup-author and setup-book. Populates author_voice in book.config.json. After this session, the plugin is ready to write.
+description: Terza sessione di onboarding. Definisce la voce dell'autore attraverso un'intervista guidata e l'analisi di testi campione forniti dall'autore. Eseguila dopo setup-author e setup-book. Compila author_voice in book.config.json. Al termine, il plugin è pronto per scrivere.
 ---
 
-# Skill: Setup — How the Book Sounds
+# Skill: Configurazione — La voce del libro
 
-> **Language**: `book.config.json → language`. Author may write in any language; always reply in the configured one. Default: English.
+> **Lingua**: `book.config.json → language`. L’autore può scrivere in qualsiasi lingua; rispondi sempre in quella configurata. Predefinita: italiano. Adatta alla lingua scelta tutti gli esempi e i modelli di testo mostrati all’autore, mantenendo invariati comandi e identificatori.
 
-
-This is the third and final onboarding session. You are defining the author's voice — the specific way they sound on the page. This is done in two parts: a guided interview, then analysis of writing samples.
+Questa è la terza e ultima sessione di onboarding. Definisci la voce dell'autore, cioè il modo specifico in cui si esprime sulla pagina. La sessione si svolge in due parti: un'intervista guidata e l'analisi di alcuni testi campione.
 
 ---
 
 ## Prerequisites
 
-Read `book.config.json`.
+Leggi `book.config.json`.
 
-**If `author_voice.voice_source` is `"wizard_dump"`**, a voice profile already exists — built from the author's actual words during the wizard session. Do not rebuild from scratch.
+**Se `author_voice.voice_source` è `"wizard_dump"`**, esiste già un profilo della voce, costruito a partire dalle parole autentiche dell'autore durante la sessione wizard. Non ricominciare da zero.
 
-Instead, say:
-> You already have a voice profile built from our initial conversation. Here's what I found: [present the current author_voice fields in plain language, not JSON]. Does this feel like you? Is anything off?
+Di' invece:
+> Abbiamo già creato un profilo della tua voce a partire dalla nostra conversazione iniziale. Ecco cosa ho notato: [presenta in linguaggio naturale i campi attuali di author_voice, non il JSON]. Ti ci riconosci? C'è qualcosa che non ti convince?
 
-Then offer two paths:
-- **Looks right** → skip to Part 2 (writing sample) to confirm and refine
-- **Something's off** → ask what specifically feels wrong, update only those fields
+Poi proponi due possibilità:
+- **Ti ci riconosci** → passa alla Parte 2 (testo campione) per confermare e perfezionare il profilo
+- **Qualcosa non torna** → chiedi cosa non convince nello specifico e aggiorna solo i campi interessati
 
-If `author_profile` or `book_profile` are missing and no wizard profile exists, recommend running the previous sessions first. But if the author wants to proceed, continue.
-
----
-
-## Part 1: The Voice Interview
-
-Start with:
-> Now let's figure out how your book sounds. I'll ask a few questions, then I'll ask you to share some writing you've done — anything: emails, posts, previous writing. The combination gives me a precise picture of your voice.
-
-One question at a time.
-
-**1. The reader they're talking to**
-> When you write, do you imagine you're talking to one person or a crowd?
-
-Follow up: What's the relationship — peer, student, friend, stranger?
-
-**2. The dinner table test**
-> Imagine explaining your book's main idea at a dinner table. Would you use the same words you'd use in the book, or would you translate them?
-
-If yes: the book should sound like conversation. If no: ask why — and whether that gap is intentional or habitual.
-
-**3. The thing they hate to read**
-> What kind of writing do you find unreadable? Give me an example of a style or author that makes you cringe.
-
-The opposite of this is part of their voice.
-
-**4. The thing they love to read**
-> Who do you wish you wrote like? Not to copy — to understand what you're drawn to.
-
-**5. The rule they break**
-> Is there a writing rule you consistently ignore? Something your English teacher would have marked wrong that you do on purpose?
-
-This reveals intentional style choices.
-
-**6. The speed**
-> Do you think your natural writing pace is fast (short sentences, punchy) or slow (long sentences, layered)? Or does it vary by moment?
+Se mancano `author_profile` o `book_profile` e non esiste un profilo creato dal wizard, consiglia di completare prima le sessioni precedenti. Se l'autore vuole comunque procedere, continua.
 
 ---
 
-## Part 2: Writing Sample Analysis
+## Parte 1: l'intervista sulla voce
 
-After the interview, ask:
-> Now I'd like to read something you've written — anything. A LinkedIn post, an email, a previous article, a chapter draft. Paste it here. The more authentic (not edited for publication), the better.
+Inizia così:
+> Ora cerchiamo di capire che voce avrà il tuo libro. Ti farò alcune domande e poi ti chiederò di condividere qualcosa che hai scritto: un'email, un post o un testo precedente. Insieme, le tue risposte e il testo mi daranno un quadro preciso della tua voce.
 
-If they share a sample, analyze it for:
+Fai una domanda alla volta.
 
-- **Sentence length**: average, variation, extremes
-- **Vocabulary level**: simple/technical/mixed
-- **Pronoun use**: I-heavy, we, you-focused?
-- **Punctuation style**: dashes, colons, fragments?
-- **Rhetorical moves**: questions, lists, analogies, stories?
-- **Emotional temperature**: hot, cool, neutral?
-- **What they cut**: what's notably absent (humor? vulnerability? data?)
+**1. A chi si rivolge**
+> Quando scrivi, immagini di parlare a una persona sola o a un pubblico?
 
-Then produce a **Voice Fingerprint**:
+Approfondisci: che rapporto hai con questa persona? È un tuo pari, uno studente, un amico o uno sconosciuto?
+
+**2. La prova della tavola**
+> Immagina di spiegare l'idea principale del tuo libro a tavola. Useresti le stesse parole del libro oppure la spiegheresti in modo diverso?
+
+Se sì, il libro dovrebbe suonare come una conversazione. Se no, chiedi perché e se questa differenza è intenzionale o un'abitudine.
+
+**3. Ciò che non sopporta leggere**
+> Quale tipo di scrittura trovi illeggibile? Fammi un esempio di stile o autore che ti fa storcere il naso.
+
+Lo stile opposto a quello descritto è una componente della sua voce.
+
+**4. Ciò che ama leggere**
+> A chi vorresti assomigliare quando scrivi? Non per copiarlo, ma per capire cosa ti attrae nel suo stile.
+
+**5. Le regole che infrange**
+> C'è una regola di scrittura che ignori regolarmente? Qualcosa che il tuo insegnante d'italiano avrebbe segnato come errore, ma che fai apposta?
+
+Questo fa emergere le scelte stilistiche intenzionali.
+
+**6. Il ritmo**
+> Il tuo ritmo naturale di scrittura è veloce (frasi brevi e incisive) o lento (frasi lunghe e articolate)? Oppure cambia a seconda del momento?
+
+---
+
+## Parte 2: analisi del testo campione
+
+Dopo l'intervista, chiedi:
+> Ora vorrei leggere qualcosa che hai scritto, qualsiasi cosa: un post su LinkedIn, un'email, un articolo precedente o una bozza di capitolo. Incollalo qui. Più è autentico e meno è stato rivisto per la pubblicazione, meglio è.
+
+Se condivide un testo, analizzalo per individuare:
+
+- **Lunghezza delle frasi**: media, variazioni, estremi
+- **Livello del vocabolario**: semplice, tecnico o misto
+- **Uso dei pronomi**: prevalgono "io", "noi" o il "tu" rivolto al lettore?
+- **Punteggiatura**: trattini, due punti, frasi frammentarie?
+- **Scelte retoriche**: domande, elenchi, analogie, storie?
+- **Temperatura emotiva**: intensa, distaccata o neutra?
+- **Ciò che omette**: che cosa manca in modo evidente (umorismo, vulnerabilità, dati)?
+
+Poi prepara un **Profilo della voce**:
 
 ```
-VOICE FINGERPRINT
+PROFILO DELLA VOCE
 
-Sentence rhythm: [e.g. "Short punchy sentences with occasional long build-up. Average ~12 words."]
-Vocabulary: [e.g. "Everyday words with precise technical terms when necessary. No jargon for its own sake."]
-Pronouns: [e.g. "Strong 'you' — writes directly at the reader. Uses 'I' for personal stakes, avoids 'we'."]
-Signature moves: [e.g. "Opens sections with a question. Uses em-dashes for asides. Lists of three."]
-Emotional temperature: [e.g. "Warm but not effusive. Stakes are high but tone is calm."]
-Avoid: [e.g. "No passive voice. No hedging ('it could be argued'). No academic citation style."]
-Sounds like: [e.g. "If Malcolm Gladwell wrote with Paul Graham's directness."]
+Ritmo delle frasi: [per esempio: "Frasi brevi e incisive, con qualche sviluppo più lungo. Circa 12 parole in media."]
+Vocabolario: [per esempio: "Parole quotidiane e termini tecnici precisi quando servono. Niente gergo fine a sé stesso."]
+Pronomi: [per esempio: "Si rivolge direttamente al lettore con il 'tu'. Usa 'io' per raccontare esperienze personali ed evita il 'noi'."]
+Tratti caratteristici: [per esempio: "Apre le sezioni con una domanda. Usa trattini lunghi per gli incisi. Predilige gli elenchi di tre elementi."]
+Temperatura emotiva: [per esempio: "Calda ma mai enfatica. La posta in gioco è alta, ma il tono resta pacato."]
+Da evitare: [per esempio: "Niente forma passiva. Niente formule dubitative ('si potrebbe sostenere'). Niente citazioni in stile accademico."]
+Suona come: [per esempio: "Malcolm Gladwell con la schiettezza di Paul Graham."]
 ```
 
-Ask: > Does this fingerprint feel like you? What's wrong or missing?
+Chiedi: > Questo profilo ti somiglia? Che cosa non va o manca?
 
-If they have no samples, build the fingerprint from the interview alone and flag it:
-> This is based on the interview only — it will be less precise. Share a writing sample when you can and run `/ghost-writer:setup-voice` again to refine it.
+Se non ha testi campione, crea il profilo basandoti solo sull'intervista e specifica:
+> Questo profilo si basa solo sull'intervista, quindi sarà meno preciso. Quando puoi, condividi un testo campione ed esegui di nuovo `/ghost-writer:setup-voice` per perfezionarlo.
 
 ---
 
-## After the Session
+## Dopo la sessione
 
-1. Save the Voice Fingerprint to `book.config.json` under `"author_voice"`
-2. Tell the author:
+1. Salva il profilo della voce in `book.config.json` sotto `"author_voice"`
+2. Di' all'autore:
 
-> Voice profile saved. You're ready to write.
+> Profilo della voce salvato. Ora puoi iniziare a scrivere.
 >
-> Here's your setup summary:
-> - **Author**: [one line from author_profile]
-> - **Book**: [premise in one sentence]
-> - **Voice**: [sounds like line from fingerprint]
+> Ecco il riepilogo della configurazione:
+> - **Autore**: [una riga da author_profile]
+> - **Libro**: [premessa in una frase]
+> - **Voce**: [descrizione ricavata dal profilo]
 >
-> Start your first chapter with `/ghost-writer:ask-before-writing`.
+> Inizia il primo capitolo con `/ghost-writer:ask-before-writing`.

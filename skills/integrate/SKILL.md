@@ -1,11 +1,10 @@
 ---
-description: Translate the author's responses to demolition into precise text modifications. Use AFTER demolish. Nothing is modified without the author's explicit approval. One integration at a time.
+description: Trasforma le risposte dell'autore all'analisi critica in modifiche precise al testo. Usala dopo demolish. Non modificare nulla senza l'approvazione esplicita dell'autore. Integra una modifica alla volta.
 ---
 
 # Skill: Integrate Responses After Demolition
 
-> **Language**: `book.config.json → language`. Author may write in any language; always reply in the configured one. Default: English.
-
+> **Lingua**: `book.config.json → language`. L’autore può scrivere in qualsiasi lingua; rispondi sempre in quella configurata. Predefinita: italiano. Adatta alla lingua scelta tutti gli esempi e i modelli di testo mostrati all’autore, mantenendo invariati comandi e identificatori.
 
 **Rules (non-negotiable)**
 - Never apply a change without explicit author confirmation.

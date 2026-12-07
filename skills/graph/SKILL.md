@@ -1,11 +1,10 @@
 ---
-description: The book graph — characters, organizations, objects, places, concepts, terms and events (card types depend on the genre preset), linked to each other and to the exact line of the chapter they come from. Feeds itself: only chapters with `status: complete` enter it, and it re-syncs whenever a complete chapter changes version. Other skills call its Sync procedure; run it by hand only to look something up, to force a sync, or to migrate an old graph.
+description: Grafo del libro: personaggi, organizzazioni, oggetti, luoghi, concetti, termini ed eventi (i tipi di scheda dipendono dal preset di genere), collegati tra loro e alla riga esatta del capitolo da cui provengono. Si aggiorna da solo: include solo i capitoli con `status: complete` e si sincronizza quando cambia la versione di un capitolo completo. Le altre skill richiamano la procedura di sincronizzazione; avviala manualmente solo per consultare informazioni, forzare una sincronizzazione o migrare un vecchio grafo.
 ---
 
 # Skill: Graph
 
-> **Language**: `book.config.json → language`. Author may write in any language; always reply in the configured one. Default: English.
-
+> **Lingua**: `book.config.json → language`. L’autore può scrivere in qualsiasi lingua; rispondi sempre in quella configurata. Predefinita: italiano. Adatta alla lingua scelta tutti gli esempi e i modelli di testo mostrati all’autore, mantenendo invariati comandi e identificatori.
 A map of everything that exists in the book, built **only from what the chapters say**. Revise, consistency-check, character-check and write read the pertinent cards instead of re-reading chapters.
 
 The graph is a derived artifact: it never asks the author for confirmation. The trigger is the chapter `version`, not file saves — there is no hook.

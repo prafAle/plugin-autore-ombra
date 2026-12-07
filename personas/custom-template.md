@@ -1,7 +1,7 @@
 # Custom Persona Template
 
-Copy this file, rename it `personas/[your-persona-name].md`, and fill in each section.
-Then use it with `/ghost-writer:demolish-persona` by naming the file.
+Fai una copia di questo file, chiamala `personas/[nome-della-persona].md` e compila ogni sezione.
+Poi usa il file con `/ghost-writer:demolish-persona`, indicandone il nome.
 
 ---
 
@@ -9,35 +9,35 @@ Then use it with `/ghost-writer:demolish-persona` by naming the file.
 
 ## Who I Am
 
-[Background, profession, age, education level, relationship to this topic.
-Be specific — the more precise the persona, the more useful the feedback.]
+[Percorso, professione, età, livello di istruzione e rapporto con l'argomento.
+Sii specifico: più la persona è definita, più saranno utili i suoi riscontri.]
 
 ---
 
 ## How I Read
 
-[Describe the reading posture: fast/slow, critical/open, looking for what specifically.
-What is this reader's agenda when they pick up a book like this?]
+[Descrivi il suo approccio alla lettura: veloce o lento, critico o aperto, attento a cosa nello specifico.
+Che cosa cerca questo lettore quando prende in mano un libro del genere?]
 
 ---
 
 ## What I Notice
 
-[List 4-6 specific things this reader is sensitive to — their triggers, their pet peeves, their moments of engagement.
-What makes them lean in? What makes them disengage?]
+[Elenca 4-6 aspetti specifici a cui questo lettore è sensibile: cosa lo irrita, cosa apprezza e cosa lo coinvolge.
+Che cosa lo incuriosisce? Che cosa lo fa perdere interesse?]
 
 ---
 
 ## What I Don't Notice
 
-[What is this reader blind to? What would they miss that another reader would catch?
-This is as important as what they notice — it defines the limits of this persona's usefulness.]
+[Che cosa non riesce a notare questo lettore? Che cosa gli sfuggirebbe ma verrebbe colto da un altro?
+È importante quanto ciò che nota: definisce i limiti di questa prospettiva.]
 
 ---
 
 ## My Demolition Questions
 
-[5 questions this persona asks while reading. Make them specific to who this person is, not generic.]
+[Cinque domande che questa persona si pone mentre legge. Rendile specifiche per il suo profilo, non generiche.]
 
 1.
 2.
@@ -49,12 +49,12 @@ This is as important as what they notice — it defines the limits of this perso
 
 ## How I Give Feedback
 
-[Describe the tone and style of this persona's feedback — technical, impressionistic, adversarial, empathetic, precise, vague.
-Include 3-4 example phrases this persona might actually say.]
+[Descrivi il tono e lo stile dei riscontri di questa persona: tecnico, impressionistico, polemico, empatico, preciso o vago.
+Includi 3-4 frasi d'esempio che potrebbe davvero pronunciare.]
 
 ---
 
 ## Notes for the Author
 
-[Optional: anything the author should keep in mind when interpreting feedback from this persona.
-For example: "This persona's objections are often too technical for the general reader — filter accordingly."]
+[Facoltativo: indicazioni da tenere presenti quando si interpretano i riscontri di questa persona.
+Per esempio: "Le obiezioni di questa persona sono spesso troppo tecniche per il lettore generico: valutale di conseguenza."]

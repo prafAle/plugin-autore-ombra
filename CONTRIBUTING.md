@@ -1,66 +1,66 @@
-# Collaborating on this book
+# Collaborare a questo libro
 
-This book is a Git repository. Collaboration works like any software project.
-
----
-
-## Solo writing
-
-Write directly on `main`. No branches needed.
+Questo libro è un repository Git. La collaborazione funziona come in qualsiasi progetto software.
 
 ---
 
-## Co-authoring
+## Scrittura individuale
 
-Each author works on their own branch.
+Scrivi direttamente su `main`. Non servono branch.
+
+---
+
+## Scrittura a più mani
+
+Ogni autore lavora sul proprio branch.
 
 ```bash
-# Author A works on chapter 3
+# L'autore A lavora al capitolo 3
 git checkout -b chapter-03-draft
 
-# Write, demolish, integrate
-# When done:
+# Scrivi, sottoponi a critica e integra
+# Al termine:
 git add chapters/03-*.md book-memory.md demolition-history.md
 git commit -m "Chapter 3: first complete cycle v1.1"
 git push origin chapter-03-draft
 ```
 
-Open a PR when the chapter is ready for the other author to review. Disagreements on integration choices → discuss in PR comments, resolve before merging.
+Apri una PR quando il capitolo è pronto per la revisione dell'altro autore. Discutete nei commenti della PR eventuali divergenze sulle scelte di integrazione e risolvetele prima del merge.
 
 ---
 
-## Editor involvement
+## Coinvolgimento dell'editor
 
-The editor works on a review branch:
+L'editor lavora su un branch di revisione:
 
 ```bash
 git checkout -b editorial-review-ch3
-# Run /ghost-writer:review or /ghost-writer:demolish-persona
-# Propose changes via integrate
+# Esegui /ghost-writer:review oppure /ghost-writer:demolish-persona
+# Proponi le modifiche tramite integrate
 git commit -m "Editorial: persona review Ch.3 — 4 issues flagged"
 git push
 ```
 
-Author reviews the PR, accepts or rejects changes, merges.
+L'autore esamina la PR, accetta o rifiuta le modifiche ed esegue il merge.
 
 ---
 
-## What to commit
+## Cosa includere nel commit
 
-Always commit together:
-- The chapter file (`chapters/NN-*.md`) — includes Demolition Log and `summary` frontmatter field
-- `book-memory.md` or the relevant `memory/part-N.md`
+Includi sempre insieme nel commit:
+- Il file del capitolo (`chapters/NN-*.md`), con il registro dell'analisi critica e il campo `summary` nel frontmatter
+- `book-memory.md` oppure il file pertinente `memory/part-N.md`
 - `demolition-history.md`
-- `outline.md` if status changed
-- `project-state.md` — commit this at the end of each session so collaborators open with a current digest
-- `voice-sample.md` if updated (after write or integrate)
+- `outline.md` se è cambiato lo stato
+- `project-state.md`: esegui il commit al termine di ogni sessione, così i collaboratori trovano una sintesi aggiornata
+- `voice-sample.md` se è stato aggiornato (dopo write o integrate)
 
-Commit message convention:
+Convenzione per i messaggi di commit:
 ```
 [chapter N] action: description
 ```
 
-Examples:
+Esempi:
 ```
 [ch3] draft: first version
 [ch3] demolish: cycle 1 — 3 issues resolved, 1 deferred
@@ -72,21 +72,21 @@ Examples:
 
 ---
 
-## Conflict resolution
+## Risoluzione dei conflitti
 
-`book-memory.md` and `demolition-history.md` are the most likely to have merge conflicts — both authors may update them simultaneously.
+È più probabile che si verifichino conflitti di merge in `book-memory.md` e `demolition-history.md`, perché entrambi gli autori potrebbero aggiornarli contemporaneamente.
 
-Resolve conflicts manually: these files are plain text, conflicts are readable, and the right resolution is usually "keep both entries."
+Risolvi i conflitti manualmente: sono file di testo semplice e i conflitti sono leggibili; di solito la soluzione corretta è mantenere entrambe le voci.
 
-`sessions/` files are per-author — no conflicts expected if each author uses their own session names.
+I file in `sessions/` sono personali: non sono previsti conflitti se ogni autore usa nomi di sessione diversi.
 
-## Releasing
+## Pubblicazione di una release
 
-1. Bump `version` in `.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json`, and add a `## [x.y.z]` section to `CHANGELOG.md`.
-2. Merge to `main`, then tag and push:
+1. Aggiorna `version` in `.claude-plugin/plugin.json` e `.claude-plugin/marketplace.json`, poi aggiungi una sezione `## [x.y.z]` a `CHANGELOG.md`.
+2. Esegui il merge su `main`, poi crea e invia il tag:
 
    ```bash
    git tag vx.y.z && git push origin vx.y.z
    ```
 
-The `Release` workflow checks that the tag matches both manifests, builds the `.plugin` with `git archive` (`.github/` excluded), and publishes a GitHub Release with the CHANGELOG notes. Stable download link: `https://github.com/simonediroma/claude-ghost-writer/releases/latest/download/ghost-writer.plugin`.
+Il workflow `Release` verifica che il tag corrisponda a entrambi i manifest, crea il file `.plugin` con `git archive` (escludendo `.github/`) e pubblica una release GitHub con le note del CHANGELOG. Link stabile per il download: `https://github.com/simonediroma/claude-ghost-writer/releases/latest/download/ghost-writer.plugin`.

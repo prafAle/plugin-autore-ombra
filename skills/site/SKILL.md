@@ -1,11 +1,10 @@
 ---
-description: Build the book's website — one pre-generated page ready for GitHub Pages, mobile first. Opening with cover and tagline, the book with a download button, featured characters or key ideas, the podcast episodes with RSS feed, and the explorable book graph (search, chapters, open points). Each optional section appears only when its source exists. Texts come from a short dialogue with the author and live in site.yaml.
+description: Crea il sito del libro in un'unica pagina pre-generata, pronta per GitHub Pages e progettata prima per dispositivi mobili. Include apertura con copertina e slogan, presentazione del libro con pulsante di download, personaggi o idee in evidenza, episodi podcast con feed RSS e grafo esplorabile (ricerca, capitoli, questioni aperte). Ogni sezione facoltativa compare solo se esiste la relativa fonte. I testi vengono definiti con l'autore tramite un breve dialogo e salvati in site.yaml.
 ---
 
 # Skill: Site
 
-> **Language**: `book.config.json → language`. Author may write in any language; always reply in the configured one. Default: English.
-
+> **Lingua**: `book.config.json → language`. L’autore può scrivere in qualsiasi lingua; rispondi sempre in quella configurata. Predefinita: italiano. Adatta alla lingua scelta tutti gli esempi e i modelli di testo mostrati all’autore, mantenendo invariati comandi e identificatori.
 Turns what the project already has — the book, the graph, the podcast — into a website the author can publish for free on GitHub Pages. The page is generated into `docs/index.html`: all content is in the HTML, JavaScript only draws the graph.
 
 If `build_site.py` does not exist in the project root, generate it before running any site command. The script reads `site.yaml`, `graph/cards/**/*.yaml`, podcast scripts and episodes, and writes a single self-contained `docs/index.html` with no external dependencies. Requires PyYAML; optional Pillow for cover resize, ffprobe for episode durations.

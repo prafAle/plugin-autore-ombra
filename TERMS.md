@@ -1,35 +1,35 @@
-# Terms of Service — Ghost Writer
+# Termini di servizio — Ghost Writer
 
 _Last updated: December 3, 2026_
 
-## License
+## Licenza
 
-Ghost Writer is free, open-source software released under the [MIT License](LICENSE). You may use, copy, modify and distribute it under that license.
+Ghost Writer è software gratuito e open source distribuito con [licenza MIT](LICENSE). Puoi utilizzarlo, copiarlo, modificarlo e distribuirlo nel rispetto di tale licenza.
 
-## No warranty
+## Esclusione di garanzia
 
-The plugin is provided "as is", without warranty of any kind. The author is not liable for any loss of data, content or other damages arising from its use. Keep backups of your work (e.g. with git).
+Il plugin viene fornito "così com'è", senza garanzie di alcun tipo. L'autore non è responsabile di perdite di dati o contenuti né di altri danni derivanti dal suo utilizzo. Conserva copie di sicurezza del tuo lavoro (per esempio con git).
 
-## Your content
+## I tuoi contenuti
 
-You own everything you write with the plugin. The author claims no rights over your books, chapters, notes or exports. You are responsible for the content you create and publish, including respecting copyright and third-party rights.
+I contenuti che scrivi con il plugin restano tuoi. L'autore non rivendica alcun diritto sui tuoi libri, capitoli, note o esportazioni. Sei responsabile dei contenuti che crei e pubblichi, compreso il rispetto del diritto d'autore e dei diritti di terze parti.
 
-## Optional paid service
+## Servizio facoltativo a pagamento
 
-`/ghost-writer:export-kdp` uses the KDP Ready Pack, a paid service run by the Ghost Writer author. The price is shown before anything is sent; payment is processed by Stripe under its terms. The pack helps you prepare files for Amazon KDP: publishing on KDP, and the answers you give there (including the AI disclosure), remain your responsibility.
+`/ghost-writer:export-kdp` utilizza KDP Ready Pack, un servizio a pagamento gestito dall'autore di Ghost Writer. Il prezzo viene mostrato prima di inviare qualsiasi contenuto; il pagamento è elaborato da Stripe secondo i suoi termini. Il pacchetto ti aiuta a preparare i file per Amazon KDP: la pubblicazione su KDP e le risposte che fornisci (inclusa la dichiarazione sull'uso dell'IA) restano sotto la tua responsabilità.
 
-## Claude and third-party services
+## Claude e servizi di terze parti
 
-The plugin runs inside Claude Code. Your use of Claude is governed by [Anthropic's terms](https://www.anthropic.com/legal). Any third-party tool or host you use with the plugin (e.g. ffmpeg, Pandoc, GitHub Pages) is governed by its own terms.
+Il plugin viene eseguito in Claude Code. Il tuo utilizzo di Claude è regolato dai [termini di Anthropic](https://www.anthropic.com/legal). Gli strumenti o i servizi di hosting di terze parti che usi con il plugin (per esempio ffmpeg, Pandoc e GitHub Pages) sono regolati dai rispettivi termini.
 
 ## Privacy
 
-See [PRIVACY.md](PRIVACY.md).
+Consulta [PRIVACY.md](PRIVACY.md).
 
 ## Changes
 
-These terms may be updated. Changes are published in this file and tracked in the repository history.
+Questi termini possono essere aggiornati. Le modifiche vengono pubblicate in questo file e registrate nella cronologia del repository.
 
-## Contact
+## Contatti
 
-Open an issue at https://github.com/simonediroma/claude-ghost-writer/issues
+Apri una issue su https://github.com/simonediroma/claude-ghost-writer/issues

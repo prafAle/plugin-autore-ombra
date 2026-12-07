@@ -1,11 +1,10 @@
 ---
-description: Optional. Deep interview to define a character's psychology, behavior, contradictions, and voice. Use for any character — real or fictional — whose consistency matters across chapters. Run once per character before writing scenes that feature them. Creates a character file in characters/ that all other skills will reference.
+description: Facoltativa. Intervista approfondita per definire psicologia, comportamento, contraddizioni e voce di un personaggio. Usala per ogni personaggio, reale o immaginario, la cui coerenza sia importante tra i capitoli. Eseguila una volta per personaggio, prima di scrivere le scene che lo includono. Crea un file in characters/ consultato dalle altre skill.
 ---
 
 # Skill: Character Interview
 
-> **Language**: `book.config.json → language`. Author may write in any language; always reply in the configured one. Default: English.
-
+> **Lingua**: `book.config.json → language`. L’autore può scrivere in qualsiasi lingua; rispondi sempre in quella configurata. Predefinita: italiano. Adatta alla lingua scelta tutti gli esempi e i modelli di testo mostrati all’autore, mantenendo invariati comandi e identificatori.
 
 This skill builds a precise psychological profile of a character through structured dialogue with the author. The goal is not a biography — it is a **behavioral map**: given any situation, how does this character think, react, and speak?
 

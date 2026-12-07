@@ -1,11 +1,10 @@
 ---
-description: The one command to remember. Run this whenever you open the project and don't know where to start. Shows what you last did, what's waiting, and exactly what to do next — one clear recommendation. Nothing else.
+description: L'unico comando da ricordare. Eseguilo quando apri il progetto e non sai da dove ripartire. Mostra cosa hai fatto l'ultima volta, cosa è in attesa e qual è il prossimo passo, con un solo suggerimento chiaro.
 ---
 
 # Skill: Resume
 
-> **Language**: `book.config.json → language`. Author may write in any language; always reply in the configured one. Default: English.
-
+> **Lingua**: `book.config.json → language`. L’autore può scrivere in qualsiasi lingua; rispondi sempre in quella configurata. Predefinita: italiano. Adatta alla lingua scelta tutti gli esempi e i modelli di testo mostrati all’autore, mantenendo invariati comandi e identificatori.
 One command. One answer. Where were you, and what do you do now.
 
 **`resume` or `session-start`?** Both work when you open the project. `resume` is the quick answer: one line on where you are, one command for what to do next, at any moment. `/ghost-writer:session-start` is the full briefing from `project-state.md` (what's done, what's pending, open issues, today's recommendation): use it before a longer writing session or after days away.

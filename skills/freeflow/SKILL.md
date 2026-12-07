@@ -1,11 +1,10 @@
 ---
-description: Use when the author is blocked, doesn't know where to start, or has ideas that aren't organized yet. The author speaks or writes freely — stream of consciousness, voice notes transcribed, rough fragments, anything. The skill extracts structure, claims, and usable material from the raw output. No judgment, no interruption during the dump. Organization happens after.
+description: Usala quando l'autore è bloccato, non sa da dove iniziare o ha idee ancora disordinate. L'autore parla o scrive liberamente: flusso di coscienza, note vocali trascritte, frammenti grezzi, qualsiasi cosa. La skill ricava dal materiale una struttura, le tesi e contenuti utilizzabili. Nessun giudizio né interruzione durante il racconto; l'organizzazione avviene dopo.
 ---
 
 # Skill: Freeflow
 
-> **Language**: `book.config.json → language`. Author may write in any language; always reply in the configured one. Default: English.
-
+> **Lingua**: `book.config.json → language`. L’autore può scrivere in qualsiasi lingua; rispondi sempre in quella configurata. Predefinita: italiano. Adatta alla lingua scelta tutti gli esempi e i modelli di testo mostrati all’autore, mantenendo invariati comandi e identificatori.
 
 The author has something to say but can't find the form. This skill inverts the process: form comes last.
 

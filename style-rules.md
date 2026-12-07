@@ -1,30 +1,30 @@
 # Style Rules
 
-> The book's writing rules. Read by `write`, `integrate` and `revise` — every new text must respect them, every revision checks them.
-> Add rules with `/ghost-writer:rules add "..."`, or edit this file directly. Rules also come from `corrections` when a note is general ("always…", "never…").
+> Regole di scrittura del libro. `write`, `integrate` e `revise` le consultano: ogni nuovo testo deve rispettarle e ogni revisione le verifica.
+> Aggiungi regole con `/ghost-writer:rules add "..."` oppure modifica direttamente questo file. Le regole possono anche derivare da `corrections` quando una nota è generale ("sempre…", "mai…").
 
 ---
 
 ## Punctuation Conventions
 
-Mechanical conventions. One value per row — mixing forms in the book is always an error.
+Convenzioni meccaniche. Indica un solo valore per riga: alternare le forme all'interno del libro è sempre un errore.
 
 | Element | Convention | Example |
 |---|---|---|
-| Dialogue | [e.g. "" double quotes] | ["Come here," she said.] |
-| Thoughts / inserted phrases | [e.g. italics] | [*Not now*, she thought.] |
-| Quotes inside quotes | [e.g. '' inside ""] | |
-| Dash | [e.g. — em dash, unspaced] | [he—she said—no] |
-| Ellipsis | [e.g. … single character] | [Come here…] |
-| Serial comma | [yes / no] | |
-| Numbers | [e.g. words up to ten, digits above] | |
+| Dialogue | [per esempio: virgolette caporali «»] | [«Vieni qui», disse.] |
+| Thoughts / inserted phrases | [per esempio: corsivo] | [*Non ora*, pensò.] |
+| Quotes inside quotes | [per esempio: virgolette alte "" all'interno delle caporali] | |
+| Dash | [per esempio: lineetta em — senza spazi] | [lui—disse lei—no] |
+| Ellipsis | [per esempio: … come carattere singolo] | [Vieni qui…] |
+| Serial comma | [sì / no] | |
+| Numbers | [per esempio: numeri in lettere fino a dieci, poi in cifre] | |
 
 ---
 
 ## Writing Rules
 
-Rules the author wants respected everywhere. Each has a right and a wrong example so the rule can't be misread.
+Regole che l'autore vuole siano rispettate ovunque. Ognuna ha un esempio corretto e uno errato per evitare interpretazioni ambigue.
 
 | ID | Rule | Scope | ✅ Right | ❌ Wrong | Source |
 |---|---|---|---|---|---|
-| R1 | [e.g. Never use ":" to introduce a subordinate clause] | [narration / dialogue / thoughts / all] | [She knew it, because she had seen it.] | [She knew it: because she had seen it.] | [author, 2026-10-01] |
+| R1 | [per esempio: non usare mai ":" per introdurre una subordinata] | [narrazione / dialogo / pensieri / tutto] | [Lo sapeva, perché l'aveva visto.] | [Lo sapeva: perché l'aveva visto.] | [autore, 2026-10-01] |

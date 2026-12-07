@@ -1,11 +1,10 @@
 ---
-description: Cross-chapter consistency audit. Reads all written chapters and book-memory.md to find term drift, tone inconsistencies, broken promises, contradicted claims, and repeated examples. Run every 3-4 chapters, or any time something feels off. Produces a prioritized list of inconsistencies for the author to resolve.
+description: Verifica della coerenza tra capitoli. Legge i capitoli scritti e book-memory.md per individuare deriva terminologica, incoerenze di tono, promesse disattese, tesi contraddittorie ed esempi ripetuti. Eseguila ogni 3-4 capitoli o quando qualcosa non torna. Produce un elenco prioritario delle incoerenze da risolvere.
 ---
 
 # Skill: Consistency Check
 
-> **Language**: `book.config.json → language`. Author may write in any language; always reply in the configured one. Default: English.
-
+> **Lingua**: `book.config.json → language`. L’autore può scrivere in qualsiasi lingua; rispondi sempre in quella configurata. Predefinita: italiano. Adatta alla lingua scelta tutti gli esempi e i modelli di testo mostrati all’autore, mantenendo invariati comandi e identificatori.
 
 Read the entire book written so far and find every place where the text is inconsistent with itself.
 

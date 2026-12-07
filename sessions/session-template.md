@@ -1,7 +1,7 @@
-# Session: [macro-name] — [target]
+# Session: [nome-macro] — [obiettivo]
 
-> Created: [date]
-> Last updated: [date]
+> Created: [data]
+> Last updated: [data]
 > Status: open | complete | abandoned
 
 ---
@@ -10,16 +10,16 @@
 [start | chapter | review | finish]
 
 ## Target
-[chapter file or "book" for start/finish]
+[file del capitolo oppure "book" per start/finish]
 
 ## Current step
-[step name — e.g. "write", "demolish", "integrate"]
+[nome del passaggio, per esempio "write", "demolish", "integrate"]
 
 ## Steps completed
-- [x] step 1
-- [x] step 2
-- [ ] step 3 ← current
-- [ ] step 4
+- [x] passaggio 1
+- [x] passaggio 2
+- [ ] passaggio 3 ← corrente
+- [ ] passaggio 4
 
 ## Notes
-[anything relevant to resume — e.g. "demolition cycle 1 done, 2 issues deferred"]
+[dettagli utili per riprendere, per esempio "primo ciclo di analisi critica completato, 2 problemi rinviati"]

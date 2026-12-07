@@ -1,7 +1,7 @@
 {
   "name": "ghost-writer",
-  "displayName": "Ghost Writer for Claude",
-  "description": "Collaborative ghost writer for books and long-form writing: onboarding, writing cycle, hostile critique, integration.",
+  "displayName": "Ghost Writer per Claude",
+  "description": "Assistente collaborativo alla scrittura di libri e testi lunghi: configurazione, scrittura, critica rigorosa e revisione.",
   "version": "1.9.2",
   "icon": "./.claude-plugin/icon.png",
   "author": {

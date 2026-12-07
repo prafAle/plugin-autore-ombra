@@ -1,11 +1,10 @@
 ---
-description: Quick installation and setup check. Run this first after installing the plugin to verify everything works. Takes about 60 seconds. No content is created or modified. Also useful any time something feels broken.
+description: Verifica rapida di installazione e configurazione. Eseguila subito dopo aver installato il plugin per controllare che tutto funzioni. Richiede circa 60 secondi e non crea né modifica contenuti. Utile anche quando qualcosa sembra non funzionare.
 ---
 
 # Skill: Check
 
-> **Language**: `book.config.json → language`. Author may write in any language; always reply in the configured one. Default: English.
-
+> **Lingua**: `book.config.json → language`. L’autore può scrivere in qualsiasi lingua; rispondi sempre in quella configurata. Predefinita: italiano. Adatta alla lingua scelta tutti gli esempi e i modelli di testo mostrati all’autore, mantenendo invariati comandi e identificatori.
 Quick verification that the plugin is installed correctly and the project is ready to use.
 
 Nothing is created or modified. This is read-only.

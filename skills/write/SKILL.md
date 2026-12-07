@@ -1,11 +1,10 @@
 ---
-description: Generate a section of the book from the outline. Use AFTER ask-before-writing is complete and the author has confirmed the summary. Requires book.config.json and outline.md to exist in the project directory.
+description: Genera una sezione del libro a partire dalla scaletta. Usala dopo aver completato ask-before-writing e aver ricevuto la conferma dell'autore sul riepilogo. Richiede che book.config.json e outline.md siano presenti nella cartella del progetto.
 ---
 
 # Skill: Write a Section
 
-> **Language**: `book.config.json → language`. Author may write in any language; always reply in the configured one. Default: English.
-
+> **Lingua**: `book.config.json → language`. L’autore può scrivere in qualsiasi lingua; rispondi sempre in quella configurata. Predefinita: italiano. Adatta alla lingua scelta tutti gli esempi e i modelli di testo mostrati all’autore, mantenendo invariati comandi e identificatori.
 
 Generate final text only after the structured dialogue (`ask-before-writing`) is complete and the author has confirmed the summary.
 

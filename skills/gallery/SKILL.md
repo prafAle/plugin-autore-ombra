@@ -1,11 +1,10 @@
 ---
-description: Submit the book to the gallery on claudeghostwriter.com. Drafts the book entry with the author (title, genres, short description, links, cover), validates it against the site's rules, then opens a pull request on the website repository with the GitHub CLI — or, without it, a pre-filled "Add my book" issue. Nothing is sent without the author's explicit OK.
+description: Invia il libro alla galleria su claudeghostwriter.com. Prepara con l'autore la scheda (titolo, generi, breve descrizione, link e copertina), la verifica secondo le regole del sito e poi apre una pull request nel repository tramite GitHub CLI oppure, se non è disponibile, una issue precompilata "Aggiungi il mio libro". Non invia nulla senza il consenso esplicito dell'autore.
 ---
 
 # Skill: Gallery
 
-> **Language**: `book.config.json → language`. Author may write in any language; always reply in the configured one. Default: English. The entry itself (fields, description, page text) is written in the **book's** language.
-
+> **Lingua**: `book.config.json → language`. L’autore può scrivere in qualsiasi lingua; rispondi sempre in quella configurata. Predefinita: italiano. The entry itself (fields, description, page text) is written in the **book's** language. Adatta alla lingua scelta tutti gli esempi e i modelli di testo mostrati all’autore, mantenendo invariati comandi e identificatori.
 Shows the book in the public gallery at https://www.claudeghostwriter.com/books/. The website lives in the repository `simonediroma/claudeghostwriter.com`; each book is one folder:
 
 ```
@@ -84,7 +83,7 @@ genres: [fiction]
 language: en
 year: 2026
 date: 2026-11-24
-description: "One or two sentences shown on the card."
+description: "Una o due frasi mostrate nella scheda."
 links:
   - label: "Read online"
     url: "https://..."

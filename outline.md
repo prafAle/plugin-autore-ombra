@@ -1,60 +1,60 @@
-# Outline — [Your Book Title]
+# Scaletta — [Titolo del libro]
 
-> Version: 0.1
-> Last updated: [date]
-
----
-
-## Overview
-
-[2–3 sentences describing the overall arc of the book. What does the reader know at the end that they didn't at the beginning?]
+> Versione: 0.1
+> Ultimo aggiornamento: [data]
 
 ---
 
-## Core claim
+## Panoramica
 
-[The single sentence that the entire book argues. Everything else supports this.]
+[2-3 frasi che descrivono l'arco complessivo del libro. Che cosa saprà il lettore alla fine che non sapeva all'inizio?]
 
 ---
 
-## Chapters
+## Tesi centrale
 
-### Chapter 1 — [Title]
+[La tesi che l'intero libro sostiene, espressa in una sola frase. Tutto il resto serve a sostenerla.]
 
-**Goal**: What must the reader understand by the end of this chapter?
-**Central claim**: The specific thesis of this chapter.
-**Key concepts**: list them
-**Link to previous**: —
-**Link to next**: [how it prepares chapter 2]
-**Status**: `to-write`
+---
+
+## Capitoli
+
+### Capitolo 1 — [Titolo]
+
+**Obiettivo**: Che cosa deve aver capito il lettore alla fine di questo capitolo?
+**Tesi centrale**: La tesi specifica del capitolo.
+**Concetti chiave**: elencali
+**Collegamento al precedente**: —
+**Collegamento al successivo**: [in che modo prepara il capitolo 2]
+**Stato**: `to-write`
 **File**: `chapters/01-title.md`
 
 ---
 
-### Chapter 2 — [Title]
+### Capitolo 2 — [Titolo]
 
-**Goal**:
-**Central claim**:
-**Key concepts**:
-**Link to previous**:
-**Link to next**:
-**Status**: `to-write`
+**Obiettivo**:
+**Tesi centrale**:
+**Concetti chiave**:
+**Collegamento al precedente**:
+**Collegamento al successivo**:
+**Stato**: `to-write`
 **File**: `chapters/02-title.md`
 
 ---
 
-### Chapter 3 — [Title]
+### Capitolo 3 — [Titolo]
 
-**Goal**:
-**Central claim**:
-**Key concepts**:
-**Link to previous**:
-**Link to next**:
-**Status**: `to-write`
+**Obiettivo**:
+**Tesi centrale**:
+**Concetti chiave**:
+**Collegamento al precedente**:
+**Collegamento al successivo**:
+**Stato**: `to-write`
 **File**: `chapters/03-title.md`
 
 ---
 
-## Structural notes
+## Note sulla struttura
 
-[Decisions made about structure, alternatives discarded, and reasons why.]
+[Decisioni prese sulla struttura, alternative scartate e relative motivazioni.]

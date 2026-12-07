@@ -1,11 +1,10 @@
 ---
-description: Turn the book into a narrated podcast — one episode per chapter. Picks and tunes the narrator voice with audio samples, adapts each chapter into a script written for the ear (author approves every script), then renders MP3 episodes and an RSS feed. Free by default — Piper TTS (offline) + ffmpeg, no API keys — or ElevenLabs (paid API) for premium and cloned voices.
+description: Trasforma il libro in un podcast narrato, con un episodio per capitolo. Sceglie e regola la voce del narratore con campioni audio, adatta ogni capitolo alla forma di un copione da ascoltare (ogni copione viene approvato dall'autore), quindi genera episodi MP3 e un feed RSS. Gratuito per impostazione predefinita con Piper TTS offline e ffmpeg, senza chiavi API; ElevenLabs è disponibile come API a pagamento per voci premium o clonate.
 ---
 
 # Skill: Podcast
 
-> **Language**: `book.config.json → language`. Author may write in any language; always reply in the configured one. Default: English.
-
+> **Lingua**: `book.config.json → language`. L’autore può scrivere in qualsiasi lingua; rispondi sempre in quella configurata. Predefinita: italiano. Adatta alla lingua scelta tutti gli esempi e i modelli di testo mostrati all’autore, mantenendo invariati comandi e identificatori.
 Usage:
 - `/ghost-writer:podcast` — full flow (voice → plan → scripts → audio), resumes where it left off
 - `/ghost-writer:podcast voice` — choose or change the narrator voice and character voices
@@ -133,7 +132,7 @@ Write `podcast/scripts/episode-NN.md`:
 ---
 episode: 2
 title: "Capitolo 1 — [title]"
-description: "[1-2 sentences for the podcast app, no spoilers]"
+description: "[1-2 frasi per l'app podcast, senza anticipazioni]"
 source: chapters/01-slug.md
 status: script
 ---

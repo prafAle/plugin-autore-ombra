@@ -1,11 +1,10 @@
 ---
-description: Manage the book's writing rules in style-rules.md — punctuation conventions and custom rules like "never use a colon to introduce a subordinate clause" or "always use double quotes for thoughts". Add, list, edit, remove. Rules are enforced by write, integrate and revise.
+description: Gestisce le regole di scrittura del libro in style-rules.md: convenzioni di punteggiatura e regole personalizzate come "non usare mai i due punti prima di una subordinata" o "racchiudi sempre i pensieri tra virgolette doppie". Consente di aggiungere, elencare, modificare e rimuovere regole, applicate da write, integrate e revise.
 ---
 
 # Skill: Rules
 
-> **Language**: `book.config.json → language`. Author may write in any language; always reply in the configured one. Default: English.
-
+> **Lingua**: `book.config.json → language`. L’autore può scrivere in qualsiasi lingua; rispondi sempre in quella configurata. Predefinita: italiano. Adatta alla lingua scelta tutti gli esempi e i modelli di testo mostrati all’autore, mantenendo invariati comandi e identificatori.
 Usage:
 - `/ghost-writer:rules` — list current rules
 - `/ghost-writer:rules add "[rule in natural language]"` — add a rule

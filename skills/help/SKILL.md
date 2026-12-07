@@ -1,122 +1,121 @@
 ---
-description: Quick reference for all available Ghost Writer commands. Shows every skill grouped by workflow phase, with a one-line description and usage example. Run any time you forget what's available or what to do next.
+description: Riepilogo rapido di tutti i comandi disponibili di Ghost Writer. Mostra le skill raggruppate per fase del flusso di lavoro, con una breve descrizione e un esempio d'uso. Eseguilo quando non ricordi quali funzioni sono disponibili o quale passo fare.
 ---
 
-# Skill: Help
+# Skill: Aiuto
 
-> **Language**: `book.config.json → language`. Author may write in any language; always reply in the configured one. Default: English.
-
-Displays all available Ghost Writer commands, grouped by workflow phase. Read-only — nothing is created or modified.
-
----
-
-## Before Starting
-
-Try to read `book.config.json`. If it exists:
-- Use its `language` for output
-- Read `book_profile.preset` to show preset-specific notes
-- Note which onboarding phases are complete to highlight the logical next step
-
-If `book.config.json` does not exist, output in English.
+> **Lingua**: `book.config.json → language`. L’autore può scrivere in qualsiasi lingua; rispondi sempre in quella configurata. Predefinita: italiano. Adatta alla lingua scelta tutti gli esempi e i modelli di testo mostrati all’autore, mantenendo invariati comandi e identificatori.
+Mostra tutti i comandi disponibili di Ghost Writer, raggruppati per fase del flusso di lavoro. È di sola lettura: non crea né modifica file.
 
 ---
 
-## Output
+## Prima di iniziare
+
+Prova a leggere `book.config.json`. Se esiste:
+- Usa `language` per scegliere la lingua della risposta
+- Leggi `book_profile.preset` per mostrare le note specifiche del preset
+- Verifica quali fasi di onboarding sono complete, così da indicare il passo successivo più logico
+
+Se `book.config.json` non esiste, rispondi in italiano.
+
+---
+
+## Risposta
 
 ```
-GHOST WRITER — COMMAND REFERENCE
+GHOST WRITER — ELENCO DEI COMANDI
 ─────────────────────────────────────────────────────────
 
-SETUP (run once at the start of a project)
+CONFIGURAZIONE (una volta all'inizio del progetto)
 
-  /ghost-writer:check            Verify installation and project readiness
-  /ghost-writer:wizard           Guided setup from scratch (conversational)
-  /ghost-writer:start            Full onboarding: author → book → voice
-  /ghost-writer:setup-author     Step 1: author background and authority
-  /ghost-writer:setup-book       Step 2: premise, structure, genre preset
-  /ghost-writer:setup-voice      Step 3: voice fingerprint from your writing
-
-─────────────────────────────────────────────────────────
-
-WRITING (run for each chapter)
-
-  /ghost-writer:chapter          Full cycle: dialogue → draft → critique → integrate
-  /ghost-writer:ask-before-writing   Structured concept dialogue before drafting
-  /ghost-writer:freeflow         For blocked authors: dump everything, I organize
-  /ghost-writer:write [section]  Generate a draft section in your voice
-  /ghost-writer:demolish [file]  Hostile critique: find the holes
-  /ghost-writer:demolish-persona [persona] [file]   Critique from a reader perspective
-  /ghost-writer:integrate        Apply demolition feedback to the text
+  /ghost-writer:check            Verifica installazione e preparazione del progetto
+  /ghost-writer:wizard           Configurazione guidata da zero (conversazionale)
+  /ghost-writer:start            Onboarding completo: autore → libro → voce
+  /ghost-writer:setup-author     Passo 1: percorso e autorevolezza dell'autore
+  /ghost-writer:setup-book       Passo 2: premessa, struttura e preset di genere
+  /ghost-writer:setup-voice      Passo 3: profilo della voce a partire dai tuoi testi
 
 ─────────────────────────────────────────────────────────
 
-REVIEW & QUALITY
+SCRITTURA (per ogni capitolo)
 
-  /ghost-writer:review [file]    Full persona review (all 5 readers)
-  /ghost-writer:consistency-check   Cross-chapter audit: drift, contradictions, broken promises
-  /ghost-writer:proofread [file] Grammar, style, rhythm, and repetition check
-  /ghost-writer:character-interview [name]   Build a character's psychological profile
-  /ghost-writer:character-check [name] [file]   Verify character consistency in a scene
-
-─────────────────────────────────────────────────────────
-
-FINISHING (run once at the end)
-
-  /ghost-writer:finish           Full closing: introduction → conclusion → audit → manuscript
-  /ghost-writer:write-opening    Write the introduction (run after all chapters are done)
-  /ghost-writer:write-closing    Write the conclusion
-  /ghost-writer:manuscript-final Arc audit + assemble submission-ready manuscript
+  /ghost-writer:chapter          Ciclo completo: dialogo → bozza → critica → integrazione
+  /ghost-writer:ask-before-writing   Dialogo strutturato sulle idee prima della stesura
+  /ghost-writer:freeflow         Per chi è bloccato: racconta tutto, organizzo io
+  /ghost-writer:write [section]  Genera una sezione nella tua voce
+  /ghost-writer:demolish [file]  Critica rigorosa: individua i punti deboli
+  /ghost-writer:demolish-persona [persona] [file]   Critica dal punto di vista di un lettore
+  /ghost-writer:integrate        Integra nel testo i riscontri della critica
 
 ─────────────────────────────────────────────────────────
 
-EXPORT
+REVISIONE E QUALITÀ
 
-  /ghost-writer:export-pdf       Export manuscript as PDF (cover, TOC, clean layout)
-  /ghost-writer:export-epub      Export manuscript as EPUB (for e-readers)
-  /ghost-writer:export-docx      Export manuscript as DOCX (for editors and publishers)
-
-─────────────────────────────────────────────────────────
-
-PUBLISH
-
-  /ghost-writer:site             Build the book's website for GitHub Pages
-  /ghost-writer:gallery          Submit the book to the gallery on claudeghostwriter.com
-  /ghost-writer:export-kdp       KDP Ready Pack for Amazon — PAID service, price shown first
+  /ghost-writer:review [file]    Revisione completa con tutte e 5 le prospettive
+  /ghost-writer:consistency-check   Controllo tra capitoli: incoerenze, contraddizioni e promesse disattese
+  /ghost-writer:proofread [file] Controllo di grammatica, stile, ritmo e ripetizioni
+  /ghost-writer:character-interview [name]   Crea il profilo psicologico di un personaggio
+  /ghost-writer:character-check [name] [file]   Verifica la coerenza del personaggio in una scena
 
 ─────────────────────────────────────────────────────────
 
-STATUS & UTILITIES
+CONCLUSIONE (una volta, alla fine)
 
-  /ghost-writer:session-start    Opening briefing: where you left off, what's pending
-  /ghost-writer:resume           One-line status + single next-action recommendation
-  /ghost-writer:status           Full project overview with chapter statuses
-  /ghost-writer:retune           Adjust voice profile mid-project
-  /ghost-writer:longform-upgrade Activate long-form mode (recommended at 10+ chapters)
-  /ghost-writer:help             Show this reference
+  /ghost-writer:finish           Chiusura completa: introduzione → conclusione → controllo → manoscritto
+  /ghost-writer:write-opening    Scrive l'introduzione (da eseguire dopo aver completato i capitoli)
+  /ghost-writer:write-closing    Scrive la conclusione
+  /ghost-writer:manuscript-final Verifica dell'arco narrativo e assemblaggio del manoscritto pronto per l'invio
 
 ─────────────────────────────────────────────────────────
 
-READER PERSONAS (use with demolish-persona or review)
+ESPORTAZIONE
 
-  target-reader     Your ideal reader — accessibility, relevance, engagement
-  hostile-reader    Strongest critic — unsupported claims, avoided objections
-  domain-expert     Specialist — technical gaps, overclaims
-  editor            Structural reader — pacing, prose, arc
-  out-of-target     Outsider — jargon, invisible assumptions
+  /ghost-writer:export-pdf       Esporta il manoscritto in PDF (copertina, indice, impaginazione pulita)
+  /ghost-writer:export-epub      Esporta il manoscritto in EPUB (per lettori digitali)
+  /ghost-writer:export-docx      Esporta il manoscritto in DOCX (per editor e case editrici)
+
+─────────────────────────────────────────────────────────
+
+PUBBLICAZIONE
+
+  /ghost-writer:site             Crea il sito del libro per GitHub Pages
+  /ghost-writer:gallery          Invia il libro alla galleria su claudeghostwriter.com
+  /ghost-writer:export-kdp       KDP Ready Pack per Amazon — servizio A PAGAMENTO, prezzo mostrato prima
+
+─────────────────────────────────────────────────────────
+
+STATO E UTILITÀ
+
+  /ghost-writer:session-start    Riepilogo iniziale: a che punto sei e cosa resta da fare
+  /ghost-writer:resume           Stato in una riga e un solo suggerimento per il prossimo passo
+  /ghost-writer:status           Panoramica del progetto e stato dei capitoli
+  /ghost-writer:retune           Modifica il profilo della voce durante il progetto
+  /ghost-writer:longform-upgrade Attiva la modalità long-form (consigliata da 10 capitoli in poi)
+  /ghost-writer:help             Mostra questo riepilogo
+
+─────────────────────────────────────────────────────────
+
+PROSPETTIVE DI LETTURA (da usare con demolish-persona o review)
+
+  target-reader     Il lettore ideale: accessibilità, rilevanza, coinvolgimento
+  hostile-reader    Il critico più severo: tesi infondate, obiezioni ignorate
+  domain-expert     Lo specialista: lacune tecniche, affermazioni eccessive
+  editor            Il lettore strutturale: ritmo, prosa, arco narrativo
+  out-of-target     Chi è fuori dal pubblico: gergo, presupposti impliciti
 
 ─────────────────────────────────────────────────────────
 ```
 
-After the reference, check the project state and suggest the most useful next step:
+Al termine del riepilogo, controlla lo stato del progetto e suggerisci il passo successivo più utile:
 
-If onboarding is incomplete:
-> → Next step: `/ghost-writer:start` to set up author profile, book structure, and voice.
+Se l'onboarding è incompleto:
+> → Passo successivo: `/ghost-writer:start` per configurare il profilo autore, la struttura del libro e la voce.
 
-If chapters are in progress:
-> → Next step: `/ghost-writer:resume` to see exactly where you left off.
+Se ci sono capitoli in lavorazione:
+> → Passo successivo: `/ghost-writer:resume` per vedere esattamente a che punto sei.
 
-If the project looks ready to export:
-> → Next step: `/ghost-writer:finish` to close the book and prepare the manuscript.
+Se il progetto sembra pronto per l'esportazione:
+> → Passo successivo: `/ghost-writer:finish` per concludere il libro e preparare il manoscritto.
 
-If `book.config.json` doesn't exist:
-> → No project found. Run `/ghost-writer:wizard` to start a new book from scratch.
+Se `book.config.json` non esiste:
+> → Nessun progetto trovato. Esegui `/ghost-writer:wizard` per iniziare un nuovo libro da zero.

@@ -1,24 +1,24 @@
-# Memory: Part [N] — [Part Title]
+# Memoria: Parte [N] — [Titolo della parte]
 
-> Chapters: [first–last]
+> Chapters: [primo–ultimo]
 > Status: in-progress | complete
-> Last updated: [date]
+> Last updated: [data]
 
 ---
 
 ## Part Summary
 
-[2-3 sentences: what this part of the book does, what arc it covers, what the reader knows at the end that they didn't at the start]
+[2-3 frasi: che funzione ha questa parte del libro, quale arco narrativo copre e che cosa saprà il lettore alla fine che non sapeva all'inizio]
 
 ---
 
 ## Defined Terms (this part)
 
-Terms introduced or redefined in this part. Refer to global `book-memory.md` for terms from previous parts.
+Termini introdotti o ridefiniti in questa parte. Per quelli delle parti precedenti, consulta il file generale `book-memory.md`.
 
 | Term | Definition | Chapter |
 |---|---|---|
-| [term] | [definition] | Ch. N |
+| [termine] | [definizione] | Cap. N |
 
 ---
 
@@ -26,7 +26,7 @@ Terms introduced or redefined in this part. Refer to global `book-memory.md` for
 
 | Claim | Chapter | Status |
 |---|---|---|
-| [claim] | Ch. N | active |
+| [tesi] | Cap. N | active |
 
 ---
 
@@ -34,7 +34,7 @@ Terms introduced or redefined in this part. Refer to global `book-memory.md` for
 
 | Promise | Made in | Resolved in |
 |---|---|---|
-| [promise] | Ch. N | — |
+| [promessa] | Cap. N | — |
 
 ---
 
@@ -42,7 +42,7 @@ Terms introduced or redefined in this part. Refer to global `book-memory.md` for
 
 | Example | Chapter | Purpose |
 |---|---|---|
-| [example] | Ch. N | [argument it supported] |
+| [esempio] | Cap. N | [argomentazione sostenuta] |
 
 ---
 
@@ -50,20 +50,20 @@ Terms introduced or redefined in this part. Refer to global `book-memory.md` for
 
 | Character | Chapters | Arc status |
 |---|---|---|
-| [name] | Ch. N, Ch. M | [in-progress / resolved] |
+| [nome] | Cap. N, Cap. M | [in-progress / resolved] |
 
 ---
 
 ## Demolition Patterns (this part)
 
-Recurring vulnerabilities identified across chapters in this part.
+Vulnerabilità ricorrenti individuate nei capitoli di questa parte.
 
 | Pattern | Chapters | Status |
 |---|---|---|
-| [pattern] | Ch. N, Ch. M | [watch / addressed] |
+| [schema] | Cap. N, Cap. M | [watch / addressed] |
 
 ---
 
 ## Handoff to Next Part
 
-[What the reader carries into the next part — open questions, established facts, emotional state, unresolved tensions]
+[Che cosa il lettore porta con sé nella parte successiva: domande aperte, fatti stabiliti, stato emotivo, tensioni irrisolte]

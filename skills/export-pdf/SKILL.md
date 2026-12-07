@@ -1,11 +1,10 @@
 ---
-description: Export the assembled manuscript as a readable PDF. Generates a clean, well-formatted PDF with cover page, table of contents, and chapter layout — ready to share with beta readers or distribute as a first draft. Run after manuscript-final has assembled the manuscript.
+description: Esporta il manoscritto assemblato in un PDF leggibile. Genera un file pulito e ben impaginato, con copertina, indice e capitoli, pronto da condividere con i lettori beta o da distribuire come prima bozza. Eseguila dopo che manuscript-final ha assemblato il manoscritto.
 ---
 
 # Skill: Export PDF
 
-> **Language**: `book.config.json → language`. Author may write in any language; always reply in the configured one. Default: English.
-
+> **Lingua**: `book.config.json → language`. L’autore può scrivere in qualsiasi lingua; rispondi sempre in quella configurata. Predefinita: italiano. Adatta alla lingua scelta tutti gli esempi e i modelli di testo mostrati all’autore, mantenendo invariati comandi e identificatori.
 Converts the assembled manuscript into a shareable PDF. Clean typography, minimal design, ready to send.
 
 ---

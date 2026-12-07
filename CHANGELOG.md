@@ -9,6 +9,10 @@
 - `.gitignore`: `kdp/.job.json`, `kdp/.build/`, `kdp/pack-previous/`.
 - `PRIVACY.md`, `TERMS.md`: what the optional paid KDP service receives (files, Stripe email), how long it keeps it, and that publishing on KDP stays the author's responsibility.
 
+### Changed
+
+- Italian localization across the plugin listing, README, GitHub guide, privacy and terms documents, contribution guide, help output, onboarding and writing skills, and project templates/examples (including `outline.md`, `book-memory.md`, `project-state.md`, `style-rules.md` and the chapter/session/persona templates). New projects default to `language: "it"`; skill responses and examples follow the configured language. Command names, skill/persona IDs, preset IDs, JSON keys, frontmatter fields and status values, file paths, and machine-read section headings remain unchanged for compatibility.
+
 ## [1.9.2] — 2026-12-03
 
 ### Added

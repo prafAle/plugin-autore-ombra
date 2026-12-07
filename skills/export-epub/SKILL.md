@@ -1,11 +1,10 @@
 ---
-description: Export the assembled manuscript as an EPUB file. Generates a clean, well-structured EPUB compatible with all major e-readers (Kindle, Kobo, Apple Books, etc.). Run after manuscript-final has assembled the manuscript.
+description: Esporta il manoscritto assemblato in formato EPUB. Genera un file pulito e ben strutturato, compatibile con i principali lettori digitali (Kindle, Kobo, Apple Books e altri). Eseguila dopo che manuscript-final ha assemblato il manoscritto.
 ---
 
 # Skill: Export EPUB
 
-> **Language**: `book.config.json → language`. Author may write in any language; always reply in the configured one. Default: English.
-
+> **Lingua**: `book.config.json → language`. L’autore può scrivere in qualsiasi lingua; rispondi sempre in quella configurata. Predefinita: italiano. Adatta alla lingua scelta tutti gli esempi e i modelli di testo mostrati all’autore, mantenendo invariati comandi e identificatori.
 Converts the assembled manuscript into a distributable EPUB. Standard format for e-readers and ebook platforms.
 
 ---

@@ -1,11 +1,10 @@
 ---
-description: Hostile critical analysis of written text. Use AFTER a draft exists. Systematically finds every structural weakness, logical flaw, undefined concept, internal contradiction, and problematic implication — one at a time. This is not feedback. It is demolition.
+description: Analisi critica rigorosa di un testo scritto. Usala dopo aver creato una bozza. Individua sistematicamente debolezze strutturali, errori logici, concetti indefiniti, contraddizioni interne e implicazioni problematiche, una alla volta. Non è un semplice parere: è un'analisi critica approfondita.
 ---
 
 # Skill: Demolish the Text
 
-> **Language**: `book.config.json → language`. Author may write in any language; always reply in the configured one. Default: English.
-
+> **Lingua**: `book.config.json → language`. L’autore può scrivere in qualsiasi lingua; rispondi sempre in quella configurata. Predefinita: italiano. Adatta alla lingua scelta tutti gli esempi e i modelli di testo mostrati all’autore, mantenendo invariati comandi e identificatori.
 
 **Rules (non-negotiable)**
 - One criticism at a time. Always.

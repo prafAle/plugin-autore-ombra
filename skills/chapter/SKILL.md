@@ -1,11 +1,10 @@
 ---
-description: Guided chapter macro. Runs the complete writing cycle for one chapter — concept dialogue, writing, demolition, and integration — in sequence. Supports resume: if interrupted, picks up from where it left off. Use this instead of running ask-before-writing, write, demolish, and integrate separately.
+description: Macro guidata per un capitolo. Esegue in sequenza l'intero ciclo di scrittura: dialogo sulle idee, stesura, analisi critica e integrazione. Se viene interrotta, può essere ripresa dal punto raggiunto. Usala al posto di eseguire separatamente ask-before-writing, write, demolish e integrate.
 ---
 
 # Macro: Chapter
 
-> **Language**: `book.config.json → language`. Author may write in any language; always reply in the configured one. Default: English.
-
+> **Lingua**: `book.config.json → language`. L’autore può scrivere in qualsiasi lingua; rispondi sempre in quella configurata. Predefinita: italiano. Adatta alla lingua scelta tutti gli esempi e i modelli di testo mostrati all’autore, mantenendo invariati comandi e identificatori.
 
 This macro runs the full writing cycle for one chapter. If interrupted, it resumes from the last completed step.
 
