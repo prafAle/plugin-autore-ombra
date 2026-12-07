@@ -1,4 +1,4 @@
-# Ghost Writer — Plugin per Claude Code
+# Autore ombra - Plugin per Claude Code
 
 Assistente collaborativo alla scrittura di libri e progetti di ampio respiro.
 
