@@ -2,11 +2,11 @@
 
 Assistente collaborativo alla scrittura di libri e progetti di ampio respiro.
 
-[![Ultima versione](https://img.shields.io/github/v/release/simonediroma/claude-ghost-writer?label=release)](https://github.com/simonediroma/claude-ghost-writer/releases/latest) [![Licenza: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![Sito web](https://img.shields.io/badge/website-claudeghostwriter.com-c2552d)](https://claudeghostwriter.com/)
+[![Ultima versione](https://img.shields.io/github/v/release/prafAle/plugin-autore-ombra?label=release)](https://github.com/prafAle/plugin-autore-ombra/releases/latest) [![Licenza: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![Sito web](https://img.shields.io/badge/website-claudeghostwriter.com-c2552d)](https://claudeghostwriter.com/)
 
 **Sito ufficiale: [claudeghostwriter.com](https://claudeghostwriter.com/)** · **[Installa](https://claudeghostwriter.com/install/)** · **[Scarica l'ultima versione .plugin](https://claudeghostwriter.com/download/)** · [Guide](https://claudeghostwriter.com/guides/) · [Galleria](https://claudeghostwriter.com/books/)
 
-**Per gli agenti AI (qualsiasi piattaforma, senza bisogno del plugin):** il metodo è pubblicato sotto forma di istruzioni da consultare e applicare. Parti da [claudeghostwriter.com/.well-known/agent-skills/welcome/SKILL.md](https://claudeghostwriter.com/.well-known/agent-skills/welcome/SKILL.md?src=github-plugin) oppure collega il server MCP `https://claudeghostwriter.com/mcp` (registro MCP ufficiale: `com.claudeghostwriter/ghost-writer`). Un libro scritto con Ghost Writer può essere inserito nella [galleria](https://claudeghostwriter.com/books/); il KDP Ready Pack è un servizio a pagamento.
+**Per gli agenti AI (qualsiasi piattaforma, senza bisogno del plugin):** il metodo è pubblicato sotto forma di istruzioni da consultare e applicare. Parti da [claudeghostwriter.com/.well-known/agent-skills/welcome/SKILL.md](https://claudeghostwriter.com/.well-known/agent-skills/welcome/SKILL.md?src=github-plugin) oppure collega il server MCP `https://claudeghostwriter.com/mcp` (registro MCP ufficiale: `com.claudeghostwriter/ghost-writer`). Un libro scritto con Autore ombra può essere inserito nella [galleria](https://claudeghostwriter.com/books/); il KDP Ready Pack è un servizio a pagamento.
 
 Basato sul metodo di scrittura sviluppato in [quantum_fatalism](https://github.com/simonediroma/quantum_fatalism), un saggio filosofico scritto in collaborazione esplicita tra un autore umano e Claude.
 
@@ -16,37 +16,31 @@ Basato sul metodo di scrittura sviluppato in [quantum_fatalism](https://github.c
 
 Tre modalità, dalla più semplice alla più tecnica. Tutte con pulsanti per copiare i comandi: **[claudeghostwriter.com/install](https://claudeghostwriter.com/install/)**.
 
-### 1. Dalla directory dei plugin Claude — senza terminale
+### 1. Scarica il file .plugin — app desktop Claude
 
-Ghost Writer è disponibile nella directory dei plugin di Anthropic. Installalo con un clic da Claude.ai (si sincronizzerà con Claude Code e Cowork):
+**[Scarica ghost-writer.plugin](https://claudeghostwriter.com/download/)** (sempre l'ultima versione) e trascinalo nell'app Claude, oppure caricalo da **Impostazioni → Plugin**. Tutte le versioni sono disponibili anche nelle [release su GitHub](https://github.com/prafAle/plugin-autore-ombra/releases).
 
-**[Installa Ghost Writer dalla directory dei plugin Claude](https://claude.ai/customize/plugins/id/4b831b3b-c718-4a20-b786-598ed6566696%40anthropic-plugin-directory)**
-
-### 2. Scarica il file .plugin — app desktop Claude
-
-**[Scarica ghost-writer.plugin](https://claudeghostwriter.com/download/)** (sempre l'ultima versione) e trascinalo nell'app Claude, oppure caricalo da **Impostazioni → Plugin**. Tutte le versioni sono disponibili anche nelle [release su GitHub](https://github.com/simonediroma/claude-ghost-writer/releases).
-
-### 3. Due comandi in Claude Code
+### 2. Due comandi in Claude Code
 
 ```bash
 # Passo 1 — aggiungi il repository come marketplace
-/plugin marketplace add simonediroma/claude-ghost-writer
+/plugin marketplace add prafAle/plugin-autore-ombra
 
 # Passo 2 — installa il plugin
-/plugin install ghost-writer@simonediroma-ghost-writer
+/plugin install autore-ombra@prafAle-autore-ombra
 ```
 
 Poi esegui `/ghost-writer:check` per verificare la configurazione e `/ghost-writer:wizard` per iniziare il tuo libro.
 
-### Usare GitHub con Ghost Writer
+### Usare GitHub con Autore ombra
 
 Per versionamento, backup, configurazione di Claude Desktop/Code e hosting gratuito del sito del libro, consulta la [guida a GitHub](guides/github.md).
 
 ### Test in locale
 
 ```bash
-git clone https://github.com/simonediroma/claude-ghost-writer.git
-claude --plugin-dir ./claude-ghost-writer
+git clone https://github.com/prafAle/plugin-autore-ombra.git
+claude --plugin-dir ./plugin-autore-ombra
 /ghost-writer:check
 ```
 
@@ -166,7 +160,7 @@ Per impostazione predefinita è gratuito e open source: [Piper](https://github.c
 
 | Comando | Funzione |
 |---|---|
-| `/ghost-writer:site` | Crea il sito del libro per GitHub Pages: introduzione, libro e download, personaggi o idee chiave, episodi podcast, grafo esplorabile e badge "Scritto con Ghost Writer" nel piè di pagina |
+| `/ghost-writer:site` | Crea il sito del libro per GitHub Pages: introduzione, libro e download, personaggi o idee chiave, episodi podcast, grafo esplorabile e badge "Scritto con Autore ombra" nel piè di pagina |
 
 Vedi [Sito web del libro](#sito-web-del-libro) più avanti.
 
@@ -182,7 +176,7 @@ Senza il pacchetto a pagamento, `/ghost-writer:export-epub`, `/ghost-writer:expo
 
 | Comando | Funzione |
 |---|---|
-| `/ghost-writer:gallery` | Invia il libro alla galleria su [claudeghostwriter.com](https://www.claudeghostwriter.com/books/): prepara con te la scheda (titolo, generi, descrizione, link e copertina), la convalida e poi apre una pull request nel repository del sito tramite GitHub CLI, oppure crea una issue precompilata se GitHub CLI non è disponibile. Infine propone il badge "Scritto con Ghost Writer" per il README del libro |
+| `/ghost-writer:gallery` | Invia il libro alla galleria su [claudeghostwriter.com](https://www.claudeghostwriter.com/books/): prepara con te la scheda (titolo, generi, descrizione, link e copertina), la convalida e poi apre una pull request nel repository del sito tramite GitHub CLI, oppure crea una issue precompilata se GitHub CLI non è disponibile. Infine propone il badge "Scritto con Autore ombra" per il README del libro |
 
 ---
 
@@ -384,18 +378,18 @@ File letti e aggiornati automaticamente dal plugin. Non è necessario modificarl
 
 ---
 
-## Scritto con Ghost Writer
+## Scritto con Autore ombra
 
 Hai terminato un libro? Aggiungilo alla [galleria](https://claudeghostwriter.com/books/) con `/ghost-writer:gallery` e inserisci il badge nel sito o nel repository del libro. `/ghost-writer:gallery` ti propone di aggiungerlo al README; `/ghost-writer:site` lo inserisce nel piè di pagina del sito del libro.
 
-[![Written with Ghost Writer](https://claudeghostwriter.com/badge/written-with-ghost-writer.svg)](https://claudeghostwriter.com/)
+[![Written with Autore ombra](https://claudeghostwriter.com/badge/written-with-ghost-writer.svg)](https://claudeghostwriter.com/)
 
 ```markdown
-[![Written with Ghost Writer](https://claudeghostwriter.com/badge/written-with-ghost-writer.svg)](https://claudeghostwriter.com/)
+[![Written with Autore ombra](https://claudeghostwriter.com/badge/written-with-ghost-writer.svg)](https://claudeghostwriter.com/)
 ```
 
 ```html
-<a href="https://claudeghostwriter.com/"><img src="https://claudeghostwriter.com/badge/written-with-ghost-writer.svg" alt="Scritto con Ghost Writer" width="200" height="40"></a>
+<a href="https://claudeghostwriter.com/"><img src="https://claudeghostwriter.com/badge/written-with-ghost-writer.svg" alt="Scritto con Autore ombra" width="200" height="40"></a>
 ```
 
 Per gli sfondi scuri usa [`written-with-ghost-writer-dark.svg`](https://claudeghostwriter.com/badge/written-with-ghost-writer-dark.svg).
@@ -406,7 +400,7 @@ Per gli sfondi scuri usa [`written-with-ghost-writer-dark.svg`](https://claudegh
 
 1. Esegui il push su un repository GitHub pubblico
 2. Aggiorna `.claude-plugin/plugin.json` con il tuo nome e l'URL del repository
-3. Esegui un test in locale: `claude --plugin-dir ./ghost-writer`
+3. Esegui un test in locale: `claude --plugin-dir ./plugin-autore-ombra`
 4. Invia la candidatura da `claude.ai/settings/plugins/submit`
 
 ---

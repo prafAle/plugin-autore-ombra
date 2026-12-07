@@ -33,7 +33,7 @@ jobs:
         run: |
           VERSION="${TAG#v}"
           PLUGIN=$(jq -r .version .claude-plugin/plugin.json)
-          MARKET=$(jq -r '.plugins[] | select(.name=="ghost-writer") | .version' .claude-plugin/marketplace.json)
+          MARKET=$(jq -r '.plugins[] | select(.name=="autore-ombra") | .version' .claude-plugin/marketplace.json)
           if [ "$VERSION" != "$PLUGIN" ] || [ "$VERSION" != "$MARKET" ]; then
             echo "::error::Tag $VERSION ≠ plugin.json $PLUGIN / marketplace.json $MARKET"
             exit 1

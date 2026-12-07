@@ -54,15 +54,15 @@ Claude Code usa direttamente `git` e `gh` installati sul computer: dopo aver com
 **Installa il plugin da GitHub:**
 
 ```bash
-/plugin marketplace add simonediroma/claude-ghost-writer
-/plugin install ghost-writer@simonediroma-ghost-writer
+/plugin marketplace add prafAle/plugin-autore-ombra
+/plugin install autore-ombra@prafAle-autore-ombra
 /ghost-writer:check
 ```
 
 **Aggiorna il plugin** quando è disponibile una nuova versione:
 
 ```bash
-/plugin marketplace update simonediroma-ghost-writer
+/plugin marketplace update prafAle-autore-ombra
 ```
 
 **Uso quotidiano** — basta chiedere con parole semplici:
@@ -80,9 +80,7 @@ Abitudine consigliata: un commit al termine di ogni ciclo `/ghost-writer:chapter
 
 ### 2.3 Claude Desktop (Chat e Cowork)
 
-**Installa il plugin:**
-- con un clic dalla [directory dei plugin Claude](https://claude.ai/customize/plugins/id/4b831b3b-c718-4a20-b786-598ed6566696%40anthropic-plugin-directory) (si sincronizza con Claude Code e Cowork), oppure
-- scarica il file `.plugin` da [claudeghostwriter.com](https://claudeghostwriter.com) e trascinalo nell'app (oppure caricalo da **Settings → Plugins**).
+**Installa il plugin:** scarica il file `.plugin` da [claudeghostwriter.com](https://claudeghostwriter.com) e trascinalo nell'app (oppure caricalo da **Settings → Plugins**).
 
 **Collega GitHub:**
 1. Seleziona **Settings → Connectors → GitHub → Connect** e autorizza l'accesso.

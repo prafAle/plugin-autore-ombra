@@ -62,7 +62,7 @@
 
 ### Fixed
 
-- README: marketplace install command points to `simonediroma/claude-ghost-writer`.
+- README: marketplace install command points to `prafAle/plugin-autore-ombra`.
 
 ## [1.6.0] — 2026-11-15
 

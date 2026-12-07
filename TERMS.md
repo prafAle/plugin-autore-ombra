@@ -1,10 +1,10 @@
-# Termini di servizio — Ghost Writer
+# Termini di servizio — Autore ombra
 
 _Last updated: December 3, 2026_
 
 ## Licenza
 
-Ghost Writer è software gratuito e open source distribuito con [licenza MIT](LICENSE). Puoi utilizzarlo, copiarlo, modificarlo e distribuirlo nel rispetto di tale licenza.
+Autore ombra è software gratuito e open source distribuito con [licenza MIT](LICENSE). Puoi utilizzarlo, copiarlo, modificarlo e distribuirlo nel rispetto di tale licenza.
 
 ## Esclusione di garanzia
 
@@ -16,7 +16,7 @@ I contenuti che scrivi con il plugin restano tuoi. L'autore non rivendica alcun 
 
 ## Servizio facoltativo a pagamento
 
-`/ghost-writer:export-kdp` utilizza KDP Ready Pack, un servizio a pagamento gestito dall'autore di Ghost Writer. Il prezzo viene mostrato prima di inviare qualsiasi contenuto; il pagamento è elaborato da Stripe secondo i suoi termini. Il pacchetto ti aiuta a preparare i file per Amazon KDP: la pubblicazione su KDP e le risposte che fornisci (inclusa la dichiarazione sull'uso dell'IA) restano sotto la tua responsabilità.
+`/ghost-writer:export-kdp` utilizza KDP Ready Pack, un servizio a pagamento gestito dall'autore di Autore ombra. Il prezzo viene mostrato prima di inviare qualsiasi contenuto; il pagamento è elaborato da Stripe secondo i suoi termini. Il pacchetto ti aiuta a preparare i file per Amazon KDP: la pubblicazione su KDP e le risposte che fornisci (inclusa la dichiarazione sull'uso dell'IA) restano sotto la tua responsabilità.
 
 ## Claude e servizi di terze parti
 
@@ -32,4 +32,4 @@ Questi termini possono essere aggiornati. Le modifiche vengono pubblicate in que
 
 ## Contatti
 
-Apri una issue su https://github.com/simonediroma/claude-ghost-writer/issues
+Apri una issue su https://github.com/prafAle/plugin-autore-ombra/issues

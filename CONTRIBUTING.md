@@ -89,4 +89,4 @@ I file in `sessions/` sono personali: non sono previsti conflitti se ogni autore
    git tag vx.y.z && git push origin vx.y.z
    ```
 
-Il workflow `Release` verifica che il tag corrisponda a entrambi i manifest, crea il file `.plugin` con `git archive` (escludendo `.github/`) e pubblica una release GitHub con le note del CHANGELOG. Link stabile per il download: `https://github.com/simonediroma/claude-ghost-writer/releases/latest/download/ghost-writer.plugin`.
+Il workflow `Release` verifica che il tag corrisponda a entrambi i manifest, crea il file `.plugin` con `git archive` (escludendo `.github/`) e pubblica una release GitHub con le note del CHANGELOG. Link stabile per il download: `https://github.com/prafAle/plugin-autore-ombra/releases/latest/download/ghost-writer.plugin`.

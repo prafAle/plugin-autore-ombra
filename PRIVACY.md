@@ -1,8 +1,8 @@
-# Informativa sulla privacy — Ghost Writer
+# Informativa sulla privacy — Autore ombra
 
 _Last updated: December 3, 2026_
 
-Ghost Writer è un plugin open source per Claude Code. Questa informativa spiega quali dati vengono trattati dal plugin.
+Autore ombra è un plugin open source per Claude Code. Questa informativa spiega quali dati vengono trattati dal plugin.
 
 ## Raccolta dei dati
 
@@ -23,7 +23,7 @@ Il plugin viene eseguito in Claude Code. I testi che scrivi e i file letti dal p
 
 ## Servizio facoltativo a pagamento: KDP Ready Pack
 
-`/ghost-writer:export-kdp` è l'unica funzione che invia i tuoi file a un server gestito dall'autore di Ghost Writer, e solo dopo averti mostrato il prezzo e aver ricevuto il tuo consenso. Invia i file elencati sullo schermo (manoscritto o PDF dell'interno, EPUB, immagine della copertina) e le opzioni e i testi della scheda che hai approvato, per creare un'anteprima gratuita e, se paghi, il tuo KDP Ready Pack. I file e l'anteprima vengono eliminati 7 giorni dopo il caricamento. Se non acquisti il pacchetto, il record del lavoro (opzioni e testi della scheda, senza file) viene eliminato dopo 30 giorni. Un pacchetto acquistato viene conservato per 12 mesi, così puoi scaricarlo di nuovo. Il pagamento è gestito da Stripe (merchant of record), che riceve i tuoi dati di pagamento secondo la propria informativa sulla privacy e comunica al servizio l'indirizzo email usato per il pagamento. L'indirizzo serve solo per inviarti il link al pacchetto, ricordarti la data di eliminazione e rimandarti i link su richiesta (`/ghost-writer:export-kdp recover`). Il token che consente di accedere al pacchetto è conservato solo in `kdp/.job.json` nel progetto, file escluso da git.
+`/ghost-writer:export-kdp` è l'unica funzione che invia i tuoi file a un server gestito dall'autore di Autore ombra, e solo dopo averti mostrato il prezzo e aver ricevuto il tuo consenso. Invia i file elencati sullo schermo (manoscritto o PDF dell'interno, EPUB, immagine della copertina) e le opzioni e i testi della scheda che hai approvato, per creare un'anteprima gratuita e, se paghi, il tuo KDP Ready Pack. I file e l'anteprima vengono eliminati 7 giorni dopo il caricamento. Se non acquisti il pacchetto, il record del lavoro (opzioni e testi della scheda, senza file) viene eliminato dopo 30 giorni. Un pacchetto acquistato viene conservato per 12 mesi, così puoi scaricarlo di nuovo. Il pagamento è gestito da Stripe (merchant of record), che riceve i tuoi dati di pagamento secondo la propria informativa sulla privacy e comunica al servizio l'indirizzo email usato per il pagamento. L'indirizzo serve solo per inviarti il link al pacchetto, ricordarti la data di eliminazione e rimandarti i link su richiesta (`/ghost-writer:export-kdp recover`). Il token che consente di accedere al pacchetto è conservato solo in `kdp/.job.json` nel progetto, file escluso da git.
 
 ## Servizi di terze parti
 
@@ -35,4 +35,4 @@ Le modifiche a questa informativa vengono pubblicate in questo file e registrate
 
 ## Contatti
 
-Per domande o richieste, apri una issue su https://github.com/simonediroma/claude-ghost-writer/issues
+Per domande o richieste, apri una issue su https://github.com/prafAle/plugin-autore-ombra/issues

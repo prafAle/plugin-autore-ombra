@@ -1,16 +1,16 @@
 {
-  "name": "simonediroma-ghost-writer",
-  "description": "Ghost Writer for Claude: collaborative ghost writing for books and long-form writing.",
+  "name": "prafAle-autore-ombra",
+  "description": "Autore ombra for Claude: collaborative ghost writing for books and long-form writing.",
   "owner": {
-    "name": "Simone Razzano",
+    "name": "prafAle",
     "email": "support@claudeghostwriter.com"
   },
   "plugins": [
     {
-      "name": "ghost-writer",
+      "name": "autore-ombra",
       "source": {
         "source": "github",
-        "repo": "simonediroma/claude-ghost-writer"
+        "repo": "prafAle/plugin-autore-ombra"
       },
       "version": "1.9.2",
       "description": "Collaborative ghost writer for books and long-form writing: onboarding, writing cycle, hostile critique, integration.",
@@ -18,7 +18,7 @@
       "keywords": [
         "writing",
         "book",
-        "ghost-writer",
+        "autore-ombra",
         "fiction",
         "essay",
         "fable",
